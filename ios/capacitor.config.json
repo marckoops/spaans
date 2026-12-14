@@ -1,0 +1,16 @@
+{
+  "appId": "nl.familie.spaansleren",
+  "appName": "Spaans",
+  "webDir": "www",
+  "backgroundColor": "#ffffff",
+  "ios": {
+    "contentInset": "never",
+    "scrollEnabled": true,
+    "limitsNavigationsToAppBoundDomains": false
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#c8102e"
+    }
+  }
+}

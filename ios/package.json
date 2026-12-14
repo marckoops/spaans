@@ -1,0 +1,25 @@
+{
+  "name": "spaans-leren-ios",
+  "version": "1.0.0",
+  "private": true,
+  "description": "iOS-schil (Capacitor) om de Spaans-leerapp in ../app",
+  "scripts": {
+    "www": "node scripts/maak-www.mjs",
+    "ios:add": "npx cap add ios",
+    "ios:sync": "npm run www && npx cap sync ios",
+    "iconen": "npx capacitor-assets generate --ios --iconBackgroundColor '#c8102e' --splashBackgroundColor '#c8102e'"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.2.0",
+    "@capacitor/local-notifications": "^9.0.0",
+    "@capacitor/preferences": "^9.0.2",
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/outfit": "^5.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.0"
+  }
+}

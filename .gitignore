@@ -1,0 +1,13 @@
+# Alleen de app gaat naar GitHub (openbaar). Lesbronnen, werkbestanden en documenten blijven op de pc.
+/*
+!/.gitignore
+!/.github/
+!/README.md
+!/codemagic.yaml
+!/app/
+!/ios/
+/app/bouw_app.py
+/app/__pycache__/
+/ios/node_modules/
+/ios/www/
+/ios/ios/
