@@ -743,7 +743,7 @@ function errHtml(v,K,ch){if(!v||!String(v).trim())return'';const nv=noacc(norm(v
  if(!msg.length)return lnk?`<div class="err">${lnk}</div>`:'';
  const uh=uw.map((w,i)=>L.ia.has(i)?esc(w):`<span class="wdel">${esc(w)}</span>`).join(' '),chh=cw.map((w,j)=>L.ib.has(j)?esc(w):`<span class="wins">${esc(w)}</span>`).join(' ');
  return`<div class="err"><b>Wat ging er mis</b><div class="wl" lang="${TL.lc}">Jij: ${uh}</div><div class="wl" lang="${TL.lc}">Goed: ${chh}</div><ul>${msg.map(m=>`<li>${m}</li>`).join('')}</ul>${lnk}</div>`}
-function fbHtml(r,K,open,v){const a=`<b>${md(K.a[0])}</b>`+(K.a.length>1?` <span class="mut">(ook goed: ${K.a.slice(1).map(md).join(' · ')})</span>`:'');
+function fbHtml(r,K,open,v){const a=`<b>${md(K.a[0])}</b>`+(K.a.length>1?` <span class="mut">(ook goed: ${K.a.slice(1,4).map(md).join(' · ')}${K.a.length>4?' en meer':''})</span>`:'');
  return (open?`Voorbeeldantwoord: ${a}`:r===2?'Goed'+(K.a.length>1?`. ${a}`:''):r===1?`Bijna, let op de ${BIJNA}: ${a}`:`Antwoord: ${a}`)+(!open&&r===0?errHtml(v,K):'')+(K.why?`<div class="why">${md(K.why)}</div>`:'')}
 $('#doc').addEventListener('click',e=>{
  const tg=e.target.closest('.tgl');if(tg){const d=tg.closest('.dlg');d.classList.toggle('show');tg.textContent=d.classList.contains('show')?'Verberg vertaling':'Toon vertaling';return}
