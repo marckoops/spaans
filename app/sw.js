@@ -1,6 +1,6 @@
 // Offline-ondersteuning: de app en het lesmateriaal worden bewaard op het toestel.
 // Verhoog VERSIE bij elke nieuwe publicatie, dan halen toestellen de nieuwe inhoud op.
-const VERSIE='spaans-2026-12-15c';
+const VERSIE='spaans-2026-12-15d';
 const BESTANDEN = ['./', './index.html', './blocks.json', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-180.png'];
 
 self.addEventListener('install', e => {

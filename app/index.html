@@ -407,6 +407,10 @@ function md(s){
 }
 const norm=s=>String(s).toLowerCase().replace(/\{#[^}]+\}/g,'').replace(/[¿?¡!.,;:"“”'’«»…]/g,' ').replace(/\s+/g,' ').trim();
 const noacc=s=>s.normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/ñ/g,'n');
+/* talen met apostrof (TL.apo): un amica in plaats van un'amica telt als bijna goed */
+const apoV=s=>String(s).toLowerCase().replace(/\{#[^}]+\}|\*/g,'').replace(/[’‘`´]/g,"'").replace(/'\s+/g,"'").replace(/[¿?¡!.,;:"“”«»…\/]/g,' ').replace(/\s+/g,' ').trim();
+const apoOk=(v,L)=>!TL.apo||L.some(a=>{const x=apoV(a),y=apoV(v);return x===y||norm(a)===norm(v)&&!x.includes("'")&&!y.includes("'")});
+const BIJNA=TL.apo?'accenten en apostrof':'accenten';
 function check(input,ans,blanks){
  const i=norm(input);if(!i)return 0;
  let base=ans.replace(/^voorbeeld:\s*/i,'');
@@ -415,16 +419,18 @@ function check(input,ans,blanks){
  const nop=base.replace(/\([^)]*\)/g,'');
  [base,nop,...paren].forEach(a=>{alts.add(norm(a));alts.add(norm(a.replace(/\s*\/\s*/g,' ')));if((blanks||1)<2)a.split(/\s*[\/·]\s*|\s+of\s+/).forEach(p=>alts.add(norm(p)))});
  alts.delete('');
- if(alts.has(i))return 2;
+ if(alts.has(i))return apoOk(input,[base,nop,...paren,...((blanks||1)<2?[base,nop].flatMap(a=>a.split(/\s*[\/·]\s*|\s+of\s+/)):[])])?2:1;
  for(const a of alts)if(noacc(a)===noacc(i))return 1; // alleen accenten fout
  return 0;
 }
 function checkK(input,K,blanks){ // K = {a:[...]} uit het key-blok
+ if(K.opts){const w=s=>String(s).trim();if(K.opts.some(o=>w(o)===w(input)))return K.a.some(x=>w(x)===w(input))?2:0} // meerkeuze: accent telt
  if(K.a.some(x=>/[A-ZÁÉÍÓÚÑ]{2,}/.test(x)&&/-/.test(x))){const c=t=>String(t).replace(/\s+/g,'').replace(/[.,;]$/,'');return K.a.some(x=>c(x)===c(input))?2:0} // klemtoon: hoofdletters tellen
  const i=norm(input).replace(/\s*\/\s*/g,' ');if(!i)return 0;
  let best=0;
  for(const a of K.a){const r=check(input,a,blanks);if(r>best)best=r;
-  const n=norm(a.replace(/\([^)]*\)/g,'')).replace(/\s*\/\s*/g,' ');if(n===i)return 2;if(noacc(n)===noacc(i))best=Math.max(best,1)}
+  const n=norm(a.replace(/\([^)]*\)/g,'')).replace(/\s*\/\s*/g,' ');if(n===i&&apoOk(input,[a]))return 2;if(noacc(n)===noacc(i))best=Math.max(best,1)}
+ if(best===1&&K.fout&&Object.keys(K.fout).some(f=>apoV(f)===apoV(input)))return 0; // er is een uitleg voor precies deze fout
  return best;
 }
 const hsh=t=>{let h=7;for(const c of t)h=(h*31+c.charCodeAt(0))>>>0;return h};
@@ -536,7 +542,7 @@ function renderCard(){
   else h+=`<div class="acts"><button class="sun" id="flip">Toon antwoord <small class="kb" style="opacity:.7">(spatie)</small></button></div>`;
  }else{
   h+=`<div class="a" lang="${d==='es'?'nl':TL.lc}">${esc(back)} ${d==='nl'?sayBtn(c.es):''}${c.ex?`<small>${esc(c.ex)}</small>`:''}</div>`;
-  if(typed)h+=`<div style="font-weight:600">${typed.r===2?'Goed!':typed.r===1?'Bijna: let op de accenten.':`Jij typte: ${esc(typed.v)}`}</div>`;
+  if(typed)h+=`<div style="font-weight:600">${typed.r===2?'Goed!':typed.r===1?'Bijna: let op de '+BIJNA+'.':`Jij typte: ${esc(typed.v)}`}</div>`;
   const sug=typed?(typed.r===2?2:typed.r===1?1:0):-1;
   h+=`<div class="grade">${[['Opnieuw','<1 min'],['Moeilijk',iv(1)],['Goed',iv(2)],['Makkelijk',iv(3)]].map(([l,t],i)=>`<button data-g="${i}" class="${i===sug?'sun':''}">${l}<small>${t}<span class="kb"> · ${i+1}</span></small></button>`).join('')}</div>`;
  }
@@ -724,7 +730,7 @@ function errHtml(v,K,ch){if(!v||!String(v).trim())return'';const nv=noacc(norm(v
  const uh=uw.map((w,i)=>L.ia.has(i)?esc(w):`<span class="wdel">${esc(w)}</span>`).join(' '),chh=cw.map((w,j)=>L.ib.has(j)?esc(w):`<span class="wins">${esc(w)}</span>`).join(' ');
  return`<div class="err"><b>Wat ging er mis</b><div class="wl" lang="${TL.lc}">Jij: ${uh}</div><div class="wl" lang="${TL.lc}">Goed: ${chh}</div><ul>${msg.map(m=>`<li>${m}</li>`).join('')}</ul>${lnk}</div>`}
 function fbHtml(r,K,open,v){const a=`<b>${md(K.a[0])}</b>`+(K.a.length>1?` <span class="mut">(ook goed: ${K.a.slice(1).map(md).join(' · ')})</span>`:'');
- return (open?`Voorbeeldantwoord: ${a}`:r===2?'Goed'+(K.a.length>1?`. ${a}`:''):r===1?`Bijna, let op de accenten: ${a}`:`Antwoord: ${a}`)+(!open&&r===0?errHtml(v,K):'')+(K.why?`<div class="why">${md(K.why)}</div>`:'')}
+ return (open?`Voorbeeldantwoord: ${a}`:r===2?'Goed'+(K.a.length>1?`. ${a}`:''):r===1?`Bijna, let op de ${BIJNA}: ${a}`:`Antwoord: ${a}`)+(!open&&r===0?errHtml(v,K):'')+(K.why?`<div class="why">${md(K.why)}</div>`:'')}
 $('#doc').addEventListener('click',e=>{
  const tg=e.target.closest('.tgl');if(tg){const d=tg.closest('.dlg');d.classList.toggle('show');tg.textContent=d.classList.contains('show')?'Verberg vertaling':'Toon vertaling';return}
  const o=e.target.closest('.oef[data-oef]');if(!o)return;
@@ -771,7 +777,7 @@ function renderS(){
  else if(m==='spreken'){h+=`<div class="txt" lang="${TL.lc}" style="font-size:22px;margin-top:10px">${qs.marks?qs.marks.map(o=>`<span class="sw ${o.ok?'ok':'no'}">${esc(o.w)}</span>`).join(' '):esc(x.es)}</div><p class="mut">${esc(x.nl)}</p><div class="row" style="margin:10px 0"><button id="splay">&#9654; Luister</button><button id="sslow">Langzaam</button>${qs.done?'':`<button class="pri" id="smic">&#127908; Spreek in</button>`}</div><p class="mut" id="smsg"></p>`}
  else{h+=`<div class="row" style="margin:14px 0"><button class="pri" id="splay">&#9654; Luister</button><button id="sslow">Langzaam</button></div>${qs.done?'':`<form id="sf" class="row" style="flex-wrap:nowrap"><input type="text" id="si" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Typ wat je hoort" aria-label="Wat je hoort"><button class="pri" type="submit">Check</button></form>`}`}
  if(qs.done&&m==='spreken')h+=`<div class="fb ${qs.done.r?'ok':'bad'}" style="font-size:18px;font-weight:600">${qs.done.r===2?TL.prima:qs.done.r===1?'Bijna: let op de rode woorden.':'Nog niet: luister nog eens en probeer opnieuw.'}</div><p class="mut">Ik hoorde: ${esc(qs.done.v||'-')} · ${qs.score}% herkend</p><div class="row"><button id="sagain">Nog een keer</button><button class="pri" id="snext">Volgende zin →</button></div><p><button class="meldb" data-meld="s">Klopt deze zin niet? Meld het</button></p>`;
- else if(qs.done)h+=`<div class="fb ${qs.done.r?'ok':'bad'}" style="font-size:18px;font-weight:600;margin-top:12px">${qs.done.r===2?TL.goed:qs.done.r===1?'Bijna: let op de accenten.':'Niet helemaal.'}</div><p style="font-size:18px" lang="${TL.lc}"><b>${esc(x.es)}</b> ${sayBtn(x.es)}<br><span class="mut" style="font-size:15px">${esc(x.nl)}</span></p>${qs.done.v?`<p class="mut">Jij: ${esc(qs.done.v)}</p>`:''}<div class="row">${!qs.done.r?'<button id="sown">Ik had het toch goed</button>':''}<button class="pri" id="snext">Volgende zin →</button></div><p><button class="meldb" data-meld="s">Klopt deze zin niet? Meld het</button></p>`;
+ else if(qs.done)h+=`<div class="fb ${qs.done.r?'ok':'bad'}" style="font-size:18px;font-weight:600;margin-top:12px">${qs.done.r===2?TL.goed:qs.done.r===1?'Bijna: let op de '+BIJNA+'.':'Niet helemaal.'}</div><p style="font-size:18px" lang="${TL.lc}"><b>${esc(x.es)}</b> ${sayBtn(x.es)}<br><span class="mut" style="font-size:15px">${esc(x.nl)}</span></p>${qs.done.v?`<p class="mut">Jij: ${esc(qs.done.v)}</p>`:''}<div class="row">${!qs.done.r?'<button id="sown">Ik had het toch goed</button>':''}<button class="pri" id="snext">Volgende zin →</button></div><p><button class="meldb" data-meld="s">Klopt deze zin niet? Meld het</button></p>`;
  else if(m==='bouwen')h+=`<div class="row"><button class="pri" id="scheck" ${qs.pick.length?'':'disabled'}>Check</button><button id="sskip">Weet ik niet</button></div>`;
  el.innerHTML=h;
  const fin=(r,v)=>{buzz(r);qs.done={r,v};qsess.n++;if(r)qsess.ok++;const L=dayLog();L.q=(L.q||0)+1;if(r)L.qok=(L.qok||0)+1;save();renderS()};
@@ -808,7 +814,7 @@ function renderQ(){
   if(K.opts)h+=`<div class="opts" id="qopts">${mix(K.opts,qc.q).map(o=>`<button type="button" class="opt" data-o="${esc(o)}">${md(o)}</button>`).join('')}</div><div class="row" style="margin-top:10px">${K.hint?'<button id="qhint">Hint</button>':''}<button id="qskip">Weet ik niet</button></div>`;
   else h+=`<form id="qf" class="row" style="flex-wrap:nowrap"><input type="text" id="qi" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${blanks>1?'Meerdere gaten: scheid met /':'Je antwoord'}" aria-label="Je antwoord"><button class="pri" type="submit">Check</button></form><div class="row" style="margin-top:10px">${K.hint?'<button id="qhint">Hint</button>':''}<button id="qskip">Weet ik niet</button><span class="mut">Accenten: houd een letter ingedrukt (iPhone) of typ ´ + letter.</span></div>`;
   h+=`<div class="fb" id="qhfb"></div>`;
- }else h+=`<div class="fb ${qres.r?'ok':'bad'}" style="font-size:18px;font-weight:600">${qres.r===2?TL.goed:qres.r===1?'Bijna: let op de accenten.':qres.v?'Niet goed.':'Het antwoord:'}</div>${qres.v&&qres.r!==2?`<p class="mut">Jij: ${esc(qres.v)}</p>`:''}${qres.r===0?errHtml(qres.v,K,qc.ch):''}<p style="font-size:18px">${md(K.a[0])} ${sayBtn(K.a[0])}${K.a.length>1?`<br><span class="mut" style="font-size:15px">Ook goed: ${K.a.slice(1).map(md).join(' · ')}</span>`:''}</p>${K.why?`<p class="why" style="font-size:15px"><b>Uitleg:</b> ${md(K.why)}</p>`:''}
+ }else h+=`<div class="fb ${qres.r?'ok':'bad'}" style="font-size:18px;font-weight:600">${qres.r===2?TL.goed:qres.r===1?'Bijna: let op de '+BIJNA+'.':qres.v?'Niet goed.':'Het antwoord:'}</div>${qres.v&&qres.r!==2?`<p class="mut">Jij: ${esc(qres.v)}</p>`:''}${qres.r===0?errHtml(qres.v,K,qc.ch):''}<p style="font-size:18px">${md(K.a[0])} ${sayBtn(K.a[0])}${K.a.length>1?`<br><span class="mut" style="font-size:15px">Ook goed: ${K.a.slice(1).map(md).join(' · ')}</span>`:''}</p>${K.why?`<p class="why" style="font-size:15px"><b>Uitleg:</b> ${md(K.why)}</p>`:''}
  <div class="row">${!qres.r&&qres.v?'<button id="qown">Ik had het toch goed</button>':''}<button class="pri" id="qnext">Volgende vraag →</button></div><p><button class="meldb" data-meld="q">Klopt deze vraag niet? Meld het</button></p>`;
  el.innerHTML=h;
  const f=$('#qf');if(f){const qi=$('#qi');setTimeout(()=>qi.focus({preventScroll:true}),0);f.onsubmit=e=>{e.preventDefault();answerQ(qi.value)}}
