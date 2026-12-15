@@ -124,6 +124,7 @@ th{background:var(--pan);font-weight:600}
 .it .n{font-weight:600;color:var(--mut);padding-top:10px}
 .fb{font-size:15px;margin-top:4px}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
 .ansall{background:var(--pan);border-radius:10px;padding:10px 14px;margin-top:10px}
+h2,h3,.lend,.nb,.big{overflow-wrap:anywhere;min-width:0}.rspel{width:100%}.dlg.spel>:not(.rp){display:none!important}.rb{background:var(--bg);border-radius:14px 14px 14px 4px;padding:10px 14px;margin:10px 40px 10px 0}.rb.ik{border-radius:14px 14px 4px 14px;margin:10px 0 10px 40px;border:2px solid var(--line)}.rb>b{display:block;font-size:13px;color:var(--mut)}.rb>div[lang]{font-size:18px}.rb .rnl{font-size:18px;font-weight:600}.rb details{font-size:14px;color:var(--mut)}.rb details summary{font-weight:400}
 .dlg p{margin:8px 0}.dlg .nl{color:var(--mut);display:none}.dlg.show .nl{display:block}
 .lees .es{font-size:18px;line-height:1.65}.lees .acts2{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.lees .acts2 button{min-height:38px}
 .speaking{background:color-mix(in srgb,var(--sun) 35%,transparent);border-radius:6px}
@@ -310,7 +311,7 @@ if(LANG!=='es'){ // vaste teksten op de pagina omzetten
  if(TL.css)for(const k in TL.css)document.documentElement.style.setProperty(k,TL.css[k]);
  $$('#lvl button').forEach(b=>{if(+b.dataset.l>=TL.levels)b.remove()});
  $$('#intro .lv').forEach(b=>{const x=TL.lv&&TL.lv[+b.dataset.l];if(!x)b.remove();else b.innerHTML=x});
- if(TL.levels<2){$('#lvl').hidden=true;$('#ptstart').textContent=TL.ptKnop}
+ if(TL.levels<2)$('#lvl').hidden=true;if(TL.ptKnop)$('#ptstart').textContent=TL.ptKnop;
 }
 if(VEELTAAL){const b=document.createElement('button');b.id='taalw';b.textContent='Andere taal';b.onclick=()=>taalScherm(true);$('#sync').before(b);
  $('#intro .dlgc').insertAdjacentHTML('beforeend','<p style="margin:10px 0 0"><button id="taalw2">Andere taal kiezen</button></p>')}
@@ -476,7 +477,7 @@ function stopSay(){sayQ++;try{synth&&synth.cancel()}catch(e){}$$('.speaking,.pla
 let toastT=null;function toast(m,ms){let d=$('#toast');if(!d){d=document.createElement('div');d.id='toast';d.setAttribute('role','status');document.body.appendChild(d)}d.textContent=m;d.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>d.classList.remove('on'),ms||5500)}
 window.addEventListener('hashchange',stopSay);
 const leesHtml=(ti,es,nl)=>{const P1=es.split(/\n\s*\n/),P2=nl.split(/\n\s*\n/);return `<div class="dlg box lees" style="margin:14px 0"><div class="row" style="justify-content:space-between"><b>${md(ti)}</b><button class="tgl" style="min-height:36px">Toon vertaling</button></div>${synth?`<div class="acts2"><button class="pri lplay">&#9654; Voorlezen</button><button class="lslow">Langzaam</button><button class="lstop">Stop</button></div>`:''}${P1.map((t,i)=>`<p class="es" lang="${TL.lc}">${md(t)}</p>${P2[i]?`<p class="nl">${md(P2[i])}</p>`:''}`).join('')}${P2.length>P1.length?P2.slice(P1.length).map(t=>`<p class="nl">${md(t)}</p>`).join(''):''}</div>`};
-const dlgHtml=(a,full)=>`<div class="dlg${full?' box':''}" style="margin:14px 0"><div class="row" style="justify-content:space-between"><b>Dialoog</b><span class="row" style="gap:6px">${synth?'<button class="dplay" style="min-height:36px">&#9654; Speel af</button>':''}<button class="tgl" style="min-height:36px">Toon vertaling</button></span></div>${a.map(([w,es,nl])=>`<p lang="${TL.lc}" class="dl" data-w="${esc(w)}" data-t="${esc(es)}"><b>${esc(w)}:</b> ${md(es)} ${full?sayBtn(es):''}</p><p class="nl">${md(nl)}</p>`).join('')}</div>`;
+const dlgHtml=(a,full)=>`<div class="dlg${full?' box':''}" style="margin:14px 0"><div class="row" style="justify-content:space-between"><b>Dialoog</b><span class="row" style="gap:6px">${synth?'<button class="dplay" style="min-height:36px">&#9654; Speel af</button>':''}<button class="tgl" style="min-height:36px">Toon vertaling</button></span></div>${full&&new Set(a.map(x=>x[0])).size>1?'<p class="rk"><button class="rspel">&#128172; Speel zelf een rol</button></p>':''}${a.map(([w,es,nl])=>`<p lang="${TL.lc}" class="dl" data-w="${esc(w)}" data-t="${esc(es)}"><b>${esc(w)}:</b> ${md(es)} ${full?sayBtn(es):''}</p><p class="nl">${md(nl)}</p>`).join('')}</div>`;
 document.addEventListener('click',e=>{
  const lp=e.target.closest('.lplay,.lslow');if(lp){const d=lp.closest('.lees');const ps=[...d.querySelectorAll('p.es')];const parts=[];const els=[];ps.forEach(p=>{p.textContent.split(/(?<=[.!?…])\s+/).forEach(z=>{if(z.trim()){parts.push([z,null]);els.push(p)}})});sayAll(parts,lp.classList.contains('lslow')?.65:.9,els);return}
  if(e.target.closest('.lstop')){stopSay();return}
@@ -515,13 +516,15 @@ function buildRoute(){
  // zelftoets van een deel na de laatste les van dat deel in de route
  for(const z of CH.filter(c=>/^zelftoets/i.test(c.title))){const ds=r.filter(c=>c.deel===z.deel).map(c=>lvlScore(c.lvl)).sort((a,b)=>a-b);if(!ds.length)continue;const lim=ds[Math.floor(ds.length/2)]+.5;
   const last=Math.max(...r.map((c,i)=>c.deel===z.deel&&lvlScore(c.lvl)<=lim?i:-1));if(last>=0)r.splice(last+1,0,z)}
+ {let n=0;for(const c of r)if(c.lvl)n=Math.max(0,lvlN(c.lvl));else c.rl=n}
  if(CHK.intro)r.unshift(CHK.intro);
  ROUTE=r}
-function nextLes(){const st=P.set.start!=null?P.set.start:(P.set.lvl||0),open=c=>c.key!=='intro'&&(c.lvl?chOk(c):true)&&!P.les[c.key];
+function nextLes(){const st=P.set.start!=null?P.set.start:(P.set.lvl||0),open=c=>c.key!=='intro'&&(c.lvl?chOk(c):(c.rl||0)<=myL())&&!P.les[c.key];
  return ROUTE.find(c=>open(c)&&lvlN(c.lvl)>=st)||ROUTE.find(open)}
 function renderToday(){
  const L=dayLog(),k=counts(),left=Math.max(0,P.set.newper-(L.nw||0)),nl=nextLes(),todo=Q.length+(cur?1:0);
- $('#plan').innerHTML=`<ol style="margin:0;padding-left:20px"><li>${todo?`Woorden herhalen: nog ${todo}`:'Woorden: klaar voor vandaag ✓'}</li><li>${nl?`Les: <a href="#les-${nl.key}">${esc(nl.title)}</a>`:'Alle lessen van je niveau beheerst ✓'}</li><li>${(L.q||0)>=10?`Oefenen: ${L.q} vragen gedaan ✓`:`Oefenen: <a href="#oefenen">10 vragen</a> (${L.q||0} gedaan)`}</li>${(n=>n?`<li>Herhalen: <a href="#oefenen" id="planrep">${n} oefenvragen</a> zijn weer aan de beurt</li>`:'')(dueQ())}</ol>`;
+ $('#plan').innerHTML=`<ol style="margin:0;padding-left:20px"><li>${todo?`Woorden herhalen: nog ${todo}`:'Woorden: klaar voor vandaag ✓'}</li><li>${nl?`Les: <a href="#les-${nl.key}">${esc(nl.title)}</a>`:(myL()<TL.levels-1?`Alle lessen van ${LV[myL()]} af ✓ <button id="lvlup" class="pri" style="margin:4px 0">Door naar ${LV[myL()+1]}</button>`:'Alle lessen beheerst ✓')}</li><li>${(L.q||0)>=10?`Oefenen: ${L.q} vragen gedaan ✓`:`Oefenen: <a href="#oefenen">10 vragen</a> (${L.q||0} gedaan)`}</li>${(n=>n?`<li>Herhalen: <a href="#oefenen" id="planrep">${n} oefenvragen</a> zijn weer aan de beurt</li>`:'')(dueQ())}</ol>`;
+ {const lu=$('#lvlup');if(lu)lu.onclick=niveauOp}
  {const pr=$('#planrep');if(pr)pr.onclick=()=>{P.set.qmode='vragen';qDeel='Mijn niveau';qc=null;qres=null;save()}}
  $('#today').innerHTML=[[Q.length+(cur?1:0),'nog te doen'],[L.r,'herhaald vandaag'],[streak(),'dagen op rij']].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('')+
  `<p class="mut" style="grid-column:1/-1;margin:6px 0 0">${k.due} kaarten aan de beurt, nog ${left} nieuwe woorden vandaag (van ${k.nw} ongeziene).</p>`;
@@ -586,6 +589,7 @@ $('#newper').onchange=e=>{P.set.newper=Math.max(0,Math.min(100,+e.target.value||
 $('#themes').onclick=e=>{const b=e.target.closest('[data-th]');if(!b)return;const t=b.dataset.th,a=P.set.th;const i=a.indexOf(t);i<0?a.push(t):a.splice(i,1);save();renderSettings();buildQ()};
 $('#allth').onclick=()=>{P.set.th=[];save();renderSettings();buildQ()};
 function setLvl(n){P.set.lvl=n;P.set.start=n;P.set.th=[];qDeel='Mijn niveau';save();renderSettings();buildQ();$('#intro').classList.remove('on')}
+function niveauOp(doel){const n=myL()+1;if(n>=TL.levels)return;setLvl(n);toast(`Niveau ${LV[n-1]} is af. Je gaat door met ${LV[n]}.`);const nl=doel&&doel.key?doel:nextLes();if(nl)location.hash='les-'+nl.key}
 $('#lvl').onclick=e=>{const b=e.target.closest('[data-l]');if(b)setLvl(+b.dataset.l)};
 $('#intro').onclick=e=>{const b=e.target.closest('[data-l]');if(b){setLvl(+b.dataset.l);const nl=nextLes();location.hash=nl?'les-'+nl.key:'trainen'}};
 $('#vsel').onchange=e=>{P.set.voice=e.target.value;save();pickVoice();say(TL.test)};
@@ -622,22 +626,25 @@ const ptVraag=q=>`${q.tekst?`<div lang="${TL.lc}" style="background:var(--pan);b
 /* Cursus met één niveau: de toets loopt de lessen af in de volgorde van de leerroute, 2 vragen per les. Twee lessen achter elkaar niet goed: stop, begin bij de eerste les die niet goed ging. */
 function ptLesBegin(){const bank=ptBank(),per={};for(const q of bank)(per[q.les]=per[q.les]||[]).push(q);
  const lessen=ROUTE.filter(c=>per[c.key]&&per[c.key].length>1);if(!lessen.length)return;
- PT={lessen,li:0,i:0,qs:[],per,ken:[],mis:[],rij:0,seed:String(Date.now())};ptLesZet();ptRender()}
+ PT={lessen,li:0,i:0,qs:[],per,ken:[],mis:[],rij:0,reeks:0,over:[],seed:String(Date.now())};ptLesZet();ptRender()}
 function ptLesZet(){const c=PT.lessen[PT.li];PT.qs=[...PT.per[c.key]].sort(()=>Math.random()-.5).slice(0,2);PT.i=0}
 function ptLes(d){
- if(PT.klaar){const st=PT.mis[0],n=PT.ken.length;
+ if(PT.klaar){const st=PT.lessen.find(c=>PT.mis.includes(c)),n=PT.ken.length,nv=st?Math.max(0,lvlN(st.lvl)):TL.levels-1;
   d.innerHTML=`<h2 style="font-size:28px;margin-bottom:6px">${st?'Begin bij: '+esc(st.title):'Je beheerst deze stof al'}</h2><p>${!n?'Je begint bij de basis, stap voor stap.':st?`Je kende ${n} ${n===1?'les':'lessen'} al. Die vinken we voor je af; je kunt ze altijd teruglezen.`:'Alle lessen uit de toets gingen goed. Train de woorden en maak de lees- en luisterlessen.'}</p>${n?`<details style="margin:8px 0"><summary>Dit kende je al (${n})</summary><ul>${PT.ken.map(c=>`<li>${esc(c.title)}</li>`).join('')}</ul></details><p class="mut" style="font-size:14px">De praktijklessen blijven openstaan: daar zitten nieuwe woorden in.</p>`:''}<div class="row"><button class="pri" id="ptok">${st?'Begin':'Naar de app'}</button><button id="ptother">Toch bij het begin beginnen</button></div>`;
-  $('#ptok').onclick=()=>{const s=st,ken=PT.ken;PT=null;ptRender();for(const c of ken)P.les[c.key]=P.les[c.key]||Date.now();setLvl(0);renderToc();const nl=s||nextLes();location.hash=nl?'les-'+nl.key:'trainen'};
+  $('#ptok').onclick=()=>{const s=st,ken=PT.ken;PT=null;ptRender();for(const c of ken)P.les[c.key]=P.les[c.key]||Date.now();setLvl(nv);renderToc();const nl=s||nextLes();location.hash=nl?'les-'+nl.key:'trainen'};
   $('#ptother').onclick=()=>{PT=null;ptRender();setLvl(0);const nl=nextLes();location.hash=nl?'les-'+nl.key:'trainen'};return}
  const c=PT.lessen[PT.li],q=PT.qs[PT.i];
  d.innerHTML=`<p class="mut" style="margin:0">Instaptoets · ${esc(c.title)}</p><div class="bar" style="margin:6px 0 12px"><i style="width:${100*(PT.li+PT.i/2)/PT.lessen.length}%"></i></div>`+ptVraag(q);
  d.querySelector('.pt').onclick=e=>{const b=e.target.closest('[data-o]');if(!b)return;const ok=b.dataset.o!==''&&b.dataset.o===q.opts[q.a||0];
   if(ok&&PT.i<1){PT.i++;return ptRender()}
-  if(ok){PT.ken.push(c);PT.rij=0}else{PT.mis.push(c);PT.rij++}
-  PT.li++;if(PT.rij>1||PT.li>=PT.lessen.length)PT.klaar=true;else ptLesZet();ptRender()};
+  // 4 lessen achter elkaar goed: sla er telkens één over. Gaat het dan mis, dan komt de overgeslagen les alsnog.
+  if(ok){PT.ken.push(...PT.over,c);PT.over=[];PT.rij=0;PT.reeks++;PT.li++;if(PT.reeks>=4&&PT.li<PT.lessen.length-1){PT.over=[PT.lessen[PT.li]];PT.li++}}
+  else{PT.reeks=0;if(PT.over.length){PT.mis.push(c);PT.terug=PT.li+1;PT.li=PT.lessen.indexOf(PT.over[0]);PT.over=[];PT.rij=1;ptLesZet();return ptRender()}PT.mis.push(c);PT.rij++;PT.li++}
+  if(PT.terug){if(ok)PT.rij=1;PT.li=PT.terug;PT.terug=0}
+  if(PT.rij>1||PT.li>=PT.lessen.length)PT.klaar=true;else ptLesZet();ptRender()};
  $('#ptstop').onclick=()=>{PT=null;ptRender()}}
 function introKnop(){$('#ptstart').onclick=ptBegin;const w=$('#taalw2');if(w)w.onclick=()=>taalScherm(true)}
-function ptBegin(){if(TL.levels<2)return ptLesBegin();if(!ptBank().length)return;PT={L:0,i:0,ok:0,log:[],wrong:[],seed:String(Date.now()),qs:ptQs(0),done:null};ptRender()}
+function ptBegin(){if(TL.levels<2||TL.ptLes)return ptLesBegin();if(!ptBank().length)return;PT={L:0,i:0,ok:0,log:[],wrong:[],seed:String(Date.now()),qs:ptQs(0),done:null};ptRender()}
 introKnop();
 
 /* ---------- lessen ---------- */
@@ -690,7 +697,7 @@ function renderLes(key){
  <div class="navl">${pv?`<a class="nb" href="#les-${pv.key}"><small>← Vorige</small>${esc(pv.title)}</a>`:'<span></span>'}${nx&&!ok?`<a class="nb r" href="#les-${nx.key}"><small>Overslaan →</small>${esc(nx.title)}</a>`:'<span></span>'}</div>
  <p style="margin:14px 0 0"><button class="meldb" data-meld="les">Fout gezien in deze les? Meld het</button></p></div>`;
  $('#doc').innerHTML=h;MELDLES=c;
- const lk=$('#lesok');if(lk)lk.onclick=()=>{if(!P.les[c.key]){P.les[c.key]=Date.now();save();buzz(1);renderToc();toast('Les afgevinkt. Goed bezig!',1800)}if(nx)location.hash='les-'+nx.key;else renderLes(c.key)};
+ const lk=$('#lesok');if(lk)lk.onclick=()=>{if(!P.les[c.key]){P.les[c.key]=Date.now();save();buzz(1);renderToc();toast('Les afgevinkt. Goed bezig!',1800);if(nx&&lvlN(nx.lvl)>myL()&&SEQ===ROUTE&&ROUTE.slice(0,ix).every(x=>x.key==='intro'||P.les[x.key]||lvlN(x.lvl)>myL())){niveauOp(nx);return}}if(nx)location.hash='les-'+nx.key;else renderLes(c.key)};
  const lu=$('#lesuit');if(lu)lu.onclick=()=>{delete P.les[c.key];save();renderToc();renderLes(c.key)};
 }
 function oefHtml(c,x,g,oi){
@@ -766,6 +773,53 @@ $('#qmode').onclick=e=>{const b=e.target.closest('[data-m]');if(!b)return;P.set.
 $('#qdeel').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;qDeel=b.dataset.d;renderQd();qc=pickQ();qs=null;qres=null;renderQ()};
 /* zinnen bouwen en dictee: uit de voorbeeldzinnen */
 const toks=t=>t.split(/\s+/).filter(Boolean);
+/* Laat de leerling `doel` inspreken. res({mk,sc,r,a}): per woord herkend, score, oordeel 2/1/0, wat er gehoord is. */
+const SRK=window.SpeechRecognition||window.webkitSpeechRecognition;
+function hoor(doel,mic,msg,res){
+  if(!SRK){msg.textContent='Spraakherkenning werkt niet in deze browser. Gebruik Chrome of Edge op de pc, Safari op de iPhone of Chrome op Android.';return}
+  try{stopSay()}catch(e){}try{if(navigator.audioSession)navigator.audioSession.type='play-and-record'}catch(e){}const rec=new SRK();rec.lang=TL.code;rec.interimResults=false;rec.maxAlternatives=4;let klaar=false;
+  const uit=()=>{mic.disabled=false;mic.innerHTML='&#127908; Spreek in'};mic.disabled=true;mic.textContent='Luistert… zeg de zin';msg.textContent='';
+  rec.onresult=ev=>{const alts=[...ev.results[0]].map(a=>a.transcript);let best=null;
+   const tw=toks(doel).map(w=>({w,k:noacc(norm(w))})).filter(o=>o.k);
+   for(const a of alts){const hw=noacc(norm(a)).split(' ').filter(Boolean);let j=0;const mk=tw.map(o=>{const ks=o.k.split(' ');for(let d=0;d<4&&j+d<hw.length;d++){if(ks.every((k,n)=>hw[j+d+n]===k)){j+=d+ks.length;return{w:o.w,ok:1}}}return{w:o.w,ok:0}});
+    const sc=mk.filter(o=>o.ok).length/Math.max(1,mk.length);if(!best||sc>best.sc)best={sc,mk,a}}
+   klaar=true;best.r=best.sc>=.85?2:best.sc>=.6?1:0;res(best)};
+  rec.onerror=ev=>{uit();msg.textContent=ev.error==='not-allowed'||ev.error==='service-not-allowed'?'Geef de app toegang tot de microfoon (in de adresbalk of de instellingen) en probeer opnieuw.':ev.error==='no-speech'?'Ik hoorde niets. Probeer het nog eens, iets dichter bij de microfoon.':'Dat lukte niet ('+ev.error+'). Probeer het nog eens.'};
+  rec.onend=()=>{if(!klaar)uit()};
+  try{rec.start()}catch(e){uit();msg.textContent='Microfoon starten lukte niet.'}}
+/* Meespelen: de app leest de ene rol voor, de leerling zegt de andere vanuit het Nederlands. */
+let RS=null;
+function rolKies(d){stopSay();const ls=[...d.querySelectorAll('p.dl')].map(p=>({w:p.dataset.w,es:clean(p.dataset.t),nl:p.nextElementSibling.innerHTML})),wie=[...new Set(ls.map(l=>l.w))];
+ d.classList.add('spel');let el=d.querySelector('.rp');if(!el){el=document.createElement('div');el.className='rp';d.appendChild(el)}
+ RS={d,el,ls,me:null,i:0,n:0,ok:0};
+ el.innerHTML=`<p>De app leest de andere rol voor. Jij ziet je eigen zin in het Nederlands en zegt hem hardop in het ${TL.naam}.</p><p><b>Wie ben jij?</b></p><div class="row">${wie.map(w=>`<button class="pri" data-rol="${esc(w)}">${esc(w)}</button>`).join('')}<button data-rpx>Stoppen</button></div>`}
+function rolUit(){if(!RS)return;stopSay();RS.d.classList.remove('spel');RS.el.remove();RS=null}
+function rolStap(){const s=RS;if(!s)return;s.el.querySelectorAll('.rnu').forEach(e=>e.remove());
+ if(s.i>=s.ls.length){const a=[...new Set(s.ls.map(l=>l.w))].filter(w=>w!==s.me);
+  s.el.insertAdjacentHTML('beforeend',`<div class="rnu call tip"><b class="lbl">${s.ok===s.n?TL.prima:'Gesprek klaar'}</b>${s.ok} van je ${s.n} zinnen gingen goed.<div class="row" style="margin-top:10px">${a.map(w=>`<button class="pri" data-rol="${esc(w)}">Nu als ${esc(w)}</button>`).join('')}<button data-rol="${esc(s.me)}">Nog een keer</button><button data-rpx>Klaar</button></div></div>`);rolZicht();return}
+ const l=s.ls[s.i];
+ if(l.w!==s.me){s.el.insertAdjacentHTML('beforeend',`<div class="rb"><b>${esc(l.w)}</b><div lang="${TL.lc}">${esc(l.es)} ${sayBtn(l.es)}</div><details><summary>Vertaling</summary>${l.nl}</details></div>`);
+  const door=()=>{if(RS===s&&s.ls[s.i]===l){s.i++;rolStap()}};
+  if(synth&&(voice||IOS)){s.el.insertAdjacentHTML('beforeend','<div class="rnu row"><button data-rpd>Verder</button></div>');begin(run=>praat(l.es,.9,null,run,ok=>{if(ok)setTimeout(door,300)}))}
+  else if(s.ls[s.i+1]&&s.ls[s.i+1].w===s.me)door();
+  else s.el.insertAdjacentHTML('beforeend','<div class="rnu row"><button class="pri" data-rpd>Verder</button></div>');
+  rolZicht();return}
+ s.el.insertAdjacentHTML('beforeend',`<div class="rb ik rnu"><b>Jij (${esc(l.w)})</b><div class="rnl">${l.nl}</div><div class="row" style="margin-top:8px">${SRK?'<button class="pri" data-rpm>&#127908; Spreek in</button>':''}<button ${SRK?'':'class="pri"'} data-rpt>Toon de zin</button></div><p class="mut rmsg" style="margin:6px 0 0"></p></div>`);rolZicht()}
+function rolToon(b){const s=RS,l=s.ls[s.i],k=s.el.querySelector('.rnu');if(!k)return;
+ k.innerHTML=`<b>Jij (${esc(l.w)})</b><div lang="${TL.lc}">${b?b.mk.map(o=>`<span class="sw ${o.ok?'ok':'no'}">${esc(o.w)}</span>`).join(' '):esc(l.es)} ${sayBtn(l.es)}</div><div class="mut">${l.nl}</div>${b?`<p class="mut" style="margin:4px 0">Ik hoorde: ${esc(b.a)}</p>`:'<p class="mut" style="margin:4px 0">Zei je het ongeveer zo?</p>'}<div class="row" style="margin-top:8px">${b?`<button class="pri" data-rpr="${b.r?1:0}">Verder</button>${SRK&&b.r<2?'<button data-rpo>Opnieuw</button>':''}${b.r?'':'<button data-rpr="1">Ik zei het goed</button>'}`:'<button class="pri" data-rpr="1">Ging goed</button><button data-rpr="0">Nog lastig</button>'}</div>`;rolZicht()}
+const rolZicht=()=>{const e=RS&&RS.el.lastElementChild;if(e){const b=e.getBoundingClientRect();if(b.bottom>innerHeight-90||b.top<60)e.scrollIntoView({block:'center',behavior:'smooth'})}};
+document.addEventListener('click',e=>{const q=s=>e.target.closest(s);
+ const st=q('.rspel');if(st){rolUit();rolKies(st.closest('.dlg'));return}
+ if(!RS||!q('.rp'))return;let b;
+ if(q('[data-rpx]')){const d=RS.d;rolUit();d.scrollIntoView({block:'nearest'});return}
+ if(b=q('[data-rol]')){Object.assign(RS,{me:b.dataset.rol,i:0,n:0,ok:0});RS.el.innerHTML='';rolStap();return}
+ if(q('[data-rpd]')){stopSay();RS.i++;rolStap();return}
+ if(q('[data-rpt]')){rolToon();return}
+ if(b=q('[data-rpm]')){const s=RS,i=s.i;hoor(s.ls[i].es,b,s.el.querySelector('.rmsg'),r=>{if(RS===s&&s.i===i)rolToon(r)});return}
+ if(q('[data-rpo]')){rolStap();return}
+ if(b=q('[data-rpr]')){const s=RS,g=+b.dataset.rpr,k=s.el.querySelector('.rnu');buzz(g);s.n++;s.ok+=g;const L=dayLog();L.q=(L.q||0)+1;if(g)L.qok=(L.qok||0)+1;save();
+  const l=s.ls[s.i];k.classList.remove('rnu');k.innerHTML=`<b>Jij (${esc(l.w)})</b><div lang="${TL.lc}">${esc(l.es)} ${sayBtn(l.es)}</div>`;s.i++;rolStap()}});
+window.addEventListener('hashchange',()=>{RS=null});
 function pickS(){const m=qMode();const pool=EXS.filter(x=>inPool(x.ch)&&(n=>m==='bouwen'?n>=3&&n<=12:m==='spreken'?n>=2&&n<=10:n>=2&&n<=11)(toks(x.es).length)&&!/[=→…]|___/.test(x.es));if(!pool.length)return null;
  const x=pool[Math.floor(Math.random()*pool.length)];const t=toks(x.es);let sh=t.map((w,i)=>{let v=w.replace(/^[¿¡«"“(]+|[.,;:!?»"”)…]+$/g,'');if(i===0&&!/^[A-ZÁÉÍÓÚÑ]{2}/.test(v)&&!(t[1]||'').match(/^[A-Z]/))v=v.charAt(0).toLowerCase()+v.slice(1);return{w:v||w,i}});for(let k=0;k<5;k++){sh.sort(()=>Math.random()-.5);if(sh.some((o,j)=>o.i!==j))break}
  return {x,t,sh,pick:[],done:null}}
@@ -788,18 +842,7 @@ function renderS(){
  const pl=$('#splay');if(pl)pl.onclick=()=>say(x.es);const sl=$('#sslow');if(sl)sl.onclick=()=>say(x.es,.6);
  const sf=$('#sf');if(sf){const si=$('#si');setTimeout(()=>si.focus({preventScroll:true}),0);sf.onsubmit=e=>{e.preventDefault();fin(check(si.value,x.es,1),si.value)}}
  const ag=$('#sagain');if(ag)ag.onclick=()=>{qs.done=null;qs.marks=null;renderS()};
- const mic=$('#smic');if(mic)mic.onclick=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition,msg=$('#smsg');
-  if(!SR){msg.textContent='Spraakherkenning werkt niet in deze browser. Gebruik Chrome of Edge op de pc, Safari op de iPhone of Chrome op Android.';return}
-  try{stopSay()}catch(e){}try{if(navigator.audioSession)navigator.audioSession.type='play-and-record'}catch(e){}const rec=new SR();rec.lang=TL.code;rec.interimResults=false;rec.maxAlternatives=4;
-  mic.disabled=true;mic.textContent='Luistert… zeg de zin';
-  rec.onresult=ev=>{const alts=[...ev.results[0]].map(a=>a.transcript);let best=null;
-   const tw=toks(x.es).map(w=>({w,k:noacc(norm(w))})).filter(o=>o.k);
-   for(const a of alts){const hw=noacc(norm(a)).split(' ').filter(Boolean);let j=0;const mk=tw.map(o=>{for(let d=0;d<4&&j+d<hw.length;d++){if(hw[j+d]===o.k){j+=d+1;return{w:o.w,ok:1}}}return{w:o.w,ok:0}});
-    const sc=mk.filter(o=>o.ok).length/Math.max(1,mk.length);if(!best||sc>best.sc)best={sc,mk,a}}
-   qs.marks=best.mk;qs.score=Math.round(best.sc*100);fin(best.sc>=.85?2:best.sc>=.6?1:0,best.a)};
-  rec.onerror=ev=>{mic.disabled=false;mic.innerHTML='&#127908; Spreek in';msg.textContent=ev.error==='not-allowed'||ev.error==='service-not-allowed'?'Geef de app toegang tot de microfoon (in de adresbalk of de instellingen) en probeer opnieuw.':ev.error==='no-speech'?'Ik hoorde niets. Probeer het nog eens, iets dichter bij de microfoon.':'Dat lukte niet ('+ev.error+'). Probeer het nog eens.'};
-  rec.onend=()=>{if(!qs.done){mic.disabled=false;mic.innerHTML='&#127908; Spreek in'}};
-  try{rec.start()}catch(e){mic.disabled=false;msg.textContent='Microfoon starten lukte niet.'}};
+ const mic=$('#smic');if(mic)mic.onclick=()=>hoor(x.es,mic,$('#smsg'),b=>{qs.marks=b.mk;qs.score=Math.round(b.sc*100);fin(b.r,b.a)});
  const ow=$('#sown');if(ow)ow.onclick=()=>{qsess.ok++;dayLog().qok++;qs.done.r=2;save();renderS()};
  const nx=$('#snext');if(nx){nx.onclick=()=>{qs=pickS();renderS();if(qMode()==='dictee'&&qs)say(qs.x.es)};setTimeout(()=>nx.focus({preventScroll:true}),0)}
 }
@@ -812,7 +855,7 @@ function renderQ(){
  <div class="txt">${md(qc.q)}</div>`;
  if(!qres){
   if(K.opts)h+=`<div class="opts" id="qopts">${mix(K.opts,qc.q).map(o=>`<button type="button" class="opt" data-o="${esc(o)}">${md(o)}</button>`).join('')}</div><div class="row" style="margin-top:10px">${K.hint?'<button id="qhint">Hint</button>':''}<button id="qskip">Weet ik niet</button></div>`;
-  else h+=`<form id="qf" class="row" style="flex-wrap:nowrap"><input type="text" id="qi" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${blanks>1?'Meerdere gaten: scheid met /':'Je antwoord'}" aria-label="Je antwoord"><button class="pri" type="submit">Check</button></form><div class="row" style="margin-top:10px">${K.hint?'<button id="qhint">Hint</button>':''}<button id="qskip">Weet ik niet</button><span class="mut">Accenten: houd een letter ingedrukt (iPhone) of typ ´ + letter.</span></div>`;
+  else h+=`<form id="qf" class="row" style="flex-wrap:nowrap"><input type="text" id="qi" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${blanks>1?'Meerdere gaten: scheid met /':'Je antwoord'}" aria-label="Je antwoord"><button class="pri" type="submit">Check</button></form><div class="row" style="margin-top:10px">${K.hint?'<button id="qhint">Hint</button>':''}<button id="qskip">Weet ik niet</button><span class="mut">Accenten: houd een letter ingedrukt (iPhone) of typ ${TL.accT||'´'} + letter.</span></div>`;
   h+=`<div class="fb" id="qhfb"></div>`;
  }else h+=`<div class="fb ${qres.r?'ok':'bad'}" style="font-size:18px;font-weight:600">${qres.r===2?TL.goed:qres.r===1?'Bijna: let op de '+BIJNA+'.':qres.v?'Niet goed.':'Het antwoord:'}</div>${qres.v&&qres.r!==2?`<p class="mut">Jij: ${esc(qres.v)}</p>`:''}${qres.r===0?errHtml(qres.v,K,qc.ch):''}<p style="font-size:18px">${md(K.a[0])} ${sayBtn(K.a[0])}${K.a.length>1?`<br><span class="mut" style="font-size:15px">Ook goed: ${K.a.slice(1).map(md).join(' · ')}</span>`:''}</p>${K.why?`<p class="why" style="font-size:15px"><b>Uitleg:</b> ${md(K.why)}</p>`:''}
  <div class="row">${!qres.r&&qres.v?'<button id="qown">Ik had het toch goed</button>':''}<button class="pri" id="qnext">Volgende vraag →</button></div><p><button class="meldb" data-meld="q">Klopt deze vraag niet? Meld het</button></p>`;

@@ -312,6 +312,65 @@
   "De **@** heet *arroba* en de punt in een e-mailadres *punto*: *marc arroba correo punto com*."
  ],
  [
+  "h3",
+  "Gesprek: inchecken in een hotel"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Carmen",
+    "Buenas tardes. ¿Cómo se llama usted?",
+    "Goedemiddag. Hoe heet u?"
+   ],
+   [
+    "Daan",
+    "Me llamo Daan.",
+    "Ik heet Daan."
+   ],
+   [
+    "Carmen",
+    "¿Cómo se escribe, por favor?",
+    "Hoe schrijf je dat, alstublieft?"
+   ],
+   [
+    "Daan",
+    "De, a, a, ene.",
+    "D, a, a, n."
+   ],
+   [
+    "Carmen",
+    "Muchas gracias. ¿Y en qué ciudad vive?",
+    "Dank u wel. En in welke stad woont u?"
+   ],
+   [
+    "Daan",
+    "En Gouda: ge, o, u, de, a.",
+    "In Gouda: g, o, u, d, a."
+   ],
+   [
+    "Carmen",
+    "Perfecto. Es la habitación ocho. Aquí tiene la llave.",
+    "Perfect. Het is kamer acht. Hier hebt u de sleutel."
+   ],
+   [
+    "Daan",
+    "Gracias. ¿Hay zumo en el desayuno?",
+    "Bedankt. Is er sap bij het ontbijt?"
+   ],
+   [
+    "Carmen",
+    "Sí, zumo de naranja, piña y churros.",
+    "Ja, sinaasappelsap, ananas en churros."
+   ],
+   [
+    "Daan",
+    "¡Qué rico! Hasta mañana.",
+    "Wat lekker! Tot morgen."
+   ]
+  ]
+ ],
+ [
   "oef",
   "uitspraak-in-het-kort",
   "a",
@@ -679,7 +738,7 @@
  [
   "num",
   [
-   "Spel je voornaam, bijvoorbeeld *Marc*, in Spaanse letternamen.",
+   "Spel je voornaam, bijvoorbeeld *Daan*, in Spaanse letternamen.",
    "Spel *hotel* in Spaanse letternamen.",
    "Spel *España* in Spaanse letternamen."
   ]
@@ -713,6 +772,20 @@
     "open": true
    }
   ]
+ ],
+ [
+  "opdracht",
+  "Spreken",
+  "Stel je voor aan de balie van een hotel. Zeg hoe je heet en waar je woont, en spel allebei in het Spaans. Let op de stomme h en de j-klank van ll.",
+  [
+   "me llamo …",
+   "se escribe …",
+   "vivo en …",
+   "hache",
+   "ka"
+  ],
+  "Hola, me llamo Anouk. Se escribe a, ene, o, u, ka. Vivo en Haarlem. Se escribe hache, a, a, erre, ele, e, eme. Haarlem está cerca de la playa.",
+  "Hallo, ik heet Anouk. Dat schrijf je a, n, o, u, k. Ik woon in Haarlem. Dat schrijf je h, a, a, r, l, e, m. Haarlem ligt vlak bij het strand."
  ],
  [
   "h2",
@@ -1055,8 +1128,8 @@
   [
    [
     "Elena",
-    "Hola, Marc, soy Elena, de la tienda de deportes. Te llamo porque las zapatillas que encargaste ya han llegado, pero, a ver, hay un pequeño problema: nos han mandado el cuarenta y cuatro y tú pediste el cuarenta y tres.",
-    "Hoi Marc, met Elena van de sportwinkel. Ik bel je omdat de hardloopschoenen die je had besteld binnen zijn, maar, even kijken, er is een klein probleem: ze hebben ons maat vierenveertig gestuurd en jij had drieënveertig besteld."
+    "Hola, Daan, soy Elena, de la tienda de deportes. Te llamo porque las zapatillas que encargaste ya han llegado, pero, a ver, hay un pequeño problema: nos han mandado el cuarenta y cuatro y tú pediste el cuarenta y tres.",
+    "Hoi Daan, met Elena van de sportwinkel. Ik bel je omdat de hardloopschoenen die je had besteld binnen zijn, maar, even kijken, er is een klein probleem: ze hebben ons maat vierenveertig gestuurd en jij had drieënveertig besteld."
    ],
    [
     "Elena",
@@ -1075,10 +1148,10 @@
   "num",
   [
    "¿Por qué llama Elena? a) Las zapatillas no han llegado. b) Las zapatillas no son del número correcto. c) Las zapatillas son más caras.",
-   "¿Qué le propone a Marc? a) Que vaya a probárselas. b) Que las devuelva por correo. c) Que elija otro modelo.",
-   "Si Marc quiere el otro número, las zapatillas … a) llegarán mañana. b) tardarán una semana más. c) costarán más.",
+   "¿Qué le propone a Daan? a) Que vaya a probárselas. b) Que las devuelva por correo. c) Que elija otro modelo.",
+   "Si Daan quiere el otro número, las zapatillas … a) llegarán mañana. b) tardarán una semana más. c) costarán más.",
    "¿Hasta qué hora está abierta la tienda? a) Hasta las ocho. b) Hasta las ocho y media. c) Hasta las nueve y media.",
-   "¿Cuándo puede ir Marc a la tienda? a) Mañana por la tarde. b) Mañana por la mañana. c) Dentro de una semana."
+   "¿Cuándo puede ir Daan a la tienda? a) Mañana por la tarde. b) Mañana por la mañana. c) Dentro de una semana."
   ]
  ],
  [
@@ -1097,7 +1170,7 @@
      "b",
      "c"
     ],
-    "why": "Elena zegt dat ze maat 44 hebben gestuurd, terwijl Marc 43 bestelde: het is dus de verkeerde maat (*número correcto*).",
+    "why": "Elena zegt dat ze maat 44 hebben gestuurd, terwijl Daan 43 bestelde: het is dus de verkeerde maat (*número correcto*).",
     "fout": {
      "a": "De schoenen zijn wel aangekomen: Elena zegt *ya han llegado*.",
      "c": "Over de prijs wordt niets gezegd; het probleem is de maat (44 in plaats van 43)."
@@ -1528,6 +1601,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Spreken",
+  "Spreek een voicemail van ongeveer 20 seconden in voor een vriendin: waar je bent, waar je op haar wacht en of ze tijd heeft. Neem jezelf op en luister terug: rolt de rr, is de h stom, gaat je stem omhoog bij de vraag en plak je klinkers aan elkaar?",
+  [
+   "perro",
+   "ahora estoy en …",
+   "te espero en …",
+   "¿Tienes un rato …? ↗",
+   "llámame"
+  ],
+  "Hola, Carmen, soy Diego. Ahora estoy en el parque con mi perro. Te espero en la entrada, al lado del quiosco. ¿Tienes un rato para dar un paseo? Si no puedes, llámame antes de la una. ¡Hasta luego!",
+  "Hoi Carmen, met Diego. Ik ben nu in het park met mijn hond. Ik wacht op je bij de ingang, naast de kiosk. Heb je even tijd om een wandeling te maken? Als je niet kunt, bel me dan voor één uur. Tot straks!"
+ ],
+ [
   "h2",
   "lidwoorden-en-geslacht",
   "Lidwoorden en geslacht",
@@ -1806,6 +1893,55 @@
    ]
   ]
  },
+ [
+  "h3",
+  "Gesprek: de tas inpakken voor het strand"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Marta",
+    "¿Tienes las toallas y la crema?",
+    "Heb je de handdoeken en de zonnebrandcrème?"
+   ],
+   [
+    "Pablo",
+    "Tengo las toallas, pero no la crema.",
+    "Ik heb de handdoeken, maar niet de zonnebrandcrème."
+   ],
+   [
+    "Marta",
+    "La crema está en la mochila.",
+    "De zonnebrandcrème zit in de rugzak."
+   ],
+   [
+    "Pablo",
+    "Ah, sí. ¿Y los bocadillos?",
+    "O ja. En de broodjes?"
+   ],
+   [
+    "Marta",
+    "Están en la nevera, con unas botellas de agua.",
+    "Die liggen in de koelkast, bij een paar flessen water."
+   ],
+   [
+    "Pablo",
+    "¡Perfecto! También necesito un lápiz.",
+    "Perfect! Ik heb ook een potlood nodig."
+   ],
+   [
+    "Marta",
+    "¿Un lápiz para la playa?",
+    "Een potlood voor het strand?"
+   ],
+   [
+    "Pablo",
+    "Sí, para los crucigramas del periódico.",
+    "Ja, voor de kruiswoordpuzzels uit de krant."
+   ]
+  ]
+ ],
  [
   "oef",
   "lidwoorden-en-geslacht",
@@ -2224,6 +2360,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Schrijven",
+  "Wat zit er in je tas en waar ga je vandaag naartoe? Schrijf vier zinnen en zet bij elk ding het juiste lidwoord.",
+  [
+   "un / una",
+   "unos / unas",
+   "el / la",
+   "los / las",
+   "al / del"
+  ],
+  "En mi mochila hay un libro, una botella de agua y unas galletas. El libro es de la biblioteca. Las llaves están en el bolsillo de la chaqueta. Hoy voy al centro con la mochila.",
+  "In mijn rugzak zitten een boek, een fles water en een paar koekjes. Het boek is van de bibliotheek. De sleutels zitten in de zak van de jas. Vandaag ga ik met de rugzak naar het centrum."
+ ],
+ [
   "h2",
   "persoonlijke-voornaamwoorden-en-zinsbouw",
   "Persoonlijke voornaamwoorden en zinsbouw",
@@ -2416,6 +2566,60 @@
    [
     "No, no hablo inglés.",
     "Nee, ik spreek geen Engels."
+   ]
+  ]
+ ],
+ [
+  "h3",
+  "Gesprek: kennismaken op de camping"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Lucía",
+    "Hola, yo soy Lucía. ¿Vosotros sois holandeses?",
+    "Hallo, ik ben Lucía. Zijn jullie Nederlanders?"
+   ],
+   [
+    "Daan",
+    "Yo sí, pero ella es belga.",
+    "Ik wel, maar zij is Belgische."
+   ],
+   [
+    "Lucía",
+    "¡Qué bien! ¿Y tú hablas español?",
+    "Wat leuk! En spreek jij Spaans?"
+   ],
+   [
+    "Daan",
+    "Yo hablo un poco. Ella habla muy bien.",
+    "Ik spreek een beetje. Zij spreekt heel goed."
+   ],
+   [
+    "Lucía",
+    "Nosotros vamos a la piscina. ¿Y vosotros?",
+    "Wij gaan naar het zwembad. En jullie?"
+   ],
+   [
+    "Daan",
+    "Ella va a la piscina, pero yo no.",
+    "Zij gaat naar het zwembad, maar ik niet."
+   ],
+   [
+    "Lucía",
+    "¿Tú no? ¿Por qué?",
+    "Jij niet? Waarom?"
+   ],
+   [
+    "Daan",
+    "Porque hoy cocino yo.",
+    "Omdat ík vandaag kook."
+   ],
+   [
+    "Lucía",
+    "¡Perfecto! Entonces nosotros comemos con vosotros.",
+    "Perfect! Dan eten wij met jullie mee."
    ]
   ]
  ],
@@ -2781,6 +2985,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Spreken",
+  "Vertel in vijf zinnen over jezelf en een paar vrienden of familieleden. Laat het voornaamwoord weg als het duidelijk is, en gebruik het bij een tegenstelling.",
+  [
+   "yo",
+   "ella / él",
+   "nosotros",
+   "ellos",
+   "pero"
+  ],
+  "Soy de Groningen y trabajo en una escuela. Mi amiga Marta es de Málaga. Ella habla inglés y yo hablo español. Nosotros cocinamos los sábados, pero mis hermanos no. Ellos comen en un restaurante.",
+  "Ik kom uit Groningen en werk op een school. Mijn vriendin Marta komt uit Málaga. Zij spreekt Engels en ik spreek Spaans. Wij koken op zaterdag, maar mijn broers niet. Zij eten in een restaurant."
+ ],
+ [
   "h2",
   "regelmatige-werkwoorden-tegenwoordige-tijd",
   "Regelmatige werkwoorden: tegenwoordige tijd",
@@ -3036,6 +3254,55 @@
  [
   "tip",
   "Een **-ar**-werkwoord heeft in het meervoud nosotros-vorm **-amos**, een **-er**-werkwoord **-emos**, een **-ir**-werkwoord **-imos**. Met die klinker hoor je meteen om welke groep het gaat."
+ ],
+ [
+  "h3",
+  "Gesprek: een nieuwe huisgenoot"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Sofía",
+    "Hola, Daan. ¿Trabajas o estudias?",
+    "Hoi Daan. Werk je of studeer je?"
+   ],
+   [
+    "Daan",
+    "Trabajo en una librería y estudio por la noche.",
+    "Ik werk in een boekwinkel en ik studeer ’s avonds."
+   ],
+   [
+    "Sofía",
+    "¡Qué interesante! ¿Qué estudias?",
+    "Wat interessant! Wat studeer je?"
+   ],
+   [
+    "Daan",
+    "Español. Leo novelas y aprendo mucho.",
+    "Spaans. Ik lees romans en leer veel."
+   ],
+   [
+    "Sofía",
+    "¡Genial! Aquí cocinamos juntos los jueves.",
+    "Geweldig! Hier koken we op donderdag samen."
+   ],
+   [
+    "Daan",
+    "¡Qué bien! ¿A qué hora cenáis?",
+    "Wat leuk! Hoe laat eten jullie ’s avonds?"
+   ],
+   [
+    "Sofía",
+    "A las nueve. Yo compro pescado y Pablo cocina.",
+    "Om negen uur. Ik koop vis en Pablo kookt."
+   ],
+   [
+    "Daan",
+    "Perfecto. Entonces yo preparo el postre.",
+    "Perfect. Dan maak ik het toetje."
+   ]
+  ]
  ],
  [
   "oef",
@@ -3319,7 +3586,7 @@
    "¿___ (tú) agua o zumo? (beber)",
    "Yo ___ en una casa pequeña. (vivir)",
    "¿Vosotros ___ pan en la panadería? (comprar)",
-   "Los domingos Marc ___ diez kilómetros. (correr)",
+   "Los domingos Daan ___ diez kilómetros. (correr)",
    "Mis padres ___ muchos libros. (leer)"
   ]
  ],
@@ -3384,10 +3651,10 @@
     "a": [
      "corre"
     ],
-    "why": "*Marc* is een hij (derde persoon enkelvoud), dus *correr* wordt *corre*.",
+    "why": "*Daan* is een hij (derde persoon enkelvoud), dus *correr* wordt *corre*.",
     "fout": {
-     "corro": "*Corro* is de yo-vorm; het onderwerp is *Marc*.",
-     "corren": "*Corren* is meervoud, terwijl *Marc* enkelvoud is."
+     "corro": "*Corro* is de yo-vorm; het onderwerp is *Daan*.",
+     "corren": "*Corren* is meervoud, terwijl *Daan* enkelvoud is."
     }
    },
    {
@@ -3502,6 +3769,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Schrijven",
+  "Beschrijf in vijf zinnen een gewone zaterdag. Gebruik werkwoorden op -ar, -er en -ir, en minstens één keer de wij-vorm.",
+  [
+   "desayunar",
+   "comprar",
+   "comer",
+   "correr",
+   "escribir"
+  ],
+  "Los sábados desayuno en casa y leo las noticias. Después compro fruta en el mercado. A mediodía como con mi hermana; ella vive cerca. Por la tarde corremos en el parque. Por la noche cocino y escribo mensajes a mis amigos.",
+  "Op zaterdag ontbijt ik thuis en lees ik het nieuws. Daarna koop ik fruit op de markt. Tussen de middag eet ik met mijn zus; zij woont dichtbij. ’s Middags lopen we hard in het park. ’s Avonds kook ik en schrijf ik berichten aan mijn vrienden."
+ ],
+ [
   "h2",
   "ser-estar-hay-en",
   "Ser, estar, hay en tener",
@@ -3608,7 +3889,7 @@
  [
   "bullets",
   [
-   "**Identiteit en beroep:** *Soy Marc. Soy panadero.*",
+   "**Identiteit en beroep:** *Soy Daan. Soy panadero.*",
    "**Afkomst en nationaliteit:** *Soy de Utrecht. Es holandés.* ",
    "**Eigenschappen en uiterlijk:** *Mi hermano es alto y muy simpático.*",
    "**Materiaal en bezit:** *La mesa es de madera. El coche es de mi padre.*",
@@ -3940,6 +4221,55 @@
   ]
  ],
  [
+  "h3",
+  "Gesprek: elkaar zoeken in het park"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Lucía",
+    "Javier, ya estoy en el parque. ¿Y tú?",
+    "Javier, ik ben al in het park. En jij?"
+   ],
+   [
+    "Javier",
+    "Yo estoy en la entrada. Hay mucha gente.",
+    "Ik ben bij de ingang. Er zijn veel mensen."
+   ],
+   [
+    "Lucía",
+    "Estoy cerca de la fuente, con mi prima.",
+    "Ik ben vlak bij de fontein, met mijn nicht."
+   ],
+   [
+    "Javier",
+    "¿Hay una fuente? ¿Es grande?",
+    "Is er een fontein? Is hij groot?"
+   ],
+   [
+    "Lucía",
+    "Sí, es grande y muy antigua. ¿Tienes hambre?",
+    "Ja, hij is groot en heel oud. Heb je honger?"
+   ],
+   [
+    "Javier",
+    "Tengo mucha hambre y un poco de frío.",
+    "Ik heb veel honger en heb het een beetje koud."
+   ],
+   [
+    "Lucía",
+    "Aquí hay un puesto de sopa. ¡Está muy rica!",
+    "Hier is een soepkraam. De soep is heel lekker!"
+   ],
+   [
+    "Javier",
+    "¡Perfecto! Tengo cinco euros. En un minuto estoy ahí.",
+    "Perfect! Ik heb vijf euro. Over een minuut ben ik daar."
+   ]
+  ]
+ ],
+ [
   "oef",
   "ser-estar-hay-en",
   "a",
@@ -4114,7 +4444,7 @@
   [
    "Mi hermano ___ aburrido porque no tiene nada que hacer. (verveelt zich) (es / está)",
    "Mi profesor ___ muy aburrido, nadie le escucha. (saai) (es / está)",
-   "Marc ___ listo para salir. (klaar) (es / está)",
+   "Daan ___ listo para salir. (klaar) (es / está)",
    "Mi hija ___ muy lista, siempre saca buenas notas. (slim) (es / está)",
    "Hoy mi abuelo ___ malo y se queda en la cama. (ziek) (es / está)"
   ]
@@ -4430,6 +4760,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Spreken",
+  "Stel jezelf voor en vertel iets over je woonplaats: wie je bent, hoe oud je bent, waar de plaats ligt, wat er is en hoe je je vandaag voelt.",
+  [
+   "soy",
+   "tengo … años",
+   "está",
+   "hay",
+   "estoy"
+  ],
+  "Me llamo Sofía y soy enfermera. Tengo treinta y un años. Mi ciudad es pequeña y está cerca del mar. Hay dos parques y un mercado. Hoy estoy contenta porque tengo el día libre.",
+  "Ik heet Sofía en ik ben verpleegster. Ik ben eenendertig jaar. Mijn stad is klein en ligt vlak bij zee. Er zijn twee parken en een markt. Vandaag ben ik blij omdat ik een vrije dag heb."
+ ],
+ [
   "h2",
   "bijvoeglijke-naamwoorden",
   "Bijvoeglijke naamwoorden",
@@ -4742,6 +5086,55 @@
    [
     "Necesito unas zapatillas de correr nuevas.",
     "Ik heb nieuwe hardloopschoenen nodig."
+   ]
+  ]
+ ],
+ [
+  "h3",
+  "Gesprek: bij de gevonden voorwerpen"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Carmen",
+    "Buenos días. ¿Cómo es su maleta?",
+    "Goedemorgen. Hoe ziet uw koffer eruit?"
+   ],
+   [
+    "Daan",
+    "Es una maleta grande y azul.",
+    "Het is een grote blauwe koffer."
+   ],
+   [
+    "Carmen",
+    "Hay tres maletas azules. ¿Es nueva?",
+    "Er zijn drie blauwe koffers. Is hij nieuw?"
+   ],
+   [
+    "Daan",
+    "No, es vieja y un poco sucia.",
+    "Nee, hij is oud en een beetje vies."
+   ],
+   [
+    "Carmen",
+    "¿Hay ropa dentro?",
+    "Zit er kleding in?"
+   ],
+   [
+    "Daan",
+    "Sí, unos pantalones negros y una camisa verde.",
+    "Ja, een zwarte broek en een groen overhemd."
+   ],
+   [
+    "Carmen",
+    "¡Aquí está! Es una maleta muy pesada.",
+    "Hier is hij! Het is een heel zware koffer."
+   ],
+   [
+    "Daan",
+    "¡Muchas gracias! Es usted muy amable.",
+    "Heel erg bedankt! U bent heel vriendelijk."
    ]
   ]
  ],
@@ -5153,6 +5546,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Schrijven",
+  "Beschrijf in vijf zinnen je huis, je buurt en een van je buren. Gebruik minstens vijf bijvoeglijke naamwoorden en let op de uitgang.",
+  [
+   "pequeño/a",
+   "cómodo/a",
+   "simpático/a",
+   "trabajador(a)",
+   "un buen …"
+  ],
+  "Vivo en una casa pequeña con un jardín bonito. La cocina es moderna y los muebles son cómodos. Mi vecina es una mujer simpática y trabajadora. Tiene un perro viejo y tranquilo. Es un buen barrio.",
+  "Ik woon in een klein huis met een mooie tuin. De keuken is modern en de meubels zijn comfortabel. Mijn buurvrouw is een aardige en hardwerkende vrouw. Ze heeft een oude, rustige hond. Het is een goede buurt."
+ ],
+ [
   "h2",
   "getallen-klok-en-datum",
   "Getallen, klok en datum",
@@ -5488,6 +5895,55 @@
    [
     "Pasado mañana es el primer día de las vacaciones.",
     "Overmorgen is de eerste dag van de vakantie."
+   ]
+  ]
+ ],
+ [
+  "h3",
+  "Gesprek: een afspraak bij de tandarts"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Marta",
+    "Clínica dental, buenos días.",
+    "Tandartspraktijk, goedemorgen."
+   ],
+   [
+    "Diego",
+    "Hola, quiero una cita para mayo, por favor.",
+    "Hallo, ik wil graag een afspraak voor mei."
+   ],
+   [
+    "Marta",
+    "¿El martes doce a las diez y cuarto?",
+    "Dinsdag de twaalfde om kwart over tien?"
+   ],
+   [
+    "Diego",
+    "No puedo. Los martes trabajo hasta las dos.",
+    "Dan kan ik niet. Op dinsdag werk ik tot twee uur."
+   ],
+   [
+    "Marta",
+    "¿Y el jueves catorce a las cuatro y media?",
+    "En donderdag de veertiende om half vijf?"
+   ],
+   [
+    "Diego",
+    "Sí, perfecto. ¿Cuánto cuesta la consulta?",
+    "Ja, perfect. Hoeveel kost het consult?"
+   ],
+   [
+    "Marta",
+    "Sesenta y dos euros. ¿Su fecha de nacimiento?",
+    "Tweeënzestig euro. Wat is uw geboortedatum?"
+   ],
+   [
+    "Diego",
+    "El tres de octubre de mil novecientos noventa.",
+    "Drie oktober negentienhonderdnegentig."
    ]
   ]
  ],
@@ -5836,6 +6292,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Spreken",
+  "Vertel hardop wat er deze week in je agenda staat. Noem de datum van vandaag, minstens drie tijden en één leeftijd.",
+  [
+   "hoy es …",
+   "de … a …",
+   "el jueves a las …",
+   "tiene … años",
+   "a la una"
+  ],
+  "Hoy es martes, nueve de junio. Trabajo de nueve a cinco y media. El jueves a las siete menos cuarto tengo clase de español. El sábado es el cumpleaños de mi madre: cumple sesenta y ocho años. La comida es a la una.",
+  "Vandaag is het dinsdag 9 juni. Ik werk van negen tot half zes. Donderdag om kwart voor zeven heb ik Spaanse les. Zaterdag is mijn moeder jarig: ze wordt achtenzestig. De lunch is om één uur."
+ ],
+ [
   "h2",
   "bezittelijke-voornaamwoorden",
   "Bezittelijke voornaamwoorden",
@@ -6063,6 +6533,55 @@
    ]
   ]
  },
+ [
+  "h3",
+  "Gesprek: opruimen na het feest"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Sofía",
+    "Javier, ¿esta chaqueta es tuya?",
+    "Javier, is deze jas van jou?"
+   ],
+   [
+    "Javier",
+    "No, la mía es negra. ¿Es de tu hermano?",
+    "Nee, de mijne is zwart. Is hij van je broer?"
+   ],
+   [
+    "Sofía",
+    "No, su chaqueta está en el coche.",
+    "Nee, zijn jas ligt in de auto."
+   ],
+   [
+    "Javier",
+    "¿Y estas gafas de sol? ¿Son vuestras?",
+    "En deze zonnebril? Is die van jullie?"
+   ],
+   [
+    "Sofía",
+    "Sí, son de mi madre. ¡Gracias!",
+    "Ja, die is van mijn moeder. Bedankt!"
+   ],
+   [
+    "Javier",
+    "Nuestros amigos son un desastre.",
+    "Onze vrienden zijn een ramp."
+   ],
+   [
+    "Sofía",
+    "¡Y tú también! Tu móvil está en la nevera.",
+    "En jij ook! Je telefoon ligt in de koelkast."
+   ],
+   [
+    "Javier",
+    "¿El mío? ¡Qué vergüenza!",
+    "De mijne? Wat gênant!"
+   ]
+  ]
+ ],
  [
   "oef",
   "bezittelijke-voornaamwoorden",
@@ -6388,6 +6907,20 @@
     "open": true
    }
   ]
+ ],
+ [
+  "opdracht",
+  "Schrijven",
+  "Vergelijk in vijf zinnen jouw huis of gezin met dat van een familielid of vriend. Gebruik korte én lange bezittelijke voornaamwoorden.",
+  [
+   "mi / mis",
+   "su / sus",
+   "nuestro/a",
+   "el suyo / la suya",
+   "un amigo mío"
+  ],
+  "Mi hermana y su marido viven en Zwolle. Sus hijos tienen cinco y siete años. Nuestra casa es pequeña, pero la suya es muy grande. Un amigo mío vive en su calle. Su perro juega siempre con el nuestro.",
+  "Mijn zus en haar man wonen in Zwolle. Hun kinderen zijn vijf en zeven jaar. Ons huis is klein, maar dat van hen is heel groot. Een vriend van mij woont in hun straat. Zijn hond speelt altijd met de onze."
  ],
  [
   "h2n",
@@ -6833,6 +7366,55 @@
   ]
  },
  [
+  "h3",
+  "Gesprek: een lege koelkast op zondag"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Pablo",
+    "¿Hay algo de comer en la cocina?",
+    "Is er iets te eten in de keuken?"
+   ],
+   [
+    "Anouk",
+    "No, no tenemos nada. Solo agua.",
+    "Nee, we hebben niets. Alleen water."
+   ],
+   [
+    "Pablo",
+    "¿Nada? ¿Nadie hace la compra en esta casa?",
+    "Niets? Doet niemand boodschappen in dit huis?"
+   ],
+   [
+    "Anouk",
+    "Yo siempre cocino, pero tú no compras nada.",
+    "Ik kook altijd, maar jij koopt niets."
+   ],
+   [
+    "Pablo",
+    "Tienes razón. ¿Hay alguna tienda abierta?",
+    "Je hebt gelijk. Is er een winkel open?"
+   ],
+   [
+    "Anouk",
+    "Hoy es domingo. No hay ninguna tienda abierta.",
+    "Het is vandaag zondag. Er is geen enkele winkel open."
+   ],
+   [
+    "Pablo",
+    "Y no tenemos ni pan ni huevos. ¿Y la vecina?",
+    "En we hebben geen brood en geen eieren. En de buurvrouw?"
+   ],
+   [
+    "Anouk",
+    "¡Buena idea! Ella siempre tiene algo rico.",
+    "Goed idee! Zij heeft altijd iets lekkers."
+   ]
+  ]
+ ],
+ [
   "oef",
   "ontkenning-en-onbepaalde-woorden",
   "a",
@@ -7232,6 +7814,20 @@
     "open": true
    }
   ]
+ ],
+ [
+  "opdracht",
+  "Spreken",
+  "Vertel in vijf zinnen over jezelf, een vriend en je straat: wat jullie niet doen, wat je niet meer hebt en wat er niet is.",
+  [
+   "tampoco",
+   "nunca",
+   "ya no",
+   "ningún / ninguna",
+   "todos los …"
+  ],
+  "Yo no como carne y mi amigo Diego tampoco. Nunca cenamos en restaurantes caros. Ya no tengo coche, pero tengo una bicicleta. En mi calle no hay ninguna tienda. Todos los domingos hago algo con mi familia.",
+  "Ik eet geen vlees en mijn vriend Diego ook niet. We eten nooit in dure restaurants. Ik heb geen auto meer, maar ik heb een fiets. In mijn straat is geen enkele winkel. Elke zondag doe ik iets met mijn familie."
  ],
  [
   "h2",
@@ -8010,6 +8606,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Schrijven",
+  "Je wilt een maand een kamer huren bij Carmen in Salamanca. Schrijf haar een berichtje met vijf vragen over de kamer, de prijs en het huis.",
+  [
+   "dónde",
+   "cuánto",
+   "cuántas",
+   "con quién",
+   "a qué hora"
+  ],
+  "Hola, Carmen: ¿Dónde está la habitación exactamente? ¿Cuánto cuesta al mes? ¿Cuántas personas viven en la casa? ¿Con quién comparto el baño? ¿A qué hora cenáis normalmente? ¡Gracias!",
+  "Hallo Carmen, waar is de kamer precies? Hoeveel kost hij per maand? Hoeveel mensen wonen er in het huis? Met wie deel ik de badkamer? Hoe laat eten jullie normaal gesproken ’s avonds? Bedankt!"
+ ],
+ [
   "h2",
   "aanwijzende-voornaamwoorden",
   "Aanwijzende voornaamwoorden",
@@ -8243,6 +8853,55 @@
    ]
   ]
  },
+ [
+  "h3",
+  "Gesprek: op de rommelmarkt"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Anouk",
+    "Perdone, ¿cuánto cuesta esta lámpara?",
+    "Neemt u me niet kwalijk, hoeveel kost deze lamp?"
+   ],
+   [
+    "Diego",
+    "¿Esa pequeña? Quince euros.",
+    "Die kleine? Vijftien euro."
+   ],
+   [
+    "Anouk",
+    "¿Y aquellas sillas de allí?",
+    "En die stoelen daarginds?"
+   ],
+   [
+    "Diego",
+    "Aquellas cuestan cuarenta euros. Son muy antiguas.",
+    "Die daarginds kosten veertig euro. Ze zijn heel oud."
+   ],
+   [
+    "Anouk",
+    "Uf, son caras. ¿Y esto? ¿Es un reloj?",
+    "Oef, ze zijn duur. En dit? Is dit een klok?"
+   ],
+   [
+    "Diego",
+    "Sí, eso es un reloj de cocina. Funciona muy bien.",
+    "Ja, dat is een keukenklok. Hij werkt heel goed."
+   ],
+   [
+    "Anouk",
+    "¡Qué bonito! Quiero este reloj, por favor.",
+    "Wat mooi! Ik wil deze klok, alstublieft."
+   ],
+   [
+    "Diego",
+    "Muy bien. Con esa lámpara, veinticinco euros.",
+    "Prima. Met die lamp erbij vijfentwintig euro."
+   ]
+  ]
+ ],
  [
   "oef",
   "aanwijzende-voornaamwoorden",
@@ -8570,6 +9229,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Spreken",
+  "Je staat op een plein en laat een vriend de omgeving zien. Wijs vier dingen of mensen aan: dichtbij, iets verder en ver weg.",
+  [
+   "este / esta",
+   "ese / esa",
+   "aquel / aquella",
+   "aquí · ahí · allí",
+   "esta noche"
+  ],
+  "Mira, estamos en la plaza. Este café de aquí es muy tranquilo. Esa chica de ahí vende flores. Aquella torre de allí es muy antigua. Esta noche cenamos en ese restaurante italiano.",
+  "Kijk, we zijn op het plein. Dit café hier is heel rustig. Dat meisje daar verkoopt bloemen. Die toren daarginds is heel oud. Vanavond eten we in dat Italiaanse restaurant."
+ ],
+ [
   "h2",
   "bijwoorden-muy-en-mucho",
   "Bijwoorden, muy en mucho",
@@ -8846,6 +9519,60 @@
  [
   "let",
   "**Muy** kun je niet los gebruiken en ook niet voor een werkwoord. *¿Es caro? — Sí, mucho.* (niet *sí, muy*). En *mucho* nooit voor een gewoon bijvoeglijk naamwoord: *muy caro*, niet *mucho caro*. Alleen bij vergelijkingen mag het: *mucho más caro*."
+ ],
+ [
+  "h3",
+  "Gesprek: bijpraten over een nieuwe baan"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Marta",
+    "Daan, ¿qué tal el trabajo nuevo?",
+    "Daan, hoe is het nieuwe werk?"
+   ],
+   [
+    "Daan",
+    "Muy bien, pero trabajo mucho.",
+    "Heel goed, maar ik werk veel."
+   ],
+   [
+    "Marta",
+    "¿Siempre llegas tarde a casa?",
+    "Kom je altijd laat thuis?"
+   ],
+   [
+    "Daan",
+    "No, a veces. Normalmente llego a las siete.",
+    "Nee, soms. Meestal kom ik om zeven uur thuis."
+   ],
+   [
+    "Marta",
+    "Es bastante tarde. ¿Y tus compañeros?",
+    "Dat is vrij laat. En je collega’s?"
+   ],
+   [
+    "Daan",
+    "Son muy simpáticos, pero hablan muy rápido.",
+    "Ze zijn heel aardig, maar ze praten heel snel."
+   ],
+   [
+    "Marta",
+    "¿Entiendes todo?",
+    "Versta je alles?"
+   ],
+   [
+    "Daan",
+    "Casi todo. Ahora entiendo mucho mejor.",
+    "Bijna alles. Ik versta het nu veel beter."
+   ],
+   [
+    "Marta",
+    "¡Qué bien! Tú siempre aprendes muy rápido.",
+    "Wat goed! Jij leert altijd heel snel."
+   ]
+  ]
  ],
  [
   "oef",
@@ -9178,6 +9905,20 @@
     "open": true
    }
   ]
+ ],
+ [
+  "opdracht",
+  "Schrijven",
+  "Schrijf vijf zinnen over je eetgewoonten: hoe laat en hoe vaak je kookt, wat je veel of weinig drinkt en hoe goed je kookt.",
+  [
+   "normalmente",
+   "a veces",
+   "muy",
+   "mucho/a",
+   "bien / mal"
+  ],
+  "Normalmente ceno bastante temprano, a las seis. A veces como en un bar con mis compañeros. Siempre bebo mucha agua y poco café. Mi pareja cocina muy bien. Yo todavía cocino mal, pero aprendo rápidamente.",
+  "Normaal gesproken eet ik ’s avonds vrij vroeg, om zes uur. Soms eet ik met mijn collega’s in een bar. Ik drink altijd veel water en weinig koffie. Mijn partner kookt heel goed. Ik kook nog slecht, maar ik leer snel."
  ],
  [
   "h2",
@@ -10251,6 +10992,55 @@
   ]
  },
  [
+  "h3",
+  "Gesprek: onderweg naar een bruiloft"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Sofía",
+    "Pablo, ¿salimos ya para la boda?",
+    "Pablo, vertrekken we al naar de bruiloft?"
+   ],
+   [
+    "Pablo",
+    "Un momento, espero a mi hermano. Viene con nosotros.",
+    "Een moment, ik wacht op mijn broer. Hij gaat met ons mee."
+   ],
+   [
+    "Sofía",
+    "Ya está en el coche. ¿Tienes el regalo para los novios?",
+    "Hij zit al in de auto. Heb je het cadeau voor het bruidspaar?"
+   ],
+   [
+    "Pablo",
+    "Sí, y unas flores para la madre de Lucía.",
+    "Ja, en bloemen voor de moeder van Lucía."
+   ],
+   [
+    "Sofía",
+    "¡Qué bien! ¿Vamos por la autopista o por la costa?",
+    "Wat goed! Gaan we via de snelweg of langs de kust?"
+   ],
+   [
+    "Pablo",
+    "Por la costa. Pero depende del tráfico, claro.",
+    "Langs de kust. Maar dat hangt natuurlijk van het verkeer af."
+   ],
+   [
+    "Sofía",
+    "Tenemos que llegar al pueblo antes de las doce.",
+    "We moeten voor twaalf uur in het dorp aankomen."
+   ],
+   [
+    "Pablo",
+    "Tranquila. Por la mañana hay pocos coches.",
+    "Rustig maar. ’s Ochtends zijn er weinig auto’s."
+   ]
+  ]
+ ],
+ [
   "oef",
   "voorzetsels",
   "a",
@@ -10774,6 +11564,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Spreken",
+  "Vertel hardop hoe een gewone werkdag verloopt en wat je in het weekend doet: hoe je reist, waar je langskomt, voor wie je werkt en wie je helpt.",
+  [
+   "salir de",
+   "al",
+   "por",
+   "para",
+   "ayudar a"
+  ],
+  "Por la mañana salgo de casa a las ocho. Voy al trabajo en bici y paso por el parque. Trabajo para una editorial pequeña. Por la tarde ayudo a mi hijo con los deberes. El sábado voy a Amberes con mi madre para visitar un museo.",
+  "’s Ochtends ga ik om acht uur van huis. Ik ga op de fiets naar mijn werk en rijd door het park. Ik werk voor een kleine uitgeverij. ’s Middags help ik mijn zoon met zijn huiswerk. Zaterdag ga ik met mijn moeder naar Antwerpen om een museum te bezoeken."
+ ],
+ [
   "h2",
   "tijd-en-duur-hace",
   "Tijd en duur: hace, desde, dentro de",
@@ -10921,6 +11725,55 @@
  [
   "tip",
   "Met **hace … que no + presente** zeg je hoe lang je iets niet meer deed: *Hace tiempo que no te veo* = ik heb je al lang niet gezien."
+ ],
+ [
+  "h3",
+  "Gesprek: een oude vriend op straat"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Carmen",
+    "¡Diego! Te vi en el mercado hace dos días.",
+    "Diego! Ik zag je twee dagen geleden op de markt."
+   ],
+   [
+    "Diego",
+    "¡Carmen! Claro, trabajo en Bilbao desde marzo.",
+    "Carmen! Klopt, ik werk sinds maart in Bilbao."
+   ],
+   [
+    "Carmen",
+    "¿De verdad? Yo vivo aquí desde hace seis años.",
+    "Echt waar? Ik woon hier al zes jaar."
+   ],
+   [
+    "Diego",
+    "¡Qué casualidad! ¿Y desde cuándo tienes perro?",
+    "Wat toevallig! En sinds wanneer heb je een hond?"
+   ],
+   [
+    "Carmen",
+    "Desde el verano. Lo adopté hace cuatro meses.",
+    "Sinds de zomer. Ik heb hem vier maanden geleden geadopteerd."
+   ],
+   [
+    "Diego",
+    "¡Qué bonito es! Bueno, tengo una cita en la estación dentro de media hora.",
+    "Wat is hij mooi! Nou, ik heb over een half uur een afspraak op het station."
+   ],
+   [
+    "Carmen",
+    "Tranquilo, la estación está cerca. Llegas en cinco minutos.",
+    "Rustig maar, het station is dichtbij. Je bent er in vijf minuten."
+   ],
+   [
+    "Diego",
+    "¡Genial! Te llamo dentro de unos días.",
+    "Geweldig! Ik bel je over een paar dagen."
+   ]
+  ]
  ],
  [
   "oef",
@@ -11281,6 +12134,19 @@
     }
    }
   ]
+ ],
+ [
+  "opdracht",
+  "Schrijven",
+  "Schrijf een bericht aan een vriendin die je lang niet hebt gesproken: sinds wanneer je ergens woont en werkt, wat je kort geleden deed en wat je binnenkort gaat doen.",
+  [
+   "desde",
+   "desde hace",
+   "hace … (que)",
+   "dentro de"
+  ],
+  "Hola, Sofía: Vivo en Haarlem desde 2021 y trabajo en un hospital desde hace ocho meses. Hace dos semanas compré un piano. Hace un mes que tomo clases con una profesora muy buena. Dentro de tres semanas voy a Valencia. ¿Nos vemos allí?",
+  "Hoi Sofía, ik woon sinds 2021 in Haarlem en werk al acht maanden in een ziekenhuis. Twee weken geleden heb ik een piano gekocht. Ik heb al een maand les van een heel goede lerares. Over drie weken ga ik naar Valencia. Zien we elkaar daar?"
  ],
  [
   "h2",
@@ -12039,6 +12905,21 @@
   ]
  ],
  [
+  "opdracht",
+  "Spreken",
+  "Je kunt vanavond niet naar het etentje van Marta. Spreek een bericht in: leg uit waarom, noem nog een reden en stel iets anders voor. Gebruik ook een paar stopwoorden.",
+  [
+   "pues",
+   "es que",
+   "además",
+   "así que",
+   "primero … luego",
+   "¿vale?"
+  ],
+  "Hola, Marta. Pues mira, es que hoy no puedo ir a la cena porque mi hijo está enfermo. Además, mañana trabajo muy temprano. Tengo muchas ganas de verte, así que podemos quedar el viernes. Primero damos un paseo y luego cenamos en mi casa, ¿vale? Bueno, ¡hasta pronto!",
+  "Hoi Marta. Nou kijk, het zit zo: ik kan vandaag niet naar het etentje komen omdat mijn zoon ziek is. Bovendien werk ik morgen heel vroeg. Ik heb veel zin om je te zien, dus we kunnen vrijdag afspreken. Eerst maken we een wandeling en daarna eten we bij mij thuis, oké? Nou, tot gauw!"
+ ],
+ [
   "h2",
   "bijzinnen-que-donde-lo",
   "Bijzinnen: que, donde, lo que en si",
@@ -12221,6 +13102,55 @@
  [
   "tip",
   "**Si** (als / of, geen accent) en **sí** (ja) lijken op elkaar. *Sí, si tengo tiempo* = ja, als ik tijd heb."
+ ],
+ [
+  "h3",
+  "Gesprek: vakantiefoto’s bekijken"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Lucía",
+    "¿Quién es la mujer que lleva el sombrero?",
+    "Wie is de vrouw die de hoed draagt?"
+   ],
+   [
+    "Daan",
+    "Es mi tía. Dice que los sombreros traen suerte.",
+    "Dat is mijn tante. Ze zegt dat hoeden geluk brengen."
+   ],
+   [
+    "Lucía",
+    "¡Qué divertida! ¿Y esta es la casa donde pasáis el verano?",
+    "Wat grappig is ze! En is dit het huis waar jullie de zomer doorbrengen?"
+   ],
+   [
+    "Daan",
+    "Sí, pero no sé si volvemos este año.",
+    "Ja, maar ik weet niet of we dit jaar teruggaan."
+   ],
+   [
+    "Lucía",
+    "¿Por qué no? Creo que es un sitio precioso.",
+    "Waarom niet? Ik denk dat het een prachtige plek is."
+   ],
+   [
+    "Daan",
+    "Sí, pero lo que no me gusta es el viaje.",
+    "Ja, maar wat ik niet leuk vind, is de reis."
+   ],
+   [
+    "Lucía",
+    "Si queréis, podéis usar mi casa de Cádiz.",
+    "Als jullie willen, kunnen jullie mijn huis in Cádiz gebruiken."
+   ],
+   [
+    "Daan",
+    "¿En serio? Si tú vienes también, salimos mañana.",
+    "Echt? Als jij ook meekomt, vertrekken we morgen."
+   ]
+  ]
  ],
  [
   "oef",
@@ -12622,6 +13552,20 @@
     "why": "'Of' in een indirecte vraag is *si* zonder accent: *no sé si viene*. Met accent betekent *sí* 'ja'."
    }
   ]
+ ],
+ [
+  "opdracht",
+  "Schrijven",
+  "Beschrijf in vijf zinnen een plek waar je graag komt: wie er werkt, wat je er fijn vindt en wat je doet als het mooi weer is.",
+  [
+   "donde",
+   "que",
+   "lo que más me gusta",
+   "si + presente",
+   "creo que"
+  ],
+  "El bar donde desayuno está cerca del río. El camarero que trabaja por la mañana es muy amable. Lo que más me gusta es la tranquilidad. Si hace buen tiempo, me siento en la terraza. Creo que es el mejor sitio del barrio.",
+  "Het café waar ik ontbijt, ligt vlak bij de rivier. De ober die ’s ochtends werkt, is heel vriendelijk. Wat ik het fijnst vind, is de rust. Als het mooi weer is, ga ik op het terras zitten. Ik denk dat het de beste plek van de buurt is."
  ],
  [
   "h2n",
@@ -13126,6 +14070,55 @@
   "**Ir** is totaal onregelmatig, maar het is onmisbaar: *Voy a + infinitivo* is de gewone manier om de toekomst te zeggen: *Voy a cocinar* = ik ga koken."
  ],
  [
+  "h3",
+  "Gesprek: een etentje thuis"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Marta",
+    "El viernes hago una cena en casa. ¿Vienes?",
+    "Vrijdag geef ik thuis een etentje. Kom je?"
+   ],
+   [
+    "Javier",
+    "¡Claro que voy! Salgo del trabajo a las siete.",
+    "Natuurlijk kom ik! Ik ga om zeven uur weg van mijn werk."
+   ],
+   [
+    "Marta",
+    "Perfecto. ¿Conoces a mis primas de Murcia?",
+    "Perfect. Ken je mijn nichten uit Murcia?"
+   ],
+   [
+    "Javier",
+    "No, todavía no. ¿Pongo yo el vino?",
+    "Nee, nog niet. Zal ik voor de wijn zorgen?"
+   ],
+   [
+    "Marta",
+    "Sí, gracias. Yo pongo la comida y la música.",
+    "Ja, graag. Ik zorg voor het eten en de muziek."
+   ],
+   [
+    "Javier",
+    "¿Y qué dicen tus vecinos?",
+    "En wat zeggen je buren?"
+   ],
+   [
+    "Marta",
+    "No dicen nada. ¡Ellos también vienen!",
+    "Ze zeggen niets. Zij komen ook!"
+   ],
+   [
+    "Javier",
+    "Entonces pongo dos botellas. No sé cuántos somos.",
+    "Dan zorg ik voor twee flessen. Ik weet niet met hoeveel we zijn."
+   ]
+  ]
+ ],
+ [
   "oef",
   "onregelmatige-werkwoorden-in-de",
   "a",
@@ -13613,6 +14606,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Spreken",
+  "Vertel hardop hoe je ochtend verloopt, van het moment dat je van huis gaat tot je aan het werk bent. Gebruik minstens vijf onregelmatige ik-vormen.",
+  [
+   "salgo",
+   "cojo",
+   "veo",
+   "pongo",
+   "digo"
+  ],
+  "Salgo de casa a las siete y cojo el tren. Conozco a muchos pasajeros porque hago el mismo viaje cada día. Veo el mar desde la ventanilla. En la oficina pongo la radio y hago café. Cuando llegan mis compañeros, digo «buenos días» y empiezo a trabajar.",
+  "Ik ga om zeven uur van huis en neem de trein. Ik ken veel passagiers omdat ik elke dag dezelfde reis maak. Ik zie de zee vanuit het treinraam. Op kantoor zet ik de radio aan en zet ik koffie. Als mijn collega’s aankomen, zeg ik ‘goedemorgen’ en begin ik te werken."
+ ],
+ [
   "h2",
   "stamveranderende-werkwoorden",
   "Stamveranderende werkwoorden",
@@ -13884,6 +14891,55 @@
    ]
   ]
  },
+ [
+  "h3",
+  "Gesprek: padel of een nieuw bed"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Diego",
+    "¿Quieres jugar al pádel esta tarde?",
+    "Wil je vanmiddag padellen?"
+   ],
+   [
+    "Sofía",
+    "Quiero, pero no puedo. Me duele la espalda.",
+    "Ik wil wel, maar ik kan niet. Mijn rug doet pijn."
+   ],
+   [
+    "Diego",
+    "¿Otra vez? ¿Duermes bien?",
+    "Alweer? Slaap je goed?"
+   ],
+   [
+    "Sofía",
+    "No, duermo fatal. Pienso comprar otra cama.",
+    "Nee, ik slaap vreselijk. Ik ben van plan een ander bed te kopen."
+   ],
+   [
+    "Diego",
+    "Buena idea, pero las camas cuestan mucho.",
+    "Goed idee, maar bedden kosten veel."
+   ],
+   [
+    "Sofía",
+    "Sí, pero prefiero pagar más y dormir bien.",
+    "Ja, maar ik wil liever meer betalen en goed slapen."
+   ],
+   [
+    "Diego",
+    "Te entiendo. La tienda de camas cierra a las nueve.",
+    "Ik begrijp je. De beddenwinkel sluit om negen uur."
+   ],
+   [
+    "Sofía",
+    "¡Perfecto! ¿Puedes venir conmigo esta tarde?",
+    "Perfect! Kun je vanmiddag met me meekomen?"
+   ]
+  ]
+ ],
  [
   "oef",
   "stamveranderende-werkwoorden",
@@ -14592,6 +15648,55 @@
   ]
  ],
  [
+  "h3",
+  "Gesprek: de woonkamer schilderen"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Pablo",
+    "Este sábado voy a pintar el salón.",
+    "Komende zaterdag ga ik de woonkamer schilderen."
+   ],
+   [
+    "Lucía",
+    "¿Vas a pintar tú solo? Puedo ayudarte.",
+    "Ga je in je eentje schilderen? Ik kan je helpen."
+   ],
+   [
+    "Pablo",
+    "¡Genial! Primero tenemos que mover los muebles.",
+    "Geweldig! Eerst moeten we de meubels verplaatsen."
+   ],
+   [
+    "Lucía",
+    "Vale. ¿Qué color vas a usar?",
+    "Oké. Welke kleur ga je gebruiken?"
+   ],
+   [
+    "Pablo",
+    "Verde. Acabo de comprar la pintura.",
+    "Groen. Ik heb net de verf gekocht."
+   ],
+   [
+    "Lucía",
+    "¿Verde? Prefiero ver el color antes.",
+    "Groen? Ik zie de kleur liever eerst."
+   ],
+   [
+    "Pablo",
+    "Es muy suave. No tienes que preocuparte.",
+    "Hij is heel zacht. Je hoeft je geen zorgen te maken."
+   ],
+   [
+    "Lucía",
+    "Vale, pero después quiero cenar pizza.",
+    "Oké, maar daarna wil ik pizza eten."
+   ]
+  ]
+ ],
+ [
   "oef",
   "werkwoord-infinitief-en-de",
   "a",
@@ -14961,6 +16066,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Schrijven",
+  "Je gaat een weekend naar Carmen. Schrijf haar een bericht: wat je net hebt gedaan, wanneer je aankomt, wat je wilt doen en wanneer je terug moet.",
+  [
+   "acabo de",
+   "voy a",
+   "¿puedes …?",
+   "quiero",
+   "tengo que"
+  ],
+  "Hola, Carmen: Acabo de comprar los billetes. Voy a llegar el viernes a las seis. ¿Puedes esperarme en la estación? El sábado quiero ver el castillo y por la noche podemos cenar en el puerto. El domingo tengo que volver temprano.",
+  "Hoi Carmen, ik heb net de kaartjes gekocht. Ik kom vrijdag om zes uur aan. Kun je me op het station opwachten? Zaterdag wil ik het kasteel zien en ’s avonds kunnen we in de haven eten. Zondag moet ik vroeg terug."
+ ],
+ [
   "h2",
   "gustar-en-vergelijkbare-werkwoorden",
   "Gustar en vergelijkbare werkwoorden",
@@ -15219,6 +16338,55 @@
    ]
   ]
  },
+ [
+  "h3",
+  "Gesprek: pauze tijdens een bergwandeling"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Carmen",
+    "¿Te gusta la montaña, Daan?",
+    "Hou je van de bergen, Daan?"
+   ],
+   [
+    "Daan",
+    "Me encanta, pero me duelen las rodillas.",
+    "Ik ben er dol op, maar mijn knieën doen pijn."
+   ],
+   [
+    "Carmen",
+    "A mí me duele la espalda. ¿Te apetece descansar?",
+    "Bij mij doet mijn rug pijn. Heb je zin om te rusten?"
+   ],
+   [
+    "Daan",
+    "Sí, me parece una idea fantástica.",
+    "Ja, dat lijkt me een fantastisch idee."
+   ],
+   [
+    "Carmen",
+    "Tengo bocadillos. ¿Te gustan las aceitunas?",
+    "Ik heb broodjes. Vind je olijven lekker?"
+   ],
+   [
+    "Daan",
+    "No, no me gustan nada.",
+    "Nee, ik vind ze helemaal niet lekker."
+   ],
+   [
+    "Carmen",
+    "¡Qué raro! A mi familia le encantan.",
+    "Wat gek! Mijn familie is er dol op."
+   ],
+   [
+    "Daan",
+    "A mí me interesa más tu chocolate.",
+    "Jouw chocola interesseert mij meer."
+   ]
+  ]
+ ],
  [
   "oef",
   "gustar-en-vergelijkbare-werkwoorden",
@@ -15606,6 +16774,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Spreken",
+  "Vertel in vijf zinnen wat jij en je huisgenoten of familie leuk vinden, wat jullie stoort en waar jullie vandaag zin in hebben.",
+  [
+   "me encanta(n)",
+   "le gusta(n)",
+   "les interesa(n)",
+   "me molesta(n)",
+   "nos apetece"
+  ],
+  "A mí me encanta cocinar, pero no me gusta fregar los platos. A mi pareja le gustan las series de misterio. A mí también, pero me molestan los anuncios. A mis hijos les interesan los animales. Hoy nos apetece pedir pizza.",
+  "Ik ben dol op koken, maar ik hou niet van afwassen. Mijn partner houdt van mysterieseries. Ik ook, maar de reclames storen me. Mijn kinderen hebben interesse in dieren. Vandaag hebben we zin om pizza te bestellen."
+ ],
+ [
   "h2",
   "wederkerende-werkwoorden",
   "Wederkerende werkwoorden",
@@ -15728,7 +16910,7 @@
    [
     "llamarse",
     "heten",
-    "Me llamo Marc."
+    "Me llamo Daan."
    ]
   ]
  },
@@ -16289,6 +17471,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Schrijven",
+  "Beschrijf in vijf zinnen een vrije zondag van jou en iemand met wie je samenwoont: van wakker worden tot naar bed gaan.",
+  [
+   "despertarse",
+   "quedarse",
+   "vestirse",
+   "sentarse",
+   "acostarse"
+  ],
+  "Los domingos me despierto tarde y me quedo un rato en la cama. Después me ducho y me visto. Mi pareja se levanta antes y prepara el desayuno. Por la tarde nos sentamos en el balcón y leemos. Por la noche nos acostamos pronto, porque el lunes trabajamos.",
+  "Op zondag word ik laat wakker en blijf ik nog even in bed. Daarna douche ik en kleed ik me aan. Mijn partner staat eerder op en maakt het ontbijt klaar. ’s Middags gaan we op het balkon zitten lezen. ’s Avonds gaan we vroeg naar bed, omdat we maandag werken."
+ ],
+ [
   "h2",
   "estar-gerundio-en-estar",
   "Estar + gerundio en estar + participio",
@@ -16507,6 +17703,55 @@
  [
   "tip",
   "Ik zit, sta of lig? Dat zeg je met *estar* + deelwoord: *Estoy sentado* (ik zit), *Estoy de pie* (ik sta), *Estoy tumbado* (ik lig). Niet met een los werkwoord zoals in het Nederlands."
+ ],
+ [
+  "h3",
+  "Gesprek: bellen met een klussende vriend"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Marta",
+    "Hola, Pablo. ¿Estás ocupado?",
+    "Hoi Pablo. Heb je het druk?"
+   ],
+   [
+    "Pablo",
+    "Un poco. Estoy arreglando la bici.",
+    "Een beetje. Ik ben de fiets aan het repareren."
+   ],
+   [
+    "Marta",
+    "¿Está rota otra vez?",
+    "Is hij weer kapot?"
+   ],
+   [
+    "Pablo",
+    "Sí, las dos ruedas están pinchadas.",
+    "Ja, beide banden zijn lek."
+   ],
+   [
+    "Marta",
+    "Yo estoy saliendo del trabajo. ¿Te ayudo?",
+    "Ik ga net weg van mijn werk. Zal ik je helpen?"
+   ],
+   [
+    "Pablo",
+    "¡Sí, gracias! También estoy preparando una tortilla.",
+    "Ja, graag! Ik ben ook een tortilla aan het maken."
+   ],
+   [
+    "Marta",
+    "¿Las dos cosas a la vez? ¿Y ya está hecha?",
+    "Allebei tegelijk? En is hij al klaar?"
+   ],
+   [
+    "Pablo",
+    "Casi. Y la mesa ya está puesta.",
+    "Bijna. En de tafel is al gedekt."
+   ]
+  ]
  ],
  [
   "oef",
@@ -16892,6 +18137,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Spreken",
+  "Je zit in de trein en belt een vriend. Vertel wat jij en de mensen om je heen op dit moment doen en hoe alles erbij staat (zitten, bezet, open of dicht).",
+  [
+   "estoy sentado/a",
+   "está leyendo",
+   "están escuchando",
+   "está nevando",
+   "están ocupados"
+  ],
+  "Estoy sentado en el tren. Una mujer está leyendo el periódico y dos chicos están escuchando música. Fuera está nevando. Todos los asientos están ocupados. El revisor está hablando con un turista.",
+  "Ik zit in de trein. Een vrouw is de krant aan het lezen en twee jongens luisteren naar muziek. Buiten sneeuwt het. Alle zitplaatsen zijn bezet. De conducteur is met een toerist aan het praten."
+ ],
+ [
   "h2",
   "lijdend-en-meewerkend-voorwerp",
   "Lijdend en meewerkend voorwerp",
@@ -17143,7 +18402,7 @@
     "Wie heeft de sleutels?"
    ],
    [
-    "Marc",
+    "Daan",
     "Las tengo yo. ¿Y el pan?",
     "Ik heb ze. En het brood?"
    ],
@@ -17153,7 +18412,7 @@
     "Dat koop ik nu. Zal ik het je thuisbrengen?"
    ],
    [
-    "Marc",
+    "Daan",
     "Sí, por favor. Me lo traes y desayunamos.",
     "Ja, graag. Je brengt het me en dan ontbijten we."
    ]
@@ -17549,6 +18808,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Schrijven",
+  "Sofía is morgen jarig. Schrijf een bericht aan een vriend die ook naar het feest gaat: wat je haar geeft, wat je haar ouders brengt en hoe jullie er komen. Herhaal de dingen niet, maar gebruik voornaamwoorden.",
+  [
+   "le",
+   "se la",
+   "la / lo",
+   "les",
+   "te"
+  ],
+  "Mañana es el cumpleaños de Sofía. Le regalo una lámpara y se la doy en la fiesta. Ya la tengo en casa. Sus padres preparan la cena; yo les llevo una tarta. Si me mandas tu dirección, te recojo a las siete.",
+  "Morgen is Sofía jarig. Ik geef haar een lamp en die geef ik haar op het feest. Ik heb hem al in huis. Haar ouders maken het eten klaar; ik breng een taart voor hen mee. Als je me je adres stuurt, haal ik je om zeven uur op."
+ ],
+ [
   "h2",
   "vergelijkingen",
   "Vergelijkingen",
@@ -17771,6 +19044,55 @@
  [
   "tip",
   "**más / menos** gaat met **que**. Vóór een getal of hoeveelheid gebruik je **de**: *más de diez personas*, *menos de una hora*. Bij de overtreffende trap ook **de**: *la playa más tranquila de la isla*. Voor kwaliteit gebruik je *mejor / peor*, niet *más bueno / más malo*."
+ ],
+ [
+  "h3",
+  "Gesprek: een vakantiehuis kiezen"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Javier",
+    "Mira, esta casa es más barata que la otra.",
+    "Kijk, dit huis is goedkoper dan het andere."
+   ],
+   [
+    "Sofía",
+    "Sí, pero la otra es más luminosa.",
+    "Ja, maar het andere is lichter."
+   ],
+   [
+    "Javier",
+    "Esta tiene tantas habitaciones como la del puerto.",
+    "Dit heeft evenveel kamers als dat bij de haven."
+   ],
+   [
+    "Sofía",
+    "Ya, pero la cocina es pequeñísima.",
+    "Ja, maar de keuken is piepklein."
+   ],
+   [
+    "Javier",
+    "Da igual, cenamos en el jardín. Es mejor que el de la otra casa.",
+    "Dat maakt niet uit, we eten ’s avonds in de tuin. Die is beter dan die van het andere huis."
+   ],
+   [
+    "Sofía",
+    "¿Y la playa está tan cerca como dice el anuncio?",
+    "En is het strand zo dichtbij als de advertentie zegt?"
+   ],
+   [
+    "Javier",
+    "Sí, está a menos de un kilómetro.",
+    "Ja, het is minder dan een kilometer."
+   ],
+   [
+    "Sofía",
+    "Vale, pero la habitación más grande es para mí.",
+    "Oké, maar de grootste kamer is voor mij."
+   ]
+  ]
  ],
  [
   "oef",
@@ -18163,6 +19485,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Spreken",
+  "Vergelijk je favoriete seizoen met een ander seizoen: het weer, de drukte, de dagen en de natuur. Noem ook wat je de beste maand vindt.",
+  [
+   "más … que",
+   "menos … que",
+   "tan … como",
+   "muchísimo/a/os/as",
+   "el mejor … de"
+  ],
+  "Para mí, el otoño es más bonito que el verano. Hace menos calor y hay menos turistas que en agosto. Los días no son tan largos como en junio, pero el bosque tiene muchísimos colores. Octubre es el mejor mes del año.",
+  "Voor mij is de herfst mooier dan de zomer. Het is minder warm en er zijn minder toeristen dan in augustus. De dagen zijn niet zo lang als in juni, maar het bos heeft ontzettend veel kleuren. Oktober is de beste maand van het jaar."
+ ],
+ [
   "h2",
   "se-impersonal-men-en",
   "Se impersonal: “men” en “je”",
@@ -18256,6 +19592,55 @@
  [
   "let",
   "Verwar **se impersonal** niet met het wederkerende *se* (*Se lava las manos* = hij wast zijn handen). Bij ‘men’ is er geen persoon die de handeling bij zichzelf doet."
+ ],
+ [
+  "h3",
+  "Gesprek: huisregels voor een nieuwe buurvrouw"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Anouk",
+    "Perdona, ¿dónde se tira el vidrio?",
+    "Sorry, waar gooi je het glas weg?"
+   ],
+   [
+    "Carmen",
+    "En el contenedor verde. El papel se tira en el azul.",
+    "In de groene container. Papier gooi je in de blauwe."
+   ],
+   [
+    "Anouk",
+    "¿Y se puede sacar la basura por la mañana?",
+    "En mag je het vuilnis ’s ochtends buitenzetten?"
+   ],
+   [
+    "Carmen",
+    "No, se saca a partir de las ocho de la tarde.",
+    "Nee, dat zet je vanaf acht uur ’s avonds buiten."
+   ],
+   [
+    "Anouk",
+    "Entiendo. ¿Se necesita una llave para el patio?",
+    "Ik begrijp het. Heb je een sleutel nodig voor de binnenplaats?"
+   ],
+   [
+    "Carmen",
+    "Sí, porque la puerta se cierra a las diez.",
+    "Ja, want de deur gaat om tien uur op slot."
+   ],
+   [
+    "Anouk",
+    "Vale. ¿Y se duerme bien aquí?",
+    "Oké. En slaap je hier goed?"
+   ],
+   [
+    "Carmen",
+    "Sí, muy bien. Y los domingos se toma café en el patio.",
+    "Ja, heel goed. En op zondag wordt er koffie gedronken op de binnenplaats."
+   ]
+  ]
  ],
  [
   "oef",
@@ -18675,6 +20060,55 @@
   ]
  ],
  [
+  "h3",
+  "Gesprek: voetbal kijken bij Diego thuis"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Diego",
+    "Lucía, ¿vienes a ver el partido a casa esta noche?",
+    "Lucía, kom je vanavond bij mij thuis de wedstrijd kijken?"
+   ],
+   [
+    "Lucía",
+    "¡Sí, voy! ¿Llevo algo?",
+    "Ja, ik kom! Zal ik iets meenemen?"
+   ],
+   [
+    "Diego",
+    "¿Puedes traer unas aceitunas?",
+    "Kun je wat olijven meebrengen?"
+   ],
+   [
+    "Lucía",
+    "Claro, llevo aceitunas y queso. ¿Va también Marta?",
+    "Natuurlijk, ik neem olijven en kaas mee. Komt Marta ook?"
+   ],
+   [
+    "Diego",
+    "Sí, viene con su hermana.",
+    "Ja, ze komt met haar zus."
+   ],
+   [
+    "Lucía",
+    "Perfecto, entonces voy con ellas en coche.",
+    "Perfect, dan kom ik samen met hen met de auto."
+   ],
+   [
+    "Diego",
+    "Muy bien. ¿Me traes también mi chaqueta?",
+    "Prima. Breng je ook mijn jas voor me mee?"
+   ],
+   [
+    "Lucía",
+    "Sí, te la llevo. ¡Lleva un mes en mi casa!",
+    "Ja, ik breng hem mee. Hij ligt al een maand bij mij thuis!"
+   ]
+  ]
+ ],
+ [
   "oef",
   "ir-of-venir-llevar",
   "a",
@@ -18973,6 +20407,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Schrijven",
+  "Je geeft zaterdag een feest bij jou thuis. Nodig Pablo uit, vertel wie er komt en wat ze meebrengen, vraag hem iets mee te brengen en vertel waar jullie zondag heen gaan.",
+  [
+   "¿vienes …?",
+   "traen",
+   "traer",
+   "vamos a",
+   "llevamos"
+  ],
+  "Hola, Pablo: El sábado celebro mi cumpleaños en casa. ¿Vienes? Mis primos vienen de Zaragoza y traen vino. ¿Puedes traer tu guitarra? El domingo vamos todos al lago y llevamos la comida.",
+  "Hoi Pablo, zaterdag vier ik thuis mijn verjaardag. Kom je? Mijn neven komen uit Zaragoza en brengen wijn mee. Kun je je gitaar meebrengen? Zondag gaan we allemaal naar het meer en nemen we het eten mee."
+ ],
+ [
   "h2",
   "de-gebiedende-wijs-bevestigend",
   "De gebiedende wijs (bevestigend)",
@@ -19114,6 +20562,55 @@
  [
   "tip",
   "De vormen voor usted en de ontkennende vormen (*no hables*) volgen in hoofdstuk {#gebiedende-wijs-usted-en}."
+ ],
+ [
+  "h3",
+  "Gesprek: tortilla maken aan de telefoon"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Anouk",
+    "Carmen, ayúdame. Quiero hacer una tortilla.",
+    "Carmen, help me. Ik wil een tortilla maken."
+   ],
+   [
+    "Carmen",
+    "¡Qué bien! Pela las patatas y corta la cebolla.",
+    "Wat leuk! Schil de aardappels en snijd de ui."
+   ],
+   [
+    "Anouk",
+    "Ya está. Explícame, ¿cuánto aceite pongo?",
+    "Klaar. Leg me eens uit: hoeveel olie doe ik erin?"
+   ],
+   [
+    "Carmen",
+    "Pon bastante. Luego fríe todo a fuego lento.",
+    "Doe er vrij veel in. Bak daarna alles op laag vuur."
+   ],
+   [
+    "Anouk",
+    "Vale. Mira la foto, ¿está bien así?",
+    "Oké. Kijk naar de foto, is het goed zo?"
+   ],
+   [
+    "Carmen",
+    "Perfecto. Ahora bate seis huevos y mézclalo todo.",
+    "Perfect. Klop nu zes eieren en meng alles."
+   ],
+   [
+    "Anouk",
+    "¡Hecho! Ven a cenar y pruébala.",
+    "Gedaan! Kom eten en proef hem."
+   ],
+   [
+    "Carmen",
+    "¡Ya voy! Pero dale la vuelta con cuidado.",
+    "Ik kom eraan! Maar draai hem voorzichtig om."
+   ]
+  ]
  ],
  [
   "oef",
@@ -19484,6 +20981,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Spreken",
+  "Een vriend komt met de trein. Leg hem hardop uit hoe hij van het station naar jouw huis loopt en wat hij bij de deur moet doen.",
+  [
+   "sal",
+   "cruza",
+   "sigue recto",
+   "gira",
+   "llama / llámame"
+  ],
+  "Sal de la estación y cruza el puente. Sigue recto hasta la iglesia. Después gira a la derecha y busca una casa con la puerta azul. Llama al timbre y sube al segundo piso. Si tienes problemas, llámame.",
+  "Ga het station uit en steek de brug over. Ga rechtdoor tot de kerk. Sla daarna rechtsaf en zoek een huis met een blauwe deur. Bel aan en ga naar de tweede verdieping. Als je problemen hebt, bel me dan."
+ ],
+ [
   "h2n",
   "Zelftoets Deel 3"
  ],
@@ -19832,6 +21343,55 @@
  [
   "let",
   "*Ya* betekent hier “al” en *todavía no* / *aún no* “nog niet”. Meestal staat *todavía no* vooraan: *Todavía no he hecho la reserva*."
+ ],
+ [
+  "h3",
+  "Gesprek: vlak voor vertrek op vakantie"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Javier",
+    "¿Has cerrado las ventanas?",
+    "Heb je de ramen dichtgedaan?"
+   ],
+   [
+    "Sofía",
+    "Sí, y he apagado la calefacción. ¿Tú has hecho la maleta?",
+    "Ja, en ik heb de verwarming uitgezet. Heb jij je koffer gepakt?"
+   ],
+   [
+    "Javier",
+    "Casi. Todavía no he encontrado el bañador.",
+    "Bijna. Ik heb de zwembroek nog niet gevonden."
+   ],
+   [
+    "Sofía",
+    "¿Has mirado en el armario del pasillo?",
+    "Heb je in de kast op de gang gekeken?"
+   ],
+   [
+    "Javier",
+    "Sí, ya he mirado allí y no está.",
+    "Ja, ik heb daar al gekeken en hij ligt er niet."
+   ],
+   [
+    "Sofía",
+    "¿Y los pasaportes? ¿Dónde los has puesto?",
+    "En de paspoorten? Waar heb je die neergelegd?"
+   ],
+   [
+    "Javier",
+    "¡Ay! No los he visto en toda la semana.",
+    "O jee! Ik heb ze de hele week niet gezien."
+   ],
+   [
+    "Sofía",
+    "Tranquilo, los he metido en mi bolso.",
+    "Rustig maar, ik heb ze in mijn tas gestopt."
+   ]
+  ]
  ],
  [
   "oef",
@@ -20208,6 +21768,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Schrijven",
+  "Schrijf vanavond een kort dagboekstukje: hoe je dag is geweest, wat je al hebt gedaan, wat nog niet en met wie je hebt gesproken of gegeten.",
+  [
+   "ha sido",
+   "me he levantado",
+   "todavía no he …",
+   "ha vuelto",
+   "nunca he …"
+  ],
+  "Hoy ha sido un día muy largo. Me he levantado a las seis y he ido al trabajo en bici. He escrito muchos correos, pero todavía no he contestado a todos. A mediodía he comido con Lucía, que ha vuelto de Perú. Nunca he estado allí, pero me ha enseñado unas fotos preciosas.",
+  "Vandaag was een heel lange dag. Ik ben om zes uur opgestaan en op de fiets naar mijn werk gegaan. Ik heb veel e-mails geschreven, maar ik heb ze nog niet allemaal beantwoord. Tussen de middag heb ik met Lucía gegeten, die terug is uit Peru. Ik ben daar nog nooit geweest, maar ze heeft me prachtige foto’s laten zien."
+ ],
+ [
   "h2",
   "indefinido-afgeronde-handelingen",
   "Indefinido: afgeronde handelingen",
@@ -20504,6 +22078,60 @@
  [
   "let",
   "**Spelling in de yo-vorm:** llegar → lle**gu**é, pagar → pa**gu**é, buscar → bus**qu**é, empezar → empe**c**é. **Klinker + -er/-ir:** leer → le**y**ó, le**y**eron · oír → o**y**ó, o**y**eron · caer → ca**y**ó. **Stamverandering bij -ir** alleen in de 3e persoon: pedir → p**i**dió, p**i**dieron · dormir → d**u**rmió, d**u**rmieron. **Ser en ir** hebben dezelfde vormen; de context maakt het duidelijk: *Fui a Madrid* (ik ging) / *Fue un buen día* (het was)."
+ ],
+ [
+  "h3",
+  "Gesprek: terug van een avontuurlijke reis"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Marta",
+    "¿Qué tal fue el viaje a Asturias?",
+    "Hoe was de reis naar Asturië?"
+   ],
+   [
+    "Daan",
+    "¡Una aventura! Perdimos una maleta el primer día.",
+    "Een avontuur! We raakten de eerste dag een koffer kwijt."
+   ],
+   [
+    "Marta",
+    "¿En serio? ¿Y qué hicisteis?",
+    "Echt? En wat deden jullie?"
+   ],
+   [
+    "Daan",
+    "Fuimos a la policía y esperamos dos horas.",
+    "We gingen naar de politie en wachtten twee uur."
+   ],
+   [
+    "Marta",
+    "¿Y la encontraron?",
+    "En vonden ze hem?"
+   ],
+   [
+    "Daan",
+    "Sí, un taxista la llevó al hotel por la noche.",
+    "Ja, een taxichauffeur bracht hem ’s avonds naar het hotel."
+   ],
+   [
+    "Marta",
+    "¡Menos mal! ¿Comisteis bien?",
+    "Gelukkig maar! Hebben jullie lekker gegeten?"
+   ],
+   [
+    "Daan",
+    "Muy bien. El último día probé la fabada y repetí.",
+    "Heel lekker. De laatste dag proefde ik de fabada en nam ik nog een keer."
+   ],
+   [
+    "Marta",
+    "Yo estuve allí el año pasado y engordé tres kilos.",
+    "Ik was er vorig jaar en kwam drie kilo aan."
+   ]
+  ]
  ],
  [
   "oef",
@@ -20924,6 +22552,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Spreken",
+  "Vertel over een reis of uitstapje waarbij iets misging: waar je heen ging, met wie, wat er gebeurde en hoe het afliep.",
+  [
+   "fui / fuimos",
+   "alquilamos",
+   "nos perdimos",
+   "llegamos",
+   "fue"
+  ],
+  "El verano pasado fui a Galicia con mi hermano. Alquilamos un coche y visitamos muchos pueblos. Un día nos perdimos en el monte y llegamos al hotel a medianoche. El dueño nos abrió la puerta y nos hizo una sopa. Fue un viaje inolvidable.",
+  "Vorige zomer ging ik met mijn broer naar Galicië. We huurden een auto en bezochten veel dorpen. Op een dag verdwaalden we in de bergen en kwamen we om middernacht bij het hotel aan. De eigenaar deed de deur voor ons open en maakte soep voor ons. Het was een onvergetelijke reis."
+ ],
+ [
   "h2",
   "imperfecto-beschrijving-en-gewoonte",
   "Imperfecto: beschrijving en gewoonte",
@@ -21175,6 +22817,55 @@
  [
   "let",
   "Nederlands \"ik woonde, ik was\" kan zowel imperfecto als indefinido zijn. Vraag jezelf: is het een **toestand of gewoonte** (*vivía*) of een **afgerond feit met begin of einde** (*viví tres años en Sevilla*)?"
+ ],
+ [
+  "h3",
+  "Gesprek: oma vertelt over vroeger"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Diego",
+    "Abuela, ¿cómo era el pueblo antes?",
+    "Oma, hoe was het dorp vroeger?"
+   ],
+   [
+    "Carmen",
+    "Era muy tranquilo. No había coches, solo burros.",
+    "Het was heel rustig. Er waren geen auto’s, alleen ezels."
+   ],
+   [
+    "Diego",
+    "¿Y qué hacíais por las tardes?",
+    "En wat deden jullie ’s middags?"
+   ],
+   [
+    "Carmen",
+    "Jugábamos en la plaza mientras mi madre cosía.",
+    "We speelden op het plein terwijl mijn moeder naaide."
+   ],
+   [
+    "Diego",
+    "¿Teníais televisión?",
+    "Hadden jullie televisie?"
+   ],
+   [
+    "Carmen",
+    "No, la veíamos en casa del alcalde.",
+    "Nee, we keken bij de burgemeester thuis."
+   ],
+   [
+    "Diego",
+    "Yo también jugaba en esa plaza cuando venía en verano.",
+    "Ik speelde ook op dat plein als ik ’s zomers kwam."
+   ],
+   [
+    "Carmen",
+    "Sí, y siempre volvías con los zapatos sucios.",
+    "Ja, en je kwam altijd met vieze schoenen terug."
+   ]
+  ]
  ],
  [
   "oef",
@@ -21761,6 +23452,55 @@
   "Twijfel je? Stel jezelf de vraag: **kun je er \"toen plotseling\" of \"één keer\" voor zetten**? Dan indefinido. Kun je er \"altijd\" of \"op dat moment\" voor zetten? Dan imperfecto."
  ],
  [
+  "h3",
+  "Gesprek: hoe twee mensen elkaar leerden kennen"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Sofía",
+    "¿Cómo conociste a Marta?",
+    "Hoe heb je Marta leren kennen?"
+   ],
+   [
+    "Pablo",
+    "Fue en un tren. Yo leía y ella se sentó a mi lado.",
+    "Het was in een trein. Ik zat te lezen en zij kwam naast me zitten."
+   ],
+   [
+    "Sofía",
+    "¡Qué romántico! ¿Y qué te dijo?",
+    "Wat romantisch! En wat zei ze tegen je?"
+   ],
+   [
+    "Pablo",
+    "Nada. Se durmió porque estaba muy cansada.",
+    "Niets. Ze viel in slaap omdat ze erg moe was."
+   ],
+   [
+    "Sofía",
+    "Entonces, ¿quién habló primero? Tú eras muy tímido.",
+    "Wie sprak er dan als eerste? Jij was erg verlegen."
+   ],
+   [
+    "Pablo",
+    "Hablé yo. El tren se paró y ella no sabía dónde estaba.",
+    "Ik. De trein stopte en zij wist niet waar ze was."
+   ],
+   [
+    "Sofía",
+    "¿Y habéis cogido ese tren otra vez?",
+    "En hebben jullie die trein nog een keer genomen?"
+   ],
+   [
+    "Pablo",
+    "Sí, esta semana hemos hecho el mismo viaje.",
+    "Ja, deze week hebben we dezelfde reis gemaakt."
+   ]
+  ]
+ ],
+ [
   "oef",
   "welke-verleden-tijd-kies",
   "a",
@@ -22192,6 +23932,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Schrijven",
+  "Schrijf over een toevallige ontmoeting van deze week. Beschrijf de situatie (imperfecto), vertel wat er gebeurde (indefinido) en wat je vandaag hebt gedaan (perfecto).",
+  [
+   "esta semana he …",
+   "llovía / esperaba",
+   "de repente",
+   "era",
+   "hoy he …"
+  ],
+  "Esta semana he tenido mucha suerte. El martes llovía mucho y yo esperaba el autobús. De repente paró un coche: era mi antigua profesora, que vivía cerca. Me llevó a casa y tomamos un té. Hoy la he llamado para darle las gracias.",
+  "Deze week heb ik veel geluk gehad. Dinsdag regende het hard en stond ik op de bus te wachten. Ineens stopte er een auto: het was mijn oude lerares, die in de buurt woonde. Ze bracht me naar huis en we dronken thee. Vandaag heb ik haar gebeld om haar te bedanken."
+ ],
+ [
   "h2n",
   "Zelftoets Deel 4"
  ],
@@ -22508,6 +24262,55 @@
  [
   "tip",
   "Het futuro is in gesproken Spaans minder gebruikelijk dan het Nederlandse \"zullen\" doet vermoeden: voor de nabije toekomst zeg je liever *voy a …* of gebruik je gewoon het presente. Het futuro is vooral sterk voor **vermoedens** (*Serán las tres*) en **beloftes** (*Te lo devolveré mañana*)."
+ ],
+ [
+  "h3",
+  "Gesprek: een verhuizing naar Granada"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Anouk",
+    "En septiembre me mudaré a Granada.",
+    "In september zal ik naar Granada verhuizen."
+   ],
+   [
+    "Javier",
+    "¡Qué noticia! Estarás nerviosa, ¿no?",
+    "Wat een nieuws! Je zult wel zenuwachtig zijn, hè?"
+   ],
+   [
+    "Anouk",
+    "Un poco. Al principio compartiré piso con dos chicas.",
+    "Een beetje. In het begin zal ik een flat delen met twee meisjes."
+   ],
+   [
+    "Javier",
+    "¿Y tendrás trabajo allí?",
+    "En zul je daar werk hebben?"
+   ],
+   [
+    "Anouk",
+    "Sí, daré clases en una escuela de idiomas.",
+    "Ja, ik zal lesgeven op een talenschool."
+   ],
+   [
+    "Javier",
+    "Seguro que harás amigos enseguida.",
+    "Je zult vast meteen vrienden maken."
+   ],
+   [
+    "Anouk",
+    "Eso espero. ¿Vendrás a verme?",
+    "Dat hoop ik. Zul je me komen opzoeken?"
+   ],
+   [
+    "Javier",
+    "¡Claro! Iré en primavera y comeremos tapas todos los días.",
+    "Natuurlijk! Ik zal in de lente komen en we zullen elke dag tapas eten."
+   ]
+  ]
  ],
  [
   "oef",
@@ -22923,6 +24726,21 @@
   ]
  ],
  [
+  "opdracht",
+  "Spreken",
+  "Hoe ziet jouw stad er over twintig jaar uit? Doe vijf voorspellingen over het verkeer, de huizen, de mensen en jezelf.",
+  [
+   "dentro de veinte años",
+   "habrá",
+   "irá",
+   "tendrán",
+   "vivirán",
+   "viajaré"
+  ],
+  "Dentro de veinte años habrá menos coches en mi ciudad. La gente irá a la oficina en bici o en tranvía. Las casas serán más pequeñas, pero tendrán más plantas. Mis hijos vivirán en otro país. Yo no trabajaré y viajaré mucho.",
+  "Over twintig jaar zullen er minder auto’s in mijn stad zijn. De mensen zullen met de fiets of de tram naar kantoor gaan. De huizen zullen kleiner zijn, maar meer planten hebben. Mijn kinderen zullen in een ander land wonen. Ik zal niet werken en veel reizen."
+ ],
+ [
   "h2",
   "gebiedende-wijs-usted-en",
   "Gebiedende wijs: usted en ontkennend",
@@ -23138,6 +24956,55 @@
  [
   "let",
   "Bij *usted* werkt het net zo: *Dígame* maar *No me diga*. Door de extra lettergreep komt er vaak een **accent**: *Siéntese, Dígamelo, Cójalo*."
+ ],
+ [
+  "h3",
+  "Gesprek: bij de fysiotherapeut"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Marta",
+    "Buenos días. Entre y túmbese en la camilla.",
+    "Goedemorgen. Komt u binnen en gaat u op de behandeltafel liggen."
+   ],
+   [
+    "Diego",
+    "Gracias. No apriete mucho, por favor. Me duele la espalda.",
+    "Dank u. Drukt u niet te hard, alstublieft. Mijn rug doet pijn."
+   ],
+   [
+    "Marta",
+    "Tranquilo. Respire hondo y no se mueva.",
+    "Rustig maar. Haalt u diep adem en beweegt u niet."
+   ],
+   [
+    "Diego",
+    "¡Ay! Pare, pare. Ahí me duele.",
+    "Au! Stopt u, stopt u. Daar doet het pijn."
+   ],
+   [
+    "Marta",
+    "De acuerdo. Ahora levante el brazo derecho.",
+    "Goed. Tilt u nu uw rechterarm op."
+   ],
+   [
+    "Diego",
+    "Así está mejor. Explíqueme, ¿qué hago en casa?",
+    "Zo is het beter. Legt u me eens uit: wat doe ik thuis?"
+   ],
+   [
+    "Marta",
+    "Haga estos ejercicios, pero no corra esta semana.",
+    "Doet u deze oefeningen, maar gaat u deze week niet hardlopen."
+   ],
+   [
+    "Diego",
+    "Vale. Apúntelo todo, por favor, que se me olvida.",
+    "Oké. Schrijft u alles op, alstublieft, want ik vergeet het."
+   ]
+  ]
  ],
  [
   "oef",
@@ -23585,6 +25452,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Schrijven",
+  "Je oudere buurvrouw past een week op je huis en je hond. Schrijf haar een beleefd briefje (usted) met drie dingen die ze wel en twee dingen die ze niet moet doen.",
+  [
+   "riegue",
+   "abra",
+   "no les ponga",
+   "no le dé",
+   "llámeme"
+  ],
+  "Hola, Carmen: Riegue las plantas dos veces por semana, pero no les ponga demasiada agua. Abra las ventanas por la mañana. No le dé chocolate al perro, por favor. Si hay algún problema, llámeme. ¡Muchas gracias por todo!",
+  "Dag Carmen, geeft u de planten twee keer per week water, maar niet te veel. Zet u ’s ochtends de ramen open. Geeft u de hond alstublieft geen chocola. Als er een probleem is, belt u me dan. Heel erg bedankt voor alles!"
+ ],
+ [
   "h2",
   "condicional-zou",
   "Condicional: “zou”",
@@ -23798,6 +25679,55 @@
  [
   "let",
   "Het Nederlandse \"zou\" is niet altijd condicional. In *Hij zou komen* (gerucht) of *Ik zou graag* hoor je het wel, maar in een **si-zin** gebruik je geen condicional: *Si tuviera tiempo, vendría.* (niet: *Si tendría tiempo*). Zie {#imperfecto-de-subjuntivo-en}."
+ ],
+ [
+  "h3",
+  "Gesprek: advies over een baan in Lissabon"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Javier",
+    "Lucía, ¿podrías darme un consejo?",
+    "Lucía, zou je me advies kunnen geven?"
+   ],
+   [
+    "Lucía",
+    "Claro, me encantaría ayudarte. ¿Qué pasa?",
+    "Natuurlijk, ik zou je heel graag helpen. Wat is er?"
+   ],
+   [
+    "Javier",
+    "Me han ofrecido un trabajo en Lisboa. ¿Tú qué harías?",
+    "Ze hebben me een baan in Lissabon aangeboden. Wat zou jij doen?"
+   ],
+   [
+    "Lucía",
+    "Yo lo aceptaría, pero antes lo hablaría con mi pareja.",
+    "Ik zou hem aannemen, maar ik zou het eerst met mijn partner bespreken."
+   ],
+   [
+    "Javier",
+    "A ella le gustaría ir, pero echaría de menos a su familia.",
+    "Zij zou graag gaan, maar ze zou haar familie missen."
+   ],
+   [
+    "Lucía",
+    "Podríais volver una vez al mes. No está tan lejos.",
+    "Jullie zouden één keer per maand terug kunnen gaan. Het is niet zo ver."
+   ],
+   [
+    "Javier",
+    "Tienes razón. ¿Tú vendrías a visitarnos?",
+    "Je hebt gelijk. Zou jij bij ons op bezoek komen?"
+   ],
+   [
+    "Lucía",
+    "¡Por supuesto! Y me quedaría una semana entera.",
+    "Natuurlijk! En ik zou een hele week blijven."
+   ]
+  ]
  ],
  [
   "oef",
@@ -24211,6 +26141,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Spreken",
+  "Een vriend slaapt al weken slecht. Geef hem hardop advies in vijf zinnen en stel aan het eind vriendelijk iets voor.",
+  [
+   "yo en tu lugar",
+   "deberías",
+   "sería buena idea",
+   "no bebería",
+   "¿te gustaría …?"
+  ],
+  "Yo en tu lugar dejaría el móvil fuera de la habitación. También cenaría más temprano y no bebería café por la tarde. Deberías hacer un poco de deporte cada día. Sería buena idea hablar con tu médico. ¿Te gustaría salir a caminar conmigo mañana?",
+  "In jouw plaats zou ik mijn telefoon buiten de slaapkamer laten. Ik zou ook vroeger eten en ’s middags geen koffie drinken. Je zou elke dag een beetje moeten sporten. Het zou een goed idee zijn om met je huisarts te praten. Zou je morgen met me willen gaan wandelen?"
+ ],
+ [
   "h2",
   "subjuntivo-presente-introductie",
   "Subjuntivo presente: introductie",
@@ -24525,6 +26469,55 @@
    [
     "Quizás vayamos a la playa el sábado.",
     "Misschien gaan we zaterdag naar het strand."
+   ]
+  ]
+ ],
+ [
+  "h3",
+  "Gesprek: een verrassingsfeest voorbereiden"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Marta",
+    "Quiero que la fiesta de Sofía sea una sorpresa.",
+    "Ik wil dat het feest van Sofía een verrassing is."
+   ],
+   [
+    "Pablo",
+    "¡Qué buena idea! ¿Y qué quieres que haga yo?",
+    "Wat een goed idee! En wat wil je dat ik doe?"
+   ],
+   [
+    "Marta",
+    "Llévala al cine para que podamos decorar la casa.",
+    "Neem haar mee naar de bioscoop, zodat wij het huis kunnen versieren."
+   ],
+   [
+    "Pablo",
+    "Vale, pero no creo que acepte. No le gusta nada el cine.",
+    "Oké, maar ik denk niet dat ze ja zegt. Ze houdt helemaal niet van de bioscoop."
+   ],
+   [
+    "Marta",
+    "Entonces es mejor que vayáis a tomar algo.",
+    "Dan is het beter dat jullie iets gaan drinken."
+   ],
+   [
+    "Pablo",
+    "Perfecto. Te escribo cuando salgamos del bar.",
+    "Perfect. Ik schrijf je als we uit de bar weggaan."
+   ],
+   [
+    "Marta",
+    "Genial. Ojalá no sospeche nada.",
+    "Geweldig. Hopelijk vermoedt ze niets."
+   ],
+   [
+    "Pablo",
+    "Tranquila. Y espero que haya tarta para todos.",
+    "Rustig maar. En ik hoop dat er taart voor iedereen is."
    ]
   ]
  ],
@@ -25872,6 +27865,55 @@
    [
     "El profesor nos pidió que habláramos solo en español.",
     "De docent vroeg ons alleen Spaans te praten."
+   ]
+  ]
+ ],
+ [
+  "h3",
+  "Gesprek: dromen van een boekwinkel aan de kust"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Diego",
+    "Ayer mi jefe me pidió que trabajara en agosto.",
+    "Gisteren vroeg mijn baas me om in augustus te werken."
+   ],
+   [
+    "Anouk",
+    "¿Otra vez? Si fuera mi jefe, le diría que no.",
+    "Alweer? Als het mijn baas was, zou ik nee tegen hem zeggen."
+   ],
+   [
+    "Diego",
+    "Ya, pero quería que alguien se quedara en la oficina.",
+    "Ja, maar hij wilde dat er iemand op kantoor bleef."
+   ],
+   [
+    "Anouk",
+    "Te trata como si no tuvieras vida.",
+    "Hij behandelt je alsof je geen leven hebt."
+   ],
+   [
+    "Diego",
+    "Exacto. Si pudiera, abriría una librería en la costa.",
+    "Precies. Als ik kon, zou ik een boekwinkel aan de kust openen."
+   ],
+   [
+    "Anouk",
+    "¡Ojalá lo hicieras! Yo sería tu primera clienta.",
+    "Deed je dat maar! Ik zou je eerste klant zijn."
+   ],
+   [
+    "Diego",
+    "¿Y si buscáramos un local juntos?",
+    "En als we nou samen een pand zochten?"
+   ],
+   [
+    "Anouk",
+    "Si encontráramos uno barato, dejaría mi trabajo mañana mismo.",
+    "Als we een goedkoop pand vonden, zou ik morgen nog ontslag nemen."
    ]
   ]
  ],
@@ -28298,6 +30340,55 @@
   ]
  ],
  [
+  "h3",
+  "Gesprek: oude foto’s op zolder"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Carmen",
+    "Mira, esta es la caja en la que guardo las cartas de tu abuelo.",
+    "Kijk, dit is de doos waarin ik de brieven van je opa bewaar."
+   ],
+   [
+    "Pablo",
+    "¡Qué tesoro! ¿Y quién es el hombre con el que bailas en esta foto?",
+    "Wat een schat! En wie is de man met wie je danst op deze foto?"
+   ],
+   [
+    "Carmen",
+    "Es un primo con quien fui a París.",
+    "Dat is een neef met wie ik naar Parijs ben gegaan."
+   ],
+   [
+    "Pablo",
+    "¿Es ese el viaje del que siempre me hablas?",
+    "Is dat de reis waarover je me altijd vertelt?"
+   ],
+   [
+    "Carmen",
+    "Sí. Y este es el hotel en el que conocí a tu abuelo.",
+    "Ja. En dit is het hotel waarin ik je opa heb leren kennen."
+   ],
+   [
+    "Pablo",
+    "Lo que no entiendo es por qué nunca me lo has contado.",
+    "Wat ik niet begrijp, is waarom je me dat nooit hebt verteld."
+   ],
+   [
+    "Carmen",
+    "Porque la chica con la que él viajaba era mi hermana.",
+    "Omdat het meisje met wie hij op reis was, mijn zus was."
+   ],
+   [
+    "Pablo",
+    "¡Abuela! Cuéntame ahora mismo todo lo que pasó.",
+    "Oma! Vertel me nu meteen alles wat er gebeurd is."
+   ]
+  ]
+ ],
+ [
   "oef",
   "betrekkelijke-voornaamwoorden-uitgebreid",
   "a",
@@ -28837,6 +30928,55 @@
   ]
  ],
  [
+  "h3",
+  "Gesprek: napraten na een concert"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Sofía",
+    "¿Qué te ha parecido el concierto?",
+    "Wat vond je van het concert?"
+   ],
+   [
+    "Diego",
+    "Lo mejor ha sido el final. ¡Qué energía!",
+    "Het beste was het einde. Wat een energie!"
+   ],
+   [
+    "Sofía",
+    "Para mí, lo más emocionante ha sido la canción con el piano.",
+    "Voor mij was het ontroerendste het nummer met de piano."
+   ],
+   [
+    "Diego",
+    "Sí. Lo malo es que desde atrás no se veía nada.",
+    "Ja. Het vervelende is dat je van achteren niets zag."
+   ],
+   [
+    "Sofía",
+    "Es verdad. ¡Y no sabes lo alta que era la chica de delante!",
+    "Dat is waar. En je weet niet hoe lang het meisje voor me was!"
+   ],
+   [
+    "Diego",
+    "¿Y has visto lo caras que eran las bebidas?",
+    "En heb je gezien hoe duur de drankjes waren?"
+   ],
+   [
+    "Sofía",
+    "Sí, pero lo importante es que lo hemos pasado bien.",
+    "Ja, maar het belangrijkste is dat we het leuk hebben gehad."
+   ],
+   [
+    "Diego",
+    "Claro. Y lo de las bebidas, mejor olvidarlo.",
+    "Zeker. En dat van de drankjes kunnen we beter vergeten."
+   ]
+  ]
+ ],
+ [
   "oef",
   "lo-bijvoeglijk-naamwoord-lo",
   "a",
@@ -29155,6 +31295,20 @@
   ]
  ],
  [
+  "opdracht",
+  "Schrijven",
+  "Schrijf een korte, eerlijke beschrijving van je buurt voor iemand die er wil komen wonen: wat het beste is, wat het nadeel is, wat opvallend is en wat je mist.",
+  [
+   "lo mejor",
+   "lo malo es que",
+   "lo más curioso",
+   "lo … que son",
+   "lo único que"
+  ],
+  "Lo mejor de mi barrio es el mercado de los jueves. Lo malo es que hay pocos sitios para aparcar. Lo más curioso es que todos los vecinos se conocen por el nombre. ¡No te imaginas lo tranquilas que son las noches! Lo único que echo de menos es una buena panadería.",
+  "Het beste van mijn buurt is de markt op donderdag. Het nadeel is dat er weinig plekken zijn om te parkeren. Het opvallendste is dat alle buren elkaar bij naam kennen. Je kunt je niet voorstellen hoe rustig de nachten zijn! Het enige wat ik mis, is een goede bakker."
+ ],
+ [
   "h2",
   "worden-en-andere-werkwoordcombinaties",
   "“Worden” en andere werkwoordcombinaties",
@@ -29337,6 +31491,55 @@
    [
     "Me puse a estudiar a las nueve y no paré hasta las doce.",
     "Ik begon om negen uur te studeren en stopte pas om twaalf uur."
+   ]
+  ]
+ ],
+ [
+  "h3",
+  "Gesprek: roddelen over oude klasgenoten"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Marta",
+    "¿Sabes que Javier se ha hecho enfermero?",
+    "Weet je dat Javier verpleger is geworden?"
+   ],
+   [
+    "Lucía",
+    "¿En serio? ¡Pero si se ponía malo al ver sangre!",
+    "Echt? Maar hij werd toch ziek als hij bloed zag!"
+   ],
+   [
+    "Marta",
+    "Pues ya no. Y Pablo se ha vuelto muy responsable.",
+    "Nou, nu niet meer. En Pablo is heel verantwoordelijk geworden."
+   ],
+   [
+    "Lucía",
+    "Me he quedado sin palabras. ¿Y su bar?",
+    "Ik ben er sprakeloos van. En zijn bar?"
+   ],
+   [
+    "Marta",
+    "Se convirtió en un gimnasio hace dos años.",
+    "Die is twee jaar geleden een sportschool geworden."
+   ],
+   [
+    "Lucía",
+    "Está claro que he tardado mucho en volver al barrio.",
+    "Het is duidelijk dat ik er lang over heb gedaan om terug te komen in de buurt."
+   ],
+   [
+    "Marta",
+    "Sí. ¡Uf, me pongo triste! Nos estamos haciendo mayores.",
+    "Ja. Oef, ik word er verdrietig van! We worden oud."
+   ],
+   [
+    "Lucía",
+    "No digas eso, que me echo a llorar.",
+    "Zeg dat niet, anders barst ik in huilen uit."
    ]
   ]
  ],
@@ -29683,6 +31886,20 @@
     }
    }
   ]
+ ],
+ [
+  "opdracht",
+  "Spreken",
+  "Vertel over iemand die in de loop der jaren erg is veranderd: karakter, werk, gevoelens en wat er nu te gebeuren staat.",
+  [
+   "se ha vuelto",
+   "se hizo",
+   "se ponía",
+   "tardó … en",
+   "está a punto de"
+  ],
+  "Mi hermano era muy tímido, pero con los años se ha vuelto muy abierto. A los treinta años se hizo bombero. Al principio se ponía nervioso antes de cada turno y tardó un año en acostumbrarse. Cuando le dieron un premio, nos quedamos todos sorprendidos. Ahora está a punto de ser padre.",
+  "Mijn broer was erg verlegen, maar in de loop der jaren is hij heel open geworden. Op zijn dertigste werd hij brandweerman. In het begin werd hij voor elke dienst zenuwachtig en hij deed er een jaar over om eraan te wennen. Toen hij een prijs kreeg, waren we allemaal verrast. Nu staat hij op het punt vader te worden."
  ],
  [
   "h2",
@@ -31054,6 +33271,55 @@
   ]
  ],
  [
+  "h3",
+  "Gesprek: een berichtje laten nakijken"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Daan",
+    "Lucía, ¿tú puedes corregir mi mensaje?",
+    "Lucía, kun jij mijn bericht verbeteren?"
+   ],
+   [
+    "Lucía",
+    "Sí, con mucho gusto. ¿Para quién es?",
+    "Ja, met plezier. Voor wie is het?"
+   ],
+   [
+    "Daan",
+    "Para mi jefe. No sé si está bien escrito.",
+    "Voor mijn baas. Ik weet niet of het goed geschreven is."
+   ],
+   [
+    "Lucía",
+    "A ver… Aquí falta un acento. ¿Sabes dónde?",
+    "Even kijken… Hier ontbreekt een accent. Weet je waar?"
+   ],
+   [
+    "Daan",
+    "Sí, en «él», porque hablo de mi jefe.",
+    "Ja, op ‘él’, want ik heb het over mijn baas."
+   ],
+   [
+    "Lucía",
+    "¡Muy bien! ¿Y por qué le preguntas cuándo toma el té?",
+    "Heel goed! En waarom vraag je hem wanneer hij thee drinkt?"
+   ],
+   [
+    "Daan",
+    "Porque quiero llevarle una tarta. ¿Qué más falta?",
+    "Omdat ik een taart voor hem wil meenemen. Wat ontbreekt er nog meer?"
+   ],
+   [
+    "Lucía",
+    "Nada más. Si escribes así, tú ya no me necesitas.",
+    "Verder niets. Als je zo schrijft, heb jij mij niet meer nodig."
+   ]
+  ]
+ ],
+ [
   "oef",
   "accenten-bij-het-schrijven",
   "a",
@@ -31326,6 +33592,21 @@
     "why": "*Sé* (gebiedende wijs van *ser*) heeft een accent."
    }
   ]
+ ],
+ [
+  "opdracht",
+  "Schrijven",
+  "Schrijf een berichtje aan Marta over een filmavond bij jou thuis. Gebruik minstens vier woorden waarbij het accent de betekenis bepaalt en controleer ze daarna één voor één.",
+  [
+   "sé",
+   "él / el",
+   "tú / tu",
+   "sí / si",
+   "mí / mi",
+   "cuándo"
+  ],
+  "Hola, Marta: No sé si Pablo viene el sábado, pero él siempre avisa tarde. ¿Tú ya sabes cuándo llegas? Si quieres, yo preparo té y tú traes tu tarta de limón. Sí, esa que se come en cinco minutos. Para mí es la más rica de todas.",
+  "Hoi Marta, ik weet niet of Pablo zaterdag komt, maar hij laat het altijd laat weten. Weet jij al wanneer je aankomt? Als je wilt, zet ik thee en neem jij je citroentaart mee. Ja, die taart die in vijf minuten op is. Voor mij is het de lekkerste van allemaal."
  ],
  [
   "h2n",
@@ -31826,7 +34107,7 @@
  ],
  [
   "p",
-  "Hola Elena: El sábado he estado en Valencia para la carrera. Hacía muy calor y la gente son muy simpáticos. Corrí con un amigo mío que vive allí desde tres años. Después fuimos a un restaurante donde comimos una paella buenísima. Mañana voy a ir a la playa si no lloverá. ¡Espero que vienes a verme pronto! Un abrazo, Marc"
+  "Hola Elena: El sábado he estado en Valencia para la carrera. Hacía muy calor y la gente son muy simpáticos. Corrí con un amigo mío que vive allí desde tres años. Después fuimos a un restaurante donde comimos una paella buenísima. Mañana voy a ir a la playa si no lloverá. ¡Espero que vienes a verme pronto! Un abrazo, Daan"
  ],
  [
   "num",
@@ -32294,6 +34575,55 @@
    [
     "Habría sido mejor llamar antes.",
     "Het was beter geweest om eerst te bellen."
+   ]
+  ]
+ ],
+ [
+  "h3",
+  "Gesprek: wachten op Diego in het restaurant"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Sofía",
+    "Son las nueve y media. ¿Dónde se habrá metido Diego?",
+    "Het is half tien. Waar zou Diego toch gebleven zijn?"
+   ],
+   [
+    "Javier",
+    "Se habrá quedado dormido en el sofá, como siempre.",
+    "Hij zal wel op de bank in slaap zijn gevallen, zoals altijd."
+   ],
+   [
+    "Sofía",
+    "Yo lo habría llamado hace una hora.",
+    "Ik zou hem een uur geleden hebben gebeld."
+   ],
+   [
+    "Javier",
+    "Lo he intentado, pero no contesta. Habrá puesto el móvil en silencio.",
+    "Dat heb ik geprobeerd, maar hij neemt niet op. Hij zal zijn telefoon wel op stil hebben gezet."
+   ],
+   [
+    "Sofía",
+    "Pues a las diez ya nos habremos comido todo el pan.",
+    "Nou, om tien uur hebben we al het brood al opgegeten."
+   ],
+   [
+    "Javier",
+    "La verdad, yo habría reservado para las once.",
+    "Eerlijk gezegd zou ik voor elf uur hebben gereserveerd."
+   ],
+   [
+    "Sofía",
+    "Espera, mira esa mesa del fondo. ¿No es Diego?",
+    "Wacht, kijk eens naar die tafel achterin. Is dat Diego niet?"
+   ],
+   [
+    "Javier",
+    "¡Increíble! Habrá llegado antes que nosotros y no nos habrá visto.",
+    "Ongelooflijk! Hij zal wel eerder dan wij zijn aangekomen en ons niet hebben gezien."
    ]
   ]
  ],
@@ -33787,6 +36117,55 @@
   ]
  ],
  [
+  "h3",
+  "Gesprek: een overstroomde keuken"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Pablo",
+    "¡Qué desastre! Si hubiéramos cerrado el agua, no se habría inundado la cocina.",
+    "Wat een ramp! Als we het water hadden afgesloten, was de keuken niet ondergelopen."
+   ],
+   [
+    "Carmen",
+    "Y si me hubieras escuchado, habríamos llamado al fontanero en mayo.",
+    "En als je naar me had geluisterd, hadden we in mei de loodgieter gebeld."
+   ],
+   [
+    "Pablo",
+    "Tienes razón. Ojalá te hubiera hecho caso.",
+    "Je hebt gelijk. Had ik maar naar je geluisterd."
+   ],
+   [
+    "Carmen",
+    "Bueno, si la vecina no hubiera tenido nuestra llave, habría sido mucho peor.",
+    "Nou ja, als de buurvrouw onze sleutel niet had gehad, was het veel erger geweest."
+   ],
+   [
+    "Pablo",
+    "Es verdad. Actuó como si hubiera sido bombera toda la vida.",
+    "Dat is waar. Ze handelde alsof ze haar hele leven brandweervrouw was geweest."
+   ],
+   [
+    "Carmen",
+    "Si ella no hubiera entrado, ahora estaríamos durmiendo en un hotel.",
+    "Als zij niet naar binnen was gegaan, sliepen we nu in een hotel."
+   ],
+   [
+    "Pablo",
+    "¿Le compramos unas flores?",
+    "Zullen we bloemen voor haar kopen?"
+   ],
+   [
+    "Carmen",
+    "Sí, y bombones. ¡Ojalá la hubiéramos conocido antes!",
+    "Ja, en bonbons. Hadden we haar maar eerder leren kennen!"
+   ]
+  ]
+ ],
+ [
   "oef",
   "pluscuamperfecto-de-subjuntivo",
   "a",
@@ -34478,6 +36857,55 @@
    [
     "Hasta que no termines los deberes, no verás la tele.",
     "Tot je je huiswerk af hebt, kijk je geen tv."
+   ]
+  ]
+ ],
+ [
+  "h3",
+  "Gesprek: de kat verzorgen tijdens een reis"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Lucía",
+    "Te dejo las llaves para que puedas dar de comer a la gata.",
+    "Ik laat de sleutels bij je achter, zodat je de kat eten kunt geven."
+   ],
+   [
+    "Daan",
+    "Perfecto. Puedo pasar cada día en cuanto salga del trabajo.",
+    "Perfect. Ik kan elke dag langskomen zodra ik uit mijn werk kom."
+   ],
+   [
+    "Lucía",
+    "Muy bien, pero se esconderá cuando te vea.",
+    "Heel goed, maar ze zal zich verstoppen als ze je ziet."
+   ],
+   [
+    "Daan",
+    "Aunque se esconda, la encontraré. ¿Y si se pone mala?",
+    "Ook al verstopt ze zich, ik vind haar wel. En als ze ziek wordt?"
+   ],
+   [
+    "Lucía",
+    "Aquí tienes el número del veterinario, en caso de que le pase algo.",
+    "Hier heb je het nummer van de dierenarts, voor het geval er iets met haar gebeurt."
+   ],
+   [
+    "Daan",
+    "Vale. Te mandaré una foto cada día, a no ser que me quede sin batería.",
+    "Oké. Ik stuur je elke dag een foto, tenzij mijn batterij leeg is."
+   ],
+   [
+    "Lucía",
+    "¡Gracias! Te escribiré cuando aterrice en Lima.",
+    "Bedankt! Ik schrijf je als ik in Lima land."
+   ],
+   [
+    "Daan",
+    "Disfruta mucho, y no pienses en la gata hasta que vuelvas.",
+    "Geniet ervan, en denk niet aan de kat tot je terugkomt."
    ]
   ]
  ],
@@ -35175,6 +37603,55 @@
   ]
  ],
  [
+  "h3",
+  "Gesprek: discussie over mobieltjes op school"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Marta",
+    "Creo que es buena idea prohibir los móviles en el instituto.",
+    "Ik denk dat het een goed idee is om mobieltjes op de middelbare school te verbieden."
+   ],
+   [
+    "Javier",
+    "Pues yo no creo que prohibirlos sea la solución.",
+    "Nou, ik denk niet dat ze verbieden de oplossing is."
+   ],
+   [
+    "Marta",
+    "Pero está claro que los chicos se distraen en clase.",
+    "Maar het is duidelijk dat de kinderen in de les worden afgeleid."
+   ],
+   [
+    "Javier",
+    "Es verdad que se distraen, pero dudo que así aprendan a controlarse.",
+    "Het is waar dat ze worden afgeleid, maar ik betwijfel of ze zich zo leren beheersen."
+   ],
+   [
+    "Marta",
+    "Me sorprende que digas eso. Siempre te quejas del móvil de tu hija.",
+    "Het verbaast me dat je dat zegt. Je klaagt altijd over de telefoon van je dochter."
+   ],
+   [
+    "Javier",
+    "No es que me guste, es que prefiero hablarlo con ella.",
+    "Het is niet dat ik het leuk vind, ik bespreek het gewoon liever met haar."
+   ],
+   [
+    "Marta",
+    "Me alegro de que lo habléis, pero no todos los padres lo hacen.",
+    "Ik ben blij dat jullie het bespreken, maar niet alle ouders doen dat."
+   ],
+   [
+    "Javier",
+    "Puede que tengas razón. Me parece que hacen falta las dos cosas.",
+    "Het kan zijn dat je gelijk hebt. Ik denk dat beide dingen nodig zijn."
+   ]
+  ]
+ ],
+ [
   "oef",
   "subjuntivo-of-indicativo",
   "a",
@@ -35719,6 +38196,55 @@
  [
   "tip",
   "Na een **superlatief** (*el mejor, el único, lo único*) kies je meestal de indicativo als je een feit noemt (*Es la mejor tarta que he probado*). Een subjuntivo kan, maar alleen als je twijfel of nadruk wilt uitdrukken. Houd het voorlopig bij de indicativo."
+ ],
+ [
+  "h3",
+  "Gesprek: een zangeres voor de band"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Diego",
+    "Buscamos a alguien que cante en nuestro grupo. ¿Se te ocurre alguien?",
+    "We zoeken iemand die in onze band zingt. Schiet jou iemand te binnen?"
+   ],
+   [
+    "Anouk",
+    "Tengo una compañera que canta en un coro.",
+    "Ik heb een collega die in een koor zingt."
+   ],
+   [
+    "Diego",
+    "¡Genial! Pero necesitamos una persona que pueda ensayar los lunes.",
+    "Geweldig! Maar we hebben iemand nodig die op maandag kan repeteren."
+   ],
+   [
+    "Anouk",
+    "Los lunes trabaja. ¿No hay otro día que os venga bien?",
+    "Op maandag werkt ze. Is er geen andere dag die jullie goed uitkomt?"
+   ],
+   [
+    "Diego",
+    "Si canta bien, ensayamos el día que ella quiera.",
+    "Als ze goed zingt, repeteren we op de dag die zij wil."
+   ],
+   [
+    "Anouk",
+    "¿Y tenéis un sitio donde haya piano? Ella también compone.",
+    "En hebben jullie een plek waar een piano is? Ze componeert ook."
+   ],
+   [
+    "Diego",
+    "Sí, ensayamos en un garaje que tiene piano y hasta calefacción.",
+    "Ja, we repeteren in een garage die een piano heeft en zelfs verwarming."
+   ],
+   [
+    "Anouk",
+    "Entonces la llamo esta noche. No conozco a nadie que cante mejor.",
+    "Dan bel ik haar vanavond. Ik ken niemand die beter zingt."
+   ]
+  ]
  ],
  [
   "h3",
@@ -36363,6 +38889,55 @@
  [
   "let",
   "**Ser of estar met een deelwoord?** *Fue cerrada* beschrijft de handeling (iemand sloot haar); *está cerrada* beschrijft de toestand daarna (zie {#estar-gerundio-en-estar}). “De winkel is dicht” is dus *La tienda está cerrada*, niet *es cerrada*."
+ ],
+ [
+  "h3",
+  "Gesprek: een schilderij gestolen uit het museum"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Carmen",
+    "¿Has leído la noticia? Anoche fue robado un cuadro del museo.",
+    "Heb je het nieuws gelezen? Gisteravond is er een schilderij uit het museum gestolen."
+   ],
+   [
+    "Pablo",
+    "¿En serio? ¿Y se sabe quién lo hizo?",
+    "Echt? En is bekend wie het heeft gedaan?"
+   ],
+   [
+    "Carmen",
+    "Todavía no, pero se han revisado todas las cámaras.",
+    "Nog niet, maar alle camera’s zijn nagekeken."
+   ],
+   [
+    "Pablo",
+    "La última vez, el ladrón fue descubierto por el perro de un vecino.",
+    "De vorige keer werd de dief ontdekt door de hond van een buurman."
+   ],
+   [
+    "Carmen",
+    "¡Es verdad! Y el cuadro fue encontrado en un garaje.",
+    "Dat is waar! En het schilderij werd in een garage gevonden."
+   ],
+   [
+    "Pablo",
+    "Entonces, ¿el museo está cerrado hoy?",
+    "Is het museum vandaag dan dicht?"
+   ],
+   [
+    "Carmen",
+    "Sí, y se devuelve el dinero de las entradas.",
+    "Ja, en het geld van de kaartjes wordt teruggegeven."
+   ],
+   [
+    "Pablo",
+    "Vaya, yo tenía dos. ¿Se pueden cambiar para otro día?",
+    "Jammer, ik had er twee. Kunnen ze voor een andere dag worden omgeruild?"
+   ]
+  ]
  ],
  [
   "h3",
@@ -37059,6 +39634,55 @@
  [
   "let",
   "Bij **tener / llevar / dejar + participio** richt het deelwoord zich naar het lijdend voorwerp: *Tengo reservada una mesa*, *Tengo reservadas dos mesas*. Dat is anders dan bij *haber*: *He reservado una mesa*."
+ ],
+ [
+  "h3",
+  "Gesprek: een verbouwing zonder einde"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Diego",
+    "¿Qué tal va la reforma, Lucía?",
+    "Hoe gaat het met de verbouwing, Lucía?"
+   ],
+   [
+    "Lucía",
+    "Voy avanzando, pero llevo tres semanas sin cocinar.",
+    "Ik kom langzaam vooruit, maar ik heb al drie weken niet gekookt."
+   ],
+   [
+    "Diego",
+    "¡Qué horror! ¿Y el albañil sigue sin aparecer?",
+    "Wat vreselijk! En is de bouwvakker nog steeds niet komen opdagen?"
+   ],
+   [
+    "Lucía",
+    "No, y tampoco contesta. Debe de estar de vacaciones.",
+    "Nee, en hij neemt ook niet op. Hij zal wel op vakantie zijn."
+   ],
+   [
+    "Diego",
+    "Ya verás, acabarás haciéndolo todo tú misma.",
+    "Je zult zien, uiteindelijk doe je nog alles zelf."
+   ],
+   [
+    "Lucía",
+    "Pues ya llevo pintadas tres paredes.",
+    "Nou, ik heb al drie muren geschilderd."
+   ],
+   [
+    "Diego",
+    "¡Qué valiente! Oye, deja de comer pizza y ven a cenar a casa.",
+    "Wat dapper! Zeg, stop met pizza eten en kom bij mij eten."
+   ],
+   [
+    "Lucía",
+    "¡Gracias! Anoche estuve a punto de llorar delante del microondas.",
+    "Dank je! Gisteravond stond ik op het punt om te gaan huilen voor de magnetron."
+   ]
+  ]
  ],
  [
   "h3",
@@ -37803,6 +40427,55 @@
  ],
  [
   "h3",
+  "Gesprek: een busje lenen voor een tweedehands bank"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Pablo",
+    "Marta, ¿me dejas la furgoneta para el sábado?",
+    "Marta, leen je me je busje voor zaterdag?"
+   ],
+   [
+    "Marta",
+    "¿Para qué la necesitas?",
+    "Waarvoor heb je het nodig?"
+   ],
+   [
+    "Pablo",
+    "Para ir a por un sofá. Lo he comprado por ochenta euros.",
+    "Om een bank te gaan halen. Ik heb hem voor tachtig euro gekocht."
+   ],
+   [
+    "Marta",
+    "Es muy barato para ser un sofá. ¿Está en buen estado?",
+    "Dat is erg goedkoop voor een bank. Is hij in goede staat?"
+   ],
+   [
+    "Pablo",
+    "Sí, lo venden por una mudanza. Y es para mi hermana, que no tiene ni sillas.",
+    "Ja, ze verkopen hem vanwege een verhuizing. En hij is voor mijn zus, die niet eens stoelen heeft."
+   ],
+   [
+    "Marta",
+    "Bueno, vale, pero por lo menos llena el depósito.",
+    "Nou, goed, maar gooi dan tenminste de tank vol."
+   ],
+   [
+    "Pablo",
+    "¡Por supuesto! Por cierto, ¿estás libre para ayudarme?",
+    "Natuurlijk! Trouwens, ben je vrij om me te helpen?"
+   ],
+   [
+    "Marta",
+    "Por un sofá, no. Por una buena cena, sí.",
+    "Voor een bank niet. Voor een goed etentje wel."
+   ]
+  ]
+ ],
+ [
+  "h3",
   "Oefeningen"
  ],
  [
@@ -38472,6 +41145,55 @@
  [
   "let",
   "Burgerlijke staat zeg je in gesprekken meestal met estar: *Estoy casado, estoy divorciado*. *Soy casado* of *soy soltero* is niet fout, maar klinkt als een classificatie (zoals op een formulier). Leven en dood gaan altijd met estar: *está vivo*, *está muerto*."
+ ],
+ [
+  "h3",
+  "Gesprek: klaarmaken voor een etentje"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Sofía",
+    "¿Estás listo? La cena es a las ocho.",
+    "Ben je klaar? Het etentje is om acht uur."
+   ],
+   [
+    "Daan",
+    "Casi. ¡Qué guapa estás! ¿Y dónde es al final?",
+    "Bijna. Wat zie je er mooi uit! En waar is het uiteindelijk?"
+   ],
+   [
+    "Sofía",
+    "En casa de Marta. Su marido está de viaje, así que seremos solo tres.",
+    "Bij Marta thuis. Haar man is op reis, dus we zullen maar met z’n drieën zijn."
+   ],
+   [
+    "Daan",
+    "¡Qué pena! Es muy callado, pero es buena persona.",
+    "Wat jammer! Hij is erg stil, maar het is een goed mens."
+   ],
+   [
+    "Sofía",
+    "Hoy el que está callado eres tú. ¿Estás nervioso?",
+    "Vandaag ben jij degene die stil is. Ben je zenuwachtig?"
+   ],
+   [
+    "Daan",
+    "Un poco. Para mí es cansado hablar español toda la noche.",
+    "Een beetje. Voor mij is het vermoeiend om de hele avond Spaans te praten."
+   ],
+   [
+    "Sofía",
+    "Tranquilo. Marta es muy abierta y su comida siempre está buenísima.",
+    "Rustig maar. Marta is heel open en haar eten is altijd heerlijk."
+   ],
+   [
+    "Daan",
+    "Vale, ya estoy más animado. ¿El vino está frío?",
+    "Oké, ik heb er al meer zin in. Is de wijn koud?"
+   ]
+  ]
  ],
  [
   "oef",
@@ -39176,6 +41898,55 @@
  [
   "tip",
   "Nederlanders gebruiken *maar* en *dus* in schrijftaal vaak te veel. Wissel af: *sin embargo* of *no obstante* voor *maar*, *por lo tanto* of *en consecuencia* voor *dus*. *Pero* is ook in formele teksten gewoon correct; *así que* hoort vooral bij spreektaal."
+ ],
+ [
+  "h3",
+  "Gesprek: de vergadering over de lift"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Carmen",
+    "En cuanto al ascensor, el presupuesto es alto; sin embargo, lo necesitamos.",
+    "Wat de lift betreft: de offerte is hoog; toch hebben we hem nodig."
+   ],
+   [
+    "Javier",
+    "De acuerdo, pero, dado que hay poco dinero, propongo esperar un año.",
+    "Akkoord, maar aangezien er weinig geld is, stel ik voor een jaar te wachten."
+   ],
+   [
+    "Carmen",
+    "A pesar del precio, creo que esperar sería peor.",
+    "Ondanks de prijs denk ik dat wachten slechter zou zijn."
+   ],
+   [
+    "Javier",
+    "Por un lado, tienes razón; por otro, algunos vecinos no pueden pagar.",
+    "Aan de ene kant heb je gelijk; aan de andere kant kunnen sommige buren niet betalen."
+   ],
+   [
+    "Carmen",
+    "Lo sé, de ahí que haya pedido una ayuda al ayuntamiento.",
+    "Dat weet ik, vandaar dat ik bij de gemeente subsidie heb aangevraagd."
+   ],
+   [
+    "Javier",
+    "Ah, eso cambia las cosas. Aun así, me gustaría ver los números.",
+    "Ah, dat verandert de zaak. Toch zou ik graag de cijfers zien."
+   ],
+   [
+    "Carmen",
+    "Por supuesto. Gracias a la ayuda, pagaríamos solo la mitad.",
+    "Natuurlijk. Dankzij de subsidie zouden we maar de helft betalen."
+   ],
+   [
+    "Javier",
+    "En definitiva, nos conviene a todos. Por lo tanto, voto que sí.",
+    "Kortom, het is gunstig voor ons allemaal. Daarom stem ik voor."
+   ]
+  ]
  ],
  [
   "oef",
@@ -39895,6 +42666,55 @@
  [
   "tip",
   "In spreektaal hoor je vaak *Me preguntó que si querías café* en *Me dijo que si querías*. Schrijf het netjes met alleen *si*. Gebruik in het Spaans ook geen *de* voor *que*: niet *Dijo de que*, maar *Dijo que* (dequeísmo)."
+ ],
+ [
+  "h3",
+  "Gesprek: een telefoontje van moeder"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Diego",
+    "Ayer llamó tu madre mientras estabas en el gimnasio.",
+    "Gisteren belde je moeder terwijl je in de sportschool was."
+   ],
+   [
+    "Anouk",
+    "¿Ah, sí? ¿Y qué te dijo?",
+    "O ja? En wat zei ze tegen je?"
+   ],
+   [
+    "Diego",
+    "Me contó que había vendido el coche y que estaba muy contenta.",
+    "Ze vertelde me dat ze de auto had verkocht en dat ze heel blij was."
+   ],
+   [
+    "Anouk",
+    "¡Pero si me prometió que me lo regalaría!",
+    "Maar ze heeft me beloofd dat ze hem aan mij zou geven!"
+   ],
+   [
+    "Diego",
+    "Se lo recordé, pero me contestó que tú nunca lo habías querido.",
+    "Ik herinnerde haar eraan, maar ze antwoordde dat jij hem nooit had gewild."
+   ],
+   [
+    "Anouk",
+    "¡No es verdad! En Navidad le pregunté si podía quedármelo.",
+    "Dat is niet waar! Met Kerstmis vroeg ik haar of ik hem mocht houden."
+   ],
+   [
+    "Diego",
+    "También me pidió que la llamaras antes del domingo.",
+    "Ze vroeg me ook of je haar voor zondag wilde bellen."
+   ],
+   [
+    "Anouk",
+    "La llamo ahora mismo. Me aseguró que no lo vendería nunca.",
+    "Ik bel haar nu meteen. Ze verzekerde me dat ze hem nooit zou verkopen."
+   ]
+  ]
  ],
  [
   "oef",
@@ -40629,11 +43449,11 @@
  ],
  [
   "p",
-  "Marc Jansen"
+  "Daan Jansen"
  ],
  [
   "p",
-  "*Geachte heer/mevrouw, Ik richt me tot u in verband met de lidmaatschapsbijdrage van december. Bij controle van mijn bankafschrift heb ik gezien dat u hetzelfde bedrag (35 euro) twee keer hebt afgeschreven, op 2 en 3 van deze maand. Bijgaand stuur ik u een screenshot van het afschrift. Aangezien ik het niet eens ben met deze afschrijving, verzoek ik u de dubbele betaling zo snel mogelijk terug te storten. Ik zou het bovendien op prijs stellen als u schriftelijk wilde bevestigen dat de fout is hersteld. Anders zie ik mij genoodzaakt een formele klacht in te dienen. Ik sta tot uw beschikking voor eventuele toelichting. Bij voorbaat dank voor uw aandacht, met vriendelijke groet, Marc Jansen*"
+  "*Geachte heer/mevrouw, Ik richt me tot u in verband met de lidmaatschapsbijdrage van december. Bij controle van mijn bankafschrift heb ik gezien dat u hetzelfde bedrag (35 euro) twee keer hebt afgeschreven, op 2 en 3 van deze maand. Bijgaand stuur ik u een screenshot van het afschrift. Aangezien ik het niet eens ben met deze afschrijving, verzoek ik u de dubbele betaling zo snel mogelijk terug te storten. Ik zou het bovendien op prijs stellen als u schriftelijk wilde bevestigen dat de fout is hersteld. Anders zie ik mij genoodzaakt een formele klacht in te dienen. Ik sta tot uw beschikking voor eventuele toelichting. Bij voorbaat dank voor uw aandacht, met vriendelijke groet, Daan Jansen*"
  ],
  [
   "let",
@@ -40642,6 +43462,60 @@
  [
   "tip",
   "Kies bij een klacht een rustige, feitelijke toon: eerst wat er gebeurde (datum, nummer), dan wat je verwacht, dan een termijn. Woorden als *lamentablemente* en *no estoy conforme con* klinken professioneler dan boze woorden. Controleer altijd de accenten ({#accenten-bij-het-schrijven})."
+ ],
+ [
+  "h3",
+  "Gesprek: samen een klacht aan een luchtvaartmaatschappij schrijven"
+ ],
+ [
+  "dialog",
+  [
+   [
+    "Daan",
+    "Carmen, ¿me ayudas a escribir una queja a la aerolínea?",
+    "Carmen, help je me een klacht aan de luchtvaartmaatschappij te schrijven?"
+   ],
+   [
+    "Carmen",
+    "Claro. Empieza con «Estimados señores» y explica el motivo.",
+    "Natuurlijk. Begin met ‘Geachte heer/mevrouw’ en leg de reden uit."
+   ],
+   [
+    "Daan",
+    "«Me dirijo a ustedes para presentar una reclamación sobre mi vuelo del 3 de mayo». ¿Está bien?",
+    "‘Ik richt me tot u om een klacht in te dienen over mijn vlucht van 3 mei.’ Is dat goed?"
+   ],
+   [
+    "Carmen",
+    "Perfecto. Sigue así: «Lamentablemente, el vuelo salió con seis horas de retraso».",
+    "Perfect. Ga zo verder: ‘Helaas vertrok de vlucht met zes uur vertraging.’"
+   ],
+   [
+    "Daan",
+    "¿Y puedo escribir «Devuélvanme el dinero»?",
+    "En kan ik schrijven: ‘Geeft u me het geld terug’?"
+   ],
+   [
+    "Carmen",
+    "Mejor: «Les agradecería que me devolvieran el importe del billete».",
+    "Liever: ‘Ik zou het op prijs stellen als u mij het bedrag van het ticket terugbetaalde.’"
+   ],
+   [
+    "Daan",
+    "«Les ruego que me respondan en un plazo de quince días». ¿Es demasiado duro?",
+    "‘Ik verzoek u mij binnen vijftien dagen te antwoorden.’ Is dat te streng?"
+   ],
+   [
+    "Carmen",
+    "No, es firme, pero correcto. Termina con «Quedo a la espera de su respuesta».",
+    "Nee, het is stevig maar correct. Sluit af met ‘Ik zie uw antwoord tegemoet’."
+   ],
+   [
+    "Daan",
+    "Y después, «Atentamente» y mi nombre. ¡Muchas gracias!",
+    "En daarna ‘Hoogachtend’ en mijn naam. Heel erg bedankt!"
+   ]
+  ]
  ],
  [
   "oef",
@@ -41079,7 +43953,7 @@
    "Un cordial saludo"
   ],
   "Asunto: Cambio de fecha del curso de español\n\nEstimados señores:\n\nMe dirijo a ustedes en relación con mi inscripción en el curso intensivo de julio (n.º 2208). Por motivos de trabajo, quisiera cambiar las fechas y realizar el curso en agosto, del 4 al 29. ¿Sería posible? Además, les agradecería que me enviaran una nueva factura con las fechas actualizadas, ya que la anterior ya no es válida. Les adjunto el comprobante del primer pago. Quedo a su disposición para cualquier aclaración. Agradeciendo de antemano su atención, reciban un cordial saludo.\n\nMarc Jansen",
-  "Onderwerp: Wijziging van de datum van de cursus Spaans. Geachte heer/mevrouw, Ik richt me tot u in verband met mijn inschrijving voor de intensieve cursus van juli (nr. 2208). Vanwege mijn werk wil ik graag de data wijzigen en de cursus in augustus volgen, van 4 tot 29 augustus. Is dat mogelijk? Bovendien zou ik het op prijs stellen als u mij een nieuwe factuur met de bijgewerkte data stuurde, aangezien de vorige niet meer geldig is. Bijgaand stuur ik u het bewijs van de eerste betaling. Ik sta tot uw beschikking voor eventuele toelichting. Bij voorbaat dank voor uw aandacht, met vriendelijke groet, Marc Jansen"
+  "Onderwerp: Wijziging van de datum van de cursus Spaans. Geachte heer/mevrouw, Ik richt me tot u in verband met mijn inschrijving voor de intensieve cursus van juli (nr. 2208). Vanwege mijn werk wil ik graag de data wijzigen en de cursus in augustus volgen, van 4 tot 29 augustus. Is dat mogelijk? Bovendien zou ik het op prijs stellen als u mij een nieuwe factuur met de bijgewerkte data stuurde, aangezien de vorige niet meer geldig is. Bijgaand stuur ik u het bewijs van de eerste betaling. Ik sta tot uw beschikking voor eventuele toelichting. Bij voorbaat dank voor uw aandacht, met vriendelijke groet, Daan Jansen"
  ],
  [
   "h2",
@@ -44770,8 +47644,8 @@
    "wat je verwacht (terugbetaling of snelle levering) met een verzoek in de condicional of met le ruego que + subjuntivo",
    "een verbindingswoord als sin embargo of a pesar de"
   ],
-  "Estimados señores: Les escribo para reclamar por el retraso en la entrega de mi pedido número 4582, un horno eléctrico que compré en su tienda el pasado 3 de marzo. Según la página web, el plazo de entrega era de cinco días. Sin embargo, han pasado dos semanas y todavía no lo he recibido. He enviado tres correos electrónicos y he llamado dos veces, pero nadie me ha dado una respuesta clara. A pesar de que su servicio de atención al cliente promete contestar en 24 horas, no he recibido ninguna información. Les ruego que me informen cuanto antes de la situación de mi pedido. Si no es posible enviarlo esta semana, les pediría que me devolvieran el importe íntegro. Agradeciéndoles de antemano su atención, les saluda atentamente, Marc de Vries.",
-  "Geachte heer/mevrouw, ik schrijf u om te klagen over de vertraging van mijn bestelling nummer 4582, een elektrische oven die ik op 3 maart in uw winkel kocht. Volgens de website was de levertijd vijf dagen. Toch zijn er twee weken verstreken en heb ik hem nog steeds niet ontvangen. Ik heb drie e-mails gestuurd en twee keer gebeld, maar niemand heeft mij een duidelijk antwoord gegeven. Ondanks dat uw klantenservice belooft binnen 24 uur te antwoorden, heb ik geen enkele informatie ontvangen. Ik verzoek u mij zo snel mogelijk te informeren over de stand van mijn bestelling. Als verzending deze week niet mogelijk is, zou ik u willen vragen het volledige bedrag terug te storten. Bij voorbaat dank voor uw aandacht, met vriendelijke groet, Marc de Vries."
+  "Estimados señores: Les escribo para reclamar por el retraso en la entrega de mi pedido número 4582, un horno eléctrico que compré en su tienda el pasado 3 de marzo. Según la página web, el plazo de entrega era de cinco días. Sin embargo, han pasado dos semanas y todavía no lo he recibido. He enviado tres correos electrónicos y he llamado dos veces, pero nadie me ha dado una respuesta clara. A pesar de que su servicio de atención al cliente promete contestar en 24 horas, no he recibido ninguna información. Les ruego que me informen cuanto antes de la situación de mi pedido. Si no es posible enviarlo esta semana, les pediría que me devolvieran el importe íntegro. Agradeciéndoles de antemano su atención, les saluda atentamente, Daan de Vries.",
+  "Geachte heer/mevrouw, ik schrijf u om te klagen over de vertraging van mijn bestelling nummer 4582, een elektrische oven die ik op 3 maart in uw winkel kocht. Volgens de website was de levertijd vijf dagen. Toch zijn er twee weken verstreken en heb ik hem nog steeds niet ontvangen. Ik heb drie e-mails gestuurd en twee keer gebeld, maar niemand heeft mij een duidelijk antwoord gegeven. Ondanks dat uw klantenservice belooft binnen 24 uur te antwoorden, heb ik geen enkele informatie ontvangen. Ik verzoek u mij zo snel mogelijk te informeren over de stand van mijn bestelling. Als verzending deze week niet mogelijk is, zou ik u willen vragen het volledige bedrag terug te storten. Bij voorbaat dank voor uw aandacht, met vriendelijke groet, Daan de Vries."
  ],
  [
   "opdracht",
@@ -45103,7 +47977,7 @@
  [
   "bullets",
   [
-   "*Me llamo Marc.* / *Soy Marc.* (naam)",
+   "*Me llamo Daan.* / *Soy Daan.* (naam)",
    "*Soy holandés, de Utrecht.* (afkomst)",
    "*Tengo [leeftijd] años.* (leeftijd: *tener*, niet *ser*)",
    "*Vivo en Utrecht.* / *Trabajo en una tienda online.* (woonplaats, werk)"
@@ -45121,8 +47995,8 @@
   "ex",
   [
    [
-    "Me llamo Marc y soy de Utrecht.",
-    "Ik heet Marc en kom uit Utrecht."
+    "Me llamo Daan y soy de Utrecht.",
+    "Ik heet Daan en kom uit Utrecht."
    ],
    [
     "Tengo un hermano y una hermana.",
@@ -45572,8 +48446,8 @@
    ],
    [
     "Yo",
-    "Me llamo Marc. Encantado.",
-    "Ik heet Marc. Aangenaam."
+    "Me llamo Daan. Encantado.",
+    "Ik heet Daan. Aangenaam."
    ],
    [
     "Lucía",
@@ -45608,8 +48482,8 @@
    "een vraag terug",
    "een afsluiting"
   ],
-  "¡Hola, Lucía! Me llamo Marc, tengo [edad] años y vivo en Utrecht, en los Países Bajos. Trabajo en una tienda online: escribo textos y me ocupo del marketing. En mi tiempo libre me gusta correr y cocinar. Estudio español desde hace [X] años porque me encanta España. El verano pasado estuve en [lugar] y pude hablar mucho con la gente. Todavía cometo errores, pero aprendo algo nuevo cada semana. ¿Y tú? ¿A qué te dedicas? Un abrazo, Marc",
-  "Hoi Lucía! Ik heet Marc, ben [leeftijd] jaar en woon in Utrecht, in Nederland. Ik werk bij een webwinkel: ik schrijf teksten en doe de marketing. In mijn vrije tijd loop ik graag hard en kook ik graag. Ik leer al [X] jaar Spaans omdat ik dol ben op Spanje. Vorige zomer was ik in [plaats] en kon ik veel met de mensen praten. Ik maak nog fouten, maar ik leer elke week iets nieuws. En jij? Wat doe je voor werk? Groetjes, Marc"
+  "¡Hola, Lucía! Me llamo Daan, tengo [edad] años y vivo en Utrecht, en los Países Bajos. Trabajo en una tienda online: escribo textos y me ocupo del marketing. En mi tiempo libre me gusta correr y cocinar. Estudio español desde hace [X] años porque me encanta España. El verano pasado estuve en [lugar] y pude hablar mucho con la gente. Todavía cometo errores, pero aprendo algo nuevo cada semana. ¿Y tú? ¿A qué te dedicas? Un abrazo, Daan",
+  "Hoi Lucía! Ik heet Daan, ben [leeftijd] jaar en woon in Utrecht, in Nederland. Ik werk bij een webwinkel: ik schrijf teksten en doe de marketing. In mijn vrije tijd loop ik graag hard en kook ik graag. Ik leer al [X] jaar Spaans omdat ik dol ben op Spanje. Vorige zomer was ik in [plaats] en kon ik veel met de mensen praten. Ik maak nog fouten, maar ik leer elke week iets nieuws. En jij? Wat doe je voor werk? Groetjes, Daan"
  ],
  [
   "opdracht",
@@ -51267,8 +54141,8 @@
    ],
    [
     "Yo",
-    "Sí, a nombre de Marc Jansen, dos noches.",
-    "Ja, op naam van Marc Jansen, twee nachten."
+    "Sí, a nombre de Daan Jansen, dos noches.",
+    "Ja, op naam van Daan Jansen, twee nachten."
    ],
    [
     "Recepcionista",
@@ -51506,8 +54380,8 @@
    "con desayuno incluido",
    "un cordial saludo"
   ],
-  "Estimados señores: Quisiera reservar una habitación doble del 12 al 15 de agosto. ¿El desayuno está incluido en el precio? También me gustaría saber si el hotel tiene aparcamiento. Gracias de antemano. Un cordial saludo, Marc Jansen.",
-  "Geachte heer/mevrouw: Ik zou graag een tweepersoonskamer willen reserveren van 12 tot 15 augustus. Is het ontbijt in de prijs inbegrepen? Ik zou ook graag weten of het hotel parkeergelegenheid heeft. Alvast bedankt. Met vriendelijke groet, Marc Jansen."
+  "Estimados señores: Quisiera reservar una habitación doble del 12 al 15 de agosto. ¿El desayuno está incluido en el precio? También me gustaría saber si el hotel tiene aparcamiento. Gracias de antemano. Un cordial saludo, Daan Jansen.",
+  "Geachte heer/mevrouw: Ik zou graag een tweepersoonskamer willen reserveren van 12 tot 15 augustus. Is het ontbijt in de prijs inbegrepen? Ik zou ook graag weten of het hotel parkeergelegenheid heeft. Alvast bedankt. Met vriendelijke groet, Daan Jansen."
  ],
  [
   "oef",
@@ -59544,7 +62418,7 @@
  ],
  [
   "p",
-  "In Spanje neem je op met **¿Dígame?** of **¿Sí?**. Als je zelf belt, zeg je: *Hola, soy Marc. ¿Puedo hablar con …?*"
+  "In Spanje neem je op met **¿Dígame?** of **¿Sí?**. Als je zelf belt, zeg je: *Hola, soy Daan. ¿Puedo hablar con …?*"
  ],
  {
   "t": "table",
@@ -59611,8 +62485,8 @@
    ],
    [
     "Yo",
-    "De Marc Jansen, de la empresa Delta.",
-    "Van Marc Jansen, van het bedrijf Delta."
+    "De Daan Jansen, de la empresa Delta.",
+    "Van Daan Jansen, van het bedrijf Delta."
    ],
    [
     "Recepcionista",
@@ -59807,8 +62681,8 @@
    "¿Te viene bien …?",
    "¿Dónde quedamos?"
   ],
-  "¡Hola, Pablo! Soy Marc. ¿Qué haces el sábado? ¿Te apetece ir a ver el partido y luego tomar algo? — Vale, me apunto. ¿A qué hora quedamos? — ¿Te viene bien a las seis? — Perfecto. ¿Dónde quedamos? — En la puerta del estadio. — Genial, hasta el sábado.",
-  "Hoi Pablo! Met Marc. Wat doe je zaterdag? Heb je zin om naar de wedstrijd te gaan en daarna iets te drinken? — Oké, ik doe mee. Hoe laat spreken we af? — Komt zes uur je uit? — Prima. Waar spreken we af? — Bij de ingang van het stadion. — Top, tot zaterdag."
+  "¡Hola, Pablo! Soy Daan. ¿Qué haces el sábado? ¿Te apetece ir a ver el partido y luego tomar algo? — Vale, me apunto. ¿A qué hora quedamos? — ¿Te viene bien a las seis? — Perfecto. ¿Dónde quedamos? — En la puerta del estadio. — Genial, hasta el sábado.",
+  "Hoi Pablo! Met Daan. Wat doe je zaterdag? Heb je zin om naar de wedstrijd te gaan en daarna iets te drinken? — Oké, ik doe mee. Hoe laat spreken we af? — Komt zes uur je uit? — Prima. Waar spreken we af? — Bij de ingang van het stadion. — Top, tot zaterdag."
  ],
  [
   "oef",
@@ -60456,7 +63330,7 @@
   "dialog",
   [
    [
-    "Marc",
+    "Daan",
     "¿Sales a correr mañana por la mañana?",
     "Ga je morgenochtend hardlopen?"
    ],
@@ -60466,7 +63340,7 @@
     "Ja, maar alleen een rustige duurloop. Zondag deed ik de lange duurloop en ik heb nog spierpijn."
    ],
    [
-    "Marc",
+    "Daan",
     "Yo también tengo las piernas cargadas. ¿A qué ritmo vas?",
     "Ik heb ook zware benen. Op welk tempo loop je?"
    ],
@@ -60476,7 +63350,7 @@
     "Op ongeveer zes minuten per kilometer. Komt dat je uit?"
    ],
    [
-    "Marc",
+    "Daan",
     "Perfecto. ¿Quedamos a las siete en la entrada del parque?",
     "Prima. Zullen we om zeven uur afspreken bij de ingang van het park?"
    ],
@@ -61254,8 +64128,8 @@
    ],
    [
     "Yo",
-    "Hola, Marta. Soy Marc. Llamo para felicitarte por tu cumpleaños.",
-    "Hoi Marta. Met Marc. Ik bel om je te feliciteren met je verjaardag."
+    "Hola, Marta. Soy Daan. Llamo para felicitarte por tu cumpleaños.",
+    "Hoi Marta. Met Daan. Ik bel om je te feliciteren met je verjaardag."
    ],
    [
     "Marta",
@@ -62250,8 +65124,8 @@
    "no dude en contactarnos",
    "Un cordial saludo"
   ],
-  "Estimada señora García: Le escribo para confirmar su pedido n.º 4512, que hemos recibido hoy. Los productos están disponibles y los enviaremos mañana por mensajería. El plazo de entrega es de dos días laborables. Le adjuntamos la factura en este correo. Si tiene alguna pregunta, no dude en contactarnos. Gracias por su confianza. Un cordial saludo, Marc Jansen, atención al cliente",
-  "Geachte mevrouw García, ik schrijf u om uw bestelling nr. 4512 te bevestigen, die wij vandaag hebben ontvangen. De producten zijn beschikbaar en wij versturen ze morgen per koerier. De levertijd is twee werkdagen. Bijgaand sturen wij u de factuur in deze e-mail. Als u vragen heeft, neem dan gerust contact met ons op. Bedankt voor uw vertrouwen. Met vriendelijke groet, Marc Jansen, klantenservice"
+  "Estimada señora García: Le escribo para confirmar su pedido n.º 4512, que hemos recibido hoy. Los productos están disponibles y los enviaremos mañana por mensajería. El plazo de entrega es de dos días laborables. Le adjuntamos la factura en este correo. Si tiene alguna pregunta, no dude en contactarnos. Gracias por su confianza. Un cordial saludo, Daan Jansen, atención al cliente",
+  "Geachte mevrouw García, ik schrijf u om uw bestelling nr. 4512 te bevestigen, die wij vandaag hebben ontvangen. De producten zijn beschikbaar en wij versturen ze morgen per koerier. De levertijd is twee werkdagen. Bijgaand sturen wij u de factuur in deze e-mail. Als u vragen heeft, neem dan gerust contact met ons op. Bedankt voor uw vertrouwen. Met vriendelijke groet, Daan Jansen, klantenservice"
  ],
  [
   "opdracht",
@@ -62263,8 +65137,8 @@
    "trabajo bien en equipo",
    "Busco un puesto con …"
   ],
-  "Me llamo Marc. Llevo cinco años trabajando en una tienda online de productos de repostería. Me ocupo de los pedidos y de la atención al cliente. Me gusta mi trabajo porque cada día es distinto y trabajo bien en equipo. Ahora busco un puesto con más responsabilidad.",
-  "Ik heet Marc. Ik werk al vijf jaar bij een webwinkel voor bakbenodigdheden. Ik houd me bezig met de bestellingen en de klantenservice. Ik vind mijn werk leuk omdat elke dag anders is en ik goed in een team werk. Nu zoek ik een functie met meer verantwoordelijkheid."
+  "Me llamo Daan. Llevo cinco años trabajando en una tienda online de productos de repostería. Me ocupo de los pedidos y de la atención al cliente. Me gusta mi trabajo porque cada día es distinto y trabajo bien en equipo. Ahora busco un puesto con más responsabilidad.",
+  "Ik heet Daan. Ik werk al vijf jaar bij een webwinkel voor bakbenodigdheden. Ik houd me bezig met de bestellingen en de klantenservice. Ik vind mijn werk leuk omdat elke dag anders is en ik goed in een team werk. Nu zoek ik een functie met meer verantwoordelijkheid."
  ],
  [
   "oef",
@@ -63628,11 +66502,11 @@
  ],
  [
   "p",
-  "Estimados señores: Les escribo porque el pasado 3 de noviembre hice un pedido en su tienda online (n.º 4512). El paquete llegó ayer, pero el molde estaba roto. Les adjunto dos fotos. ¿Podrían enviarme un molde nuevo o devolverme el dinero lo antes posible? Quedo a la espera de su respuesta. Atentamente, Marc Jansen"
+  "Estimados señores: Les escribo porque el pasado 3 de noviembre hice un pedido en su tienda online (n.º 4512). El paquete llegó ayer, pero el molde estaba roto. Les adjunto dos fotos. ¿Podrían enviarme un molde nuevo o devolverme el dinero lo antes posible? Quedo a la espera de su respuesta. Atentamente, Daan Jansen"
  ],
  [
   "p",
-  "*Geachte heer/mevrouw, Ik schrijf u omdat ik op 3 november een bestelling heb geplaatst in uw webwinkel (nr. 4512). Het pakket kwam gisteren aan, maar de bakvorm was kapot. Bijgaand twee foto’s. Zou u mij een nieuwe bakvorm kunnen sturen of zo snel mogelijk het geld kunnen terugstorten? Ik zie uw antwoord graag tegemoet. Met vriendelijke groet, Marc Jansen*"
+  "*Geachte heer/mevrouw, Ik schrijf u omdat ik op 3 november een bestelling heb geplaatst in uw webwinkel (nr. 4512). Het pakket kwam gisteren aan, maar de bakvorm was kapot. Bijgaand twee foto’s. Zou u mij een nieuwe bakvorm kunnen sturen of zo snel mogelijk het geld kunnen terugstorten? Ik zie uw antwoord graag tegemoet. Met vriendelijke groet, Daan Jansen*"
  ],
  [
   "opdracht",
@@ -63644,8 +66518,8 @@
    "een beleefd verzoek met podría(n)",
    "quería of me gustaría"
   ],
-  "Estimados señores: Me alojé en su hotel del 12 al 15 de agosto y les escribo porque no quedé satisfecho con mi estancia. Cuando llegué, la habitación estaba sucia: había pelos en el baño y las sábanas no estaban limpias. Además, había mucho ruido por la noche porque la habitación daba a un bar, así que no pude dormir. Hablé con la recepcionista, pero no me ofreció otra habitación. Por eso me gustaría que me devolvieran una parte del dinero. ¿Podrían contestarme lo antes posible? Quedo a la espera de su respuesta. Atentamente, Marc Jansen",
-  "Geachte heer/mevrouw, ik verbleef van 12 tot 15 augustus in uw hotel en schrijf u omdat ik niet tevreden was over mijn verblijf. Toen ik aankwam, was de kamer vies: er lagen haren in de badkamer en de lakens waren niet schoon. Bovendien was er ’s nachts veel lawaai omdat de kamer uitkeek op een bar, dus ik kon niet slapen. Ik sprak met de receptioniste, maar zij bood me geen andere kamer aan. Daarom zou ik graag willen dat u een deel van het geld terugbetaalt. Kunt u mij zo snel mogelijk antwoorden? Ik zie uw antwoord graag tegemoet. Met vriendelijke groet, Marc Jansen"
+  "Estimados señores: Me alojé en su hotel del 12 al 15 de agosto y les escribo porque no quedé satisfecho con mi estancia. Cuando llegué, la habitación estaba sucia: había pelos en el baño y las sábanas no estaban limpias. Además, había mucho ruido por la noche porque la habitación daba a un bar, así que no pude dormir. Hablé con la recepcionista, pero no me ofreció otra habitación. Por eso me gustaría que me devolvieran una parte del dinero. ¿Podrían contestarme lo antes posible? Quedo a la espera de su respuesta. Atentamente, Daan Jansen",
+  "Geachte heer/mevrouw, ik verbleef van 12 tot 15 augustus in uw hotel en schrijf u omdat ik niet tevreden was over mijn verblijf. Toen ik aankwam, was de kamer vies: er lagen haren in de badkamer en de lakens waren niet schoon. Bovendien was er ’s nachts veel lawaai omdat de kamer uitkeek op een bar, dus ik kon niet slapen. Ik sprak met de receptioniste, maar zij bood me geen andere kamer aan. Daarom zou ik graag willen dat u een deel van het geld terugbetaalt. Kunt u mij zo snel mogelijk antwoorden? Ik zie uw antwoord graag tegemoet. Met vriendelijke groet, Daan Jansen"
  ],
  [
   "opdracht",
@@ -64975,8 +67849,8 @@
    "¿Cuánto cuesta …?",
    "¿Cuándo empieza …?"
   ],
-  "Estimados señores: Quería información sobre sus cursos de español para el próximo trimestre. Tengo un nivel A2 y busco una clase dos veces a la semana por la tarde. ¿Cuánto cuesta el curso y cuándo empieza? ¿Se puede hacer una prueba de nivel? Muchas gracias por su ayuda. Un cordial saludo, Marc Jansen",
-  "Geachte heer/mevrouw, ik wilde informatie over uw Spaanse cursussen voor het volgende kwartaal. Ik heb niveau A2 en zoek een les twee keer per week in de middag. Wat kost de cursus en wanneer begint hij? Is er een niveautoets mogelijk? Hartelijk dank voor uw hulp. Met vriendelijke groet, Marc Jansen"
+  "Estimados señores: Quería información sobre sus cursos de español para el próximo trimestre. Tengo un nivel A2 y busco una clase dos veces a la semana por la tarde. ¿Cuánto cuesta el curso y cuándo empieza? ¿Se puede hacer una prueba de nivel? Muchas gracias por su ayuda. Un cordial saludo, Daan Jansen",
+  "Geachte heer/mevrouw, ik wilde informatie over uw Spaanse cursussen voor het volgende kwartaal. Ik heb niveau A2 en zoek een les twee keer per week in de middag. Wat kost de cursus en wanneer begint hij? Is er een niveautoets mogelijk? Hartelijk dank voor uw hulp. Met vriendelijke groet, Daan Jansen"
  ],
  [
   "oef",
@@ -68217,7 +71091,7 @@
  ],
  [
   "p",
-  "Querida Ana: ¿Qué tal todo? Te escribo para contarte que el mes pasado (1) ___ a Valencia. Al principio me costó un poco, porque no (2) ___ a nadie, pero ahora estoy muy contento. El piso es pequeño, pero tiene una terraza (3) ___ se ve el mar. Mañana empiezo un curso de cocina; espero que (4) ___ interesante. ¿Por qué no vienes a verme en mayo? Si vienes, te (5) ___ los mejores sitios de la ciudad. Escríbeme cuando (6) ___ tiempo. Un abrazo, Marc"
+  "Querida Ana: ¿Qué tal todo? Te escribo para contarte que el mes pasado (1) ___ a Valencia. Al principio me costó un poco, porque no (2) ___ a nadie, pero ahora estoy muy contento. El piso es pequeño, pero tiene una terraza (3) ___ se ve el mar. Mañana empiezo un curso de cocina; espero que (4) ___ interesante. ¿Por qué no vienes a verme en mayo? Si vienes, te (5) ___ los mejores sitios de la ciudad. Escríbeme cuando (6) ___ tiempo. Un abrazo, Daan"
  ],
  [
   "num",
@@ -68634,8 +71508,8 @@
    "een voorstel met ¿Qué te parece si …?",
    "100–120 woorden"
   ],
-  "¡Hola, Carmen! ¡Qué alegría que vengas en junio! Claro que podemos quedar. Te recomiendo que pases por lo menos dos días en Ámsterdam, pero no te quedes solo allí: Utrecht es más tranquila y muy bonita, con sus canales y sus terrazas. Si te gusta la naturaleza, alquila una bici y da una vuelta por el campo; aquí todo el mundo va en bici. ¿Qué te parece si quedamos el sábado 14? Podemos ir a correr por la mañana y luego te enseño la ciudad. Lleva un chubasquero, porque aquí llueve hasta en verano. Escríbeme cuando sepas las fechas exactas. Un abrazo, Marc",
-  "Hoi Carmen! Wat leuk dat je in juni komt! Natuurlijk kunnen we afspreken. Ik raad je aan minstens twee dagen in Amsterdam door te brengen, maar blijf niet alleen daar: Utrecht is rustiger en heel mooi, met zijn grachten en terrasjes. Als je van de natuur houdt, huur dan een fiets en maak een tochtje over het platteland; hier fietst iedereen. Wat vind je ervan als we zaterdag de 14e afspreken? We kunnen ’s ochtends gaan hardlopen en daarna laat ik je de stad zien. Neem een regenjas mee, want hier regent het zelfs in de zomer. Schrijf me als je de precieze data weet. Groetjes, Marc"
+  "¡Hola, Carmen! ¡Qué alegría que vengas en junio! Claro que podemos quedar. Te recomiendo que pases por lo menos dos días en Ámsterdam, pero no te quedes solo allí: Utrecht es más tranquila y muy bonita, con sus canales y sus terrazas. Si te gusta la naturaleza, alquila una bici y da una vuelta por el campo; aquí todo el mundo va en bici. ¿Qué te parece si quedamos el sábado 14? Podemos ir a correr por la mañana y luego te enseño la ciudad. Lleva un chubasquero, porque aquí llueve hasta en verano. Escríbeme cuando sepas las fechas exactas. Un abrazo, Daan",
+  "Hoi Carmen! Wat leuk dat je in juni komt! Natuurlijk kunnen we afspreken. Ik raad je aan minstens twee dagen in Amsterdam door te brengen, maar blijf niet alleen daar: Utrecht is rustiger en heel mooi, met zijn grachten en terrasjes. Als je van de natuur houdt, huur dan een fiets en maak een tochtje over het platteland; hier fietst iedereen. Wat vind je ervan als we zaterdag de 14e afspreken? We kunnen ’s ochtends gaan hardlopen en daarna laat ik je de stad zien. Neem een regenjas mee, want hier regent het zelfs in de zomer. Schrijf me als je de precieze data weet. Groetjes, Daan"
  ],
  [
   "opdracht",
@@ -79492,7 +82366,7 @@
    [
     "**Encantado/a.**",
     "Aangenaam (kennis te maken).",
-    "Soy Marc. – Encantado."
+    "Soy Daan. – Encantado."
    ],
    [
     "**Perdona / Perdone**",
@@ -79734,11 +82608,11 @@
   [
    [
     "Ana",
-    "¡Hola, Marc! ¡Cuánto tiempo! ¿Qué tal?",
-    "Hoi Marc! Lang niet gezien! Hoe gaat het?"
+    "¡Hola, Daan! ¡Cuánto tiempo! ¿Qué tal?",
+    "Hoi Daan! Lang niet gezien! Hoe gaat het?"
    ],
    [
-    "Marc",
+    "Daan",
     "Bien, pero estoy hecho polvo. Ayer corrí veinte kilómetros.",
     "Goed, maar ik ben kapot. Gisteren heb ik twintig kilometer gelopen."
    ],
@@ -79748,7 +82622,7 @@
     "Echt? Wat goed! Heb je zin in een kopje koffie?"
    ],
    [
-    "Marc",
+    "Daan",
     "¡Vale, venga! Por cierto, ¿qué tal tu hermano?",
     "Oké, kom op! Trouwens, hoe is het met je broer?"
    ],
@@ -79758,7 +82632,7 @@
     "Goed, maar hij heeft op zijn werk een flater geslagen."
    ],
    [
-    "Marc",
+    "Daan",
     "¡Vaya! Bueno, no pasa nada, a todos nos pasa.",
     "Nou zeg! Nou ja, geeft niks, het overkomt iedereen."
    ]
