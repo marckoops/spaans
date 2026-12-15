@@ -61152,6 +61152,801 @@
 ],
 [
 "h2",
+"lezen-en-luisteren-a1-2",
+"Lezen en luisteren: A1 (vervolg)",
+"A1"
+],
+[
+"doel",
+"Na deze les kun je korte Spaanse teksten lezen en verstaan: een boodschappenlijstje met berichtje, een weekrooster, een ansichtkaart en een gesprek bij de bakker."
+],
+[
+"p",
+"Zo werk je met deze teksten. **Stap 1:** druk op de knop \"Voorlezen\" en luister, zonder mee te lezen. Probeer te horen waar het over gaat; het hoeft niet alles te zijn. **Stap 2:** lees de tekst rustig door en kijk zo nodig in de woordtabel. **Stap 3:** maak de vragen. **Stap 4:** bekijk pas daarna de vertaling om te controleren of je het goed hebt begrepen. Luister of lees daarna nog een keer hardop mee: dat traint je uitspraak en je gehoor tegelijk."
+],
+[
+"h3",
+"1. Een boodschappenlijstje en een berichtje van Nuria (boodschappenlijstje met bericht)"
+],
+[
+"p",
+"Je leest een boodschappenlijstje en het berichtje van Nuria aan haar vriend Álvaro. Leestip: kijk eerst naar de lijst, lees dan wie wat doet en hoe laat de winkel sluit."
+],
+[
+"h3",
+"Woorden: een boodschappenlijstje"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"la lista de la compra",
+"het boodschappenlijstje",
+"Escribo la lista de la compra."
+],
+[
+"la leche",
+"de melk",
+"Bebo leche por la mañana."
+],
+[
+"los huevos",
+"de eieren",
+"Compro seis huevos."
+],
+[
+"la manzana",
+"de appel",
+"Me gusta la manzana verde."
+],
+[
+"el supermercado",
+"de supermarkt",
+"El supermercado abre a las nueve."
+],
+[
+"comprar",
+"kopen",
+"Compro pan todos los días."
+],
+[
+"cerca de",
+"dicht bij",
+"Mi casa está cerca de la estación."
+],
+[
+"cerrar",
+"sluiten",
+"La tienda cierra a las ocho."
+],
+[
+"la estación",
+"het station",
+"El tren sale de la estación a las ocho."
+],
+[
+"la cena",
+"het avondeten",
+"La cena es a las nueve."
+],
+[
+"hasta",
+"tot",
+"Trabajo hasta las cinco."
+],
+[
+"poder",
+"kunnen",
+"¿Puedes venir esta tarde?"
+]
+]
+},
+[
+"lees",
+"Una lista y un mensaje",
+"Lista de la compra: dos litros de leche, seis huevos, pan, un kilo de manzanas, queso, tomates y agua.\n\nHola, Álvaro:\n\nHoy tengo clase hasta las nueve y media y no puedo ir al supermercado. ¿Puedes comprar las cosas de la lista? El supermercado está cerca de la estación y cierra a las nueve. Yo hago la cena: pasta con tomate y queso.\n\nGracias. ¡Eres un amor!\n\nNuria",
+"Boodschappenlijstje: twee liter melk, zes eieren, brood, een kilo appels, kaas, tomaten en water.\n\nHoi Álvaro,\n\nVandaag heb ik les tot half tien en ik kan niet naar de supermarkt. Kun jij de dingen van het lijstje kopen? De supermarkt is vlak bij het station en sluit om negen uur. Ik maak het avondeten: pasta met tomaat en kaas.\n\nBedankt. Je bent een schat!\n\nNuria"
+],
+[
+"oef",
+"lezen-en-luisteren-a1-2",
+"a",
+"Begrijpen: Una lista y un mensaje"
+],
+[
+"num",
+[
+"¿Por qué no puede ir Nuria al supermercado? a) Está enferma b) Tiene clase hasta las nueve y media c) Trabaja en el supermercado",
+"Waar of niet waar? En la lista hay dos kilos de manzanas.",
+"¿A qué hora cierra el supermercado? a) a las ocho b) a las nueve c) a las diez",
+"¿Dónde está el supermercado? a) cerca de la estación b) cerca de la clase c) en casa de Nuria",
+"¿Qué hace Nuria? a) Compra los tomates b) Va a la estación c) Hace la cena",
+"Tú ___ comprar las cosas, Álvaro. (puedes / puedo)"
+]
+],
+[
+"ans",
+"1 b  ·  2 niet waar  ·  3 b  ·  4 a  ·  5 c  ·  6 puedes"
+],
+[
+"key",
+[
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Hoy tengo clase hasta las nueve y media y no puedo ir al supermercado."
+},
+{
+"a": [
+"niet waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "Op de lijst staat un kilo de manzanas, dus één kilo."
+},
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "El supermercado cierra a las nueve."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "El supermercado está cerca de la estación."
+},
+{
+"a": [
+"c"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Yo hago la cena: pasta con tomate y queso."
+},
+{
+"a": [
+"puedes"
+],
+"opts": [
+"puedes",
+"puedo"
+],
+"why": "Bij tú hoort puedes (poder); puedo is voor yo."
+}
+]
+],
+[
+"h3",
+"2. Het rooster van Irene (weekplanning)"
+],
+[
+"p",
+"Je leest het rooster van een studente voor haar hele week. Leestip: zoek bij elke dag het moment van de dag (por la mañana, por la tarde, por la noche) en wat Irene dan doet."
+],
+[
+"h3",
+"Woorden: een weekrooster"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"el horario",
+"het rooster",
+"Mi horario cambia cada semana."
+],
+[
+"la piscina",
+"het zwembad",
+"Voy a la piscina los sábados."
+],
+[
+"la biblioteca",
+"de bibliotheek",
+"Estudio en la biblioteca."
+],
+[
+"de … a …",
+"van … tot …",
+"Trabajo de nueve a cinco."
+],
+[
+"por la mañana",
+"'s ochtends",
+"Por la mañana tomo café."
+],
+[
+"por la tarde",
+"'s middags",
+"Por la tarde voy al mercado."
+],
+[
+"por la noche",
+"'s avonds / 's nachts",
+"Por la noche veo la tele."
+],
+[
+"el cine",
+"de bioscoop",
+"El cine está en el centro."
+],
+[
+"el dibujo",
+"het tekenen",
+"Me gusta el dibujo."
+],
+[
+"la abuela",
+"de oma",
+"Mi abuela vive en Sevilla."
+],
+[
+"dormir",
+"slapen",
+"Duermo ocho horas."
+],
+[
+"estudiar",
+"studeren",
+"Estudio español todos los días."
+]
+]
+},
+[
+"lees",
+"El horario de Irene",
+"Horario de Irene.\n\nMe llamo Irene y estudio arte en Zaragoza. Esta es mi semana.\n\nLunes: clase de inglés a las nueve. Por la tarde, voy a la piscina.\n\nMartes: trabajo en la biblioteca de diez a dos.\n\nMiércoles: clase de inglés a las nueve. Como con mi abuela.\n\nJueves: trabajo en la biblioteca. Por la noche, voy al cine con Hugo.\n\nViernes: clase de dibujo por la mañana. Por la tarde, no tengo nada.\n\nSábado y domingo: no hay clase. Duermo mucho y leo.",
+"Rooster van Irene.\n\nIk heet Irene en ik studeer kunst in Zaragoza. Dit is mijn week.\n\nMaandag: Engelse les om negen uur. 's Middags ga ik naar het zwembad.\n\nDinsdag: ik werk in de bibliotheek van tien tot twee.\n\nWoensdag: Engelse les om negen uur. Ik eet met mijn oma.\n\nDonderdag: ik werk in de bibliotheek. 's Avonds ga ik met Hugo naar de bioscoop.\n\nVrijdag: tekenles 's ochtends. 's Middags heb ik niets.\n\nZaterdag en zondag: geen les. Ik slaap veel en ik lees."
+],
+[
+"oef",
+"lezen-en-luisteren-a1-2",
+"b",
+"Begrijpen: El horario de Irene"
+],
+[
+"num",
+[
+"¿Qué día va Irene a la piscina? a) el lunes b) el martes c) el viernes",
+"¿Dónde trabaja Irene los martes? a) en la piscina b) en la biblioteca c) en el cine",
+"Waar of niet waar? Irene tiene clase de inglés el jueves.",
+"¿Con quién va Irene al cine? a) con su abuela b) con Hugo c) con su madre",
+"¿Cuándo es la clase de dibujo? a) el lunes por la tarde b) el jueves por la mañana c) el viernes por la mañana",
+"Irene ___ mucho el domingo. (duerme / duermo)"
+]
+],
+[
+"ans",
+"1 a  ·  2 b  ·  3 niet waar  ·  4 b  ·  5 c  ·  6 duerme"
+],
+[
+"key",
+[
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Lunes: … Por la tarde, voy a la piscina."
+},
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Martes: trabajo en la biblioteca de diez a dos."
+},
+{
+"a": [
+"niet waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "De Engelse les is op maandag en woensdag; donderdag werkt ze in de bibliotheek."
+},
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Por la noche, voy al cine con Hugo."
+},
+{
+"a": [
+"c"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Viernes: clase de dibujo por la mañana."
+},
+{
+"a": [
+"duerme"
+],
+"opts": [
+"duerme",
+"duermo"
+],
+"why": "Over Irene praat je in de derde persoon: duerme."
+}
+]
+],
+[
+"h3",
+"3. Een ansichtkaart uit San Sebastián (ansichtkaart)"
+],
+[
+"p",
+"Je leest een ansichtkaart van twee mensen op vakantie in San Sebastián, een stad aan de kust in het noorden van Spanje. Leestip: let op 'hace' voor het weer (hace sol, hace frío) en op 'estamos' (wij zijn)."
+],
+[
+"h3",
+"Woorden: een ansichtkaart"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"la postal",
+"de ansichtkaart",
+"Escribo una postal a mi tío."
+],
+[
+"querido/querida",
+"lieve (aanhef van een brief)",
+"Querido Pedro:"
+],
+[
+"el norte",
+"het noorden",
+"Bilbao está en el norte."
+],
+[
+"la ciudad",
+"de stad",
+"Mi ciudad es pequeña."
+],
+[
+"precioso/preciosa",
+"prachtig",
+"La plaza es preciosa."
+],
+[
+"hacer sol",
+"zonnig zijn",
+"Hoy hace sol."
+],
+[
+"hacer frío",
+"koud zijn",
+"En invierno hace frío."
+],
+[
+"los pintxos",
+"pintxos (kleine hapjes uit het noorden)",
+"Los pintxos están muy buenos."
+],
+[
+"el mar",
+"de zee",
+"El hotel está cerca del mar."
+],
+[
+"el museo",
+"het museum",
+"El museo cierra a las seis."
+],
+[
+"mañana",
+"morgen",
+"Mañana trabajo hasta las tres."
+],
+[
+"el mercado",
+"de markt",
+"Compro fruta en el mercado."
+]
+]
+},
+[
+"lees",
+"Una postal desde San Sebastián",
+"Querida abuela:\n\nEstamos en San Sebastián, en el norte de España. La ciudad es preciosa y la playa es muy grande. Hoy hace sol, pero por la noche hace frío. Comemos mucho pescado y pintxos en los bares del centro. El hotel es pequeño y está cerca del mar.\n\nMañana visitamos un museo. Después vamos al mercado.\n\nMuchos besos de Rosa y Mateo",
+"Lieve oma,\n\nWe zijn in San Sebastián, in het noorden van Spanje. De stad is prachtig en het strand is heel groot. Vandaag is het zonnig, maar 's avonds is het koud. We eten veel vis en pintxos in de bars in het centrum. Het hotel is klein en ligt dicht bij de zee.\n\nMorgen bezoeken we een museum. Daarna gaan we naar de markt.\n\nVeel kusjes van Rosa en Mateo"
+],
+[
+"oef",
+"lezen-en-luisteren-a1-2",
+"c",
+"Begrijpen: Una postal desde San Sebastián"
+],
+[
+"num",
+[
+"¿Quién escribe la postal? a) la abuela b) Rosa y Mateo c) el hotel",
+"¿Dónde está San Sebastián? a) en el sur de España b) en el centro de España c) en el norte de España",
+"Waar of niet waar? Por la noche hace frío.",
+"¿Qué comen en los bares? a) pescado y pintxos b) paella y pollo c) sopa y flan",
+"¿Qué hacen mañana? a) trabajan b) visitan un museo c) van a casa de la abuela",
+"Nosotros ___ en San Sebastián. (estamos / están)"
+]
+],
+[
+"ans",
+"1 b  ·  2 c  ·  3 waar  ·  4 a  ·  5 b  ·  6 estamos"
+],
+[
+"key",
+[
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Al final: Muchos besos de Rosa y Mateo."
+},
+{
+"a": [
+"c"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Estamos en San Sebastián, en el norte de España."
+},
+{
+"a": [
+"waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "Hoy hace sol, pero por la noche hace frío."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Comemos mucho pescado y pintxos en los bares del centro."
+},
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Mañana visitamos un museo."
+},
+{
+"a": [
+"estamos"
+],
+"opts": [
+"estamos",
+"están"
+],
+"why": "Bij nosotros hoort estamos; están is voor ellos/ellas."
+}
+]
+],
+[
+"h3",
+"4. In de bakkerij (gesprek)"
+],
+[
+"p",
+"Je leest een gesprek in een bakkerij. In Spanje zegt een verkoper meestal 'usted' tegen een klant: ¿Qué desea? Leestip: let op de getallen en op de prijs die de verkoopster noemt."
+],
+[
+"h3",
+"Woorden: in de bakkerij"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"la panadería",
+"de bakkerij",
+"La panadería abre a las siete."
+],
+[
+"la barra de pan",
+"het (stok)brood",
+"Compro una barra de pan."
+],
+[
+"la tarta",
+"de taart",
+"Quiero una tarta de manzana."
+],
+[
+"¿Qué desea?",
+"Wat wilt u?",
+"¿Qué desea, señora?"
+],
+[
+"¿Algo más?",
+"Nog iets anders?",
+"¿Algo más? No, gracias."
+],
+[
+"costar",
+"kosten",
+"¿Cuánto cuesta el pan?"
+],
+[
+"estar bueno",
+"lekker zijn",
+"La tarta está muy buena."
+],
+[
+"el cumpleaños",
+"de verjaardag",
+"Mi cumpleaños es en mayo."
+],
+[
+"Aquí tiene",
+"Alstublieft (als je iets geeft)",
+"Aquí tiene el dinero."
+],
+[
+"el cambio",
+"het wisselgeld",
+"Aquí tiene su cambio."
+],
+[
+"la dependienta",
+"de verkoopster",
+"La dependienta es muy simpática."
+],
+[
+"Son … euros",
+"Dat is … euro",
+"Son dos euros."
+]
+]
+},
+[
+"lees",
+"En la panadería",
+"Dependienta: Buenos días. ¿Qué desea?\n\nBeatriz: Buenos días. Quiero una barra de pan y dos croissants, por favor.\n\nDependienta: Muy bien. ¿Algo más?\n\nBeatriz: Sí. ¿Cuánto cuesta la tarta de chocolate?\n\nDependienta: Cuesta nueve euros. Es pequeña, pero está muy buena.\n\nBeatriz: Es para mi madre. Hoy es su cumpleaños. Entonces, también quiero la tarta.\n\nDependienta: Perfecto. Son trece euros con veinte.\n\nBeatriz: Aquí tiene veinte euros.\n\nDependienta: Gracias. Su cambio: seis euros con ochenta. ¡Feliz cumpleaños a su madre!",
+"Verkoopster: Goedemorgen. Wat wilt u?\n\nBeatriz: Goedemorgen. Ik wil graag een stokbrood en twee croissants.\n\nVerkoopster: Prima. Nog iets anders?\n\nBeatriz: Ja. Hoeveel kost de chocoladetaart?\n\nVerkoopster: Die kost negen euro. Hij is klein, maar heel lekker.\n\nBeatriz: Hij is voor mijn moeder. Vandaag is het haar verjaardag. Dan wil ik de taart ook.\n\nVerkoopster: Prima. Dat is dertien euro twintig.\n\nBeatriz: Alstublieft, twintig euro.\n\nVerkoopster: Dank u. Uw wisselgeld: zes euro tachtig. Gefeliciteerd met de verjaardag van uw moeder!"
+],
+[
+"oef",
+"lezen-en-luisteren-a1-2",
+"d",
+"Begrijpen: En la panadería"
+],
+[
+"num",
+[
+"¿Qué quiere Beatriz al principio? a) una barra de pan y dos croissants b) una tarta de chocolate c) dos barras de pan y un croissant",
+"¿Cuánto cuesta la tarta? a) quince euros b) trece euros c) nueve euros",
+"Waar of niet waar? La tarta es grande.",
+"¿Para quién es la tarta? a) para Beatriz b) para su madre c) para la dependienta",
+"¿Cuánto es todo? a) veinte euros b) trece euros con veinte c) seis euros con ochenta",
+"Beatriz ___ una barra de pan. (quiere / quieres)"
+]
+],
+[
+"ans",
+"1 a  ·  2 c  ·  3 niet waar  ·  4 b  ·  5 b  ·  6 quiere"
+],
+[
+"key",
+[
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Quiero una barra de pan y dos croissants, por favor."
+},
+{
+"a": [
+"c"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Cuesta nueve euros."
+},
+{
+"a": [
+"niet waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "Es pequeña, pero está muy buena."
+},
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Es para mi madre. Hoy es su cumpleaños."
+},
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Son trece euros con veinte."
+},
+{
+"a": [
+"quiere"
+],
+"opts": [
+"quiere",
+"quieres"
+],
+"why": "Over Beatriz zeg je quiere (derde persoon); quieres is voor tú."
+}
+]
+],
+[
+"h3",
+"Nuttige zinnen uit de teksten"
+],
+[
+"ex",
+[
+[
+"¿Puedes comprar las cosas de la lista?",
+"Kun jij de dingen van het lijstje kopen?"
+],
+[
+"El supermercado cierra a las nueve.",
+"De supermarkt sluit om negen uur."
+],
+[
+"Trabajo en la biblioteca de diez a dos.",
+"Ik werk in de bibliotheek van tien tot twee."
+],
+[
+"Por la noche voy al cine con Hugo.",
+"'s Avonds ga ik met Hugo naar de bioscoop."
+],
+[
+"Hoy hace sol, pero por la noche hace frío.",
+"Vandaag is het zonnig, maar 's avonds is het koud."
+],
+[
+"Estamos en San Sebastián, en el norte de España.",
+"We zijn in San Sebastián, in het noorden van Spanje."
+],
+[
+"¿Qué desea?",
+"Wat wilt u?"
+],
+[
+"¿Cuánto cuesta la tarta de chocolate?",
+"Hoeveel kost de chocoladetaart?"
+],
+[
+"Aquí tiene veinte euros.",
+"Alstublieft, twintig euro."
+],
+[
+"¡Feliz cumpleaños!",
+"Gefeliciteerd met je verjaardag!"
+]
+]
+],
+[
+"h2",
 "lezen-en-luisteren-a2",
 "Lezen en luisteren: A2",
 "A2"
@@ -61982,6 +62777,845 @@
 [
 "El año pasado participaron quince vecinos.",
 "Vorig jaar deden vijftien buren mee."
+]
+]
+],
+[
+"h2",
+"lezen-en-luisteren-a2-2",
+"Lezen en luisteren: A2 (vervolg)",
+"A2"
+],
+[
+"doel",
+"Na deze les kun je Spaanse teksten van twee tot vier alinea's lezen en verstaan: een dagboekfragment, een restaurantbeoordeling, instructies van een huisbaas en een kort verhaal met een duidelijk einde."
+],
+[
+"p",
+"Zo werk je met deze teksten. **Stap 1:** druk op de knop \"Voorlezen\" en luister, zonder mee te lezen. Probeer te horen waar het over gaat en wat er gebeurt; je hoeft niet elk woord te verstaan. **Stap 2:** lees de tekst rustig door en kijk zo nodig in de woordtabel. **Stap 3:** maak de vragen. **Stap 4:** bekijk pas daarna de vertaling om te controleren of je het goed hebt begrepen. Luister of lees daarna nog een keer hardop mee: dat traint je uitspraak en je gehoor tegelijk."
+],
+[
+"h3",
+"1. Het dagboek van Clara (dagboekfragment)"
+],
+[
+"p",
+"Je leest een bladzijde uit het dagboek van Clara, die vandaag voor het eerst in een boekhandel is gaan werken. Leestip: Clara schrijft over vandaag (ha sido), over wat er gebeurde (llegué, aprendí) en over de dagen die komen (voy a). Zoek bij elke zin de tijd."
+],
+[
+"h3",
+"Woorden: een dagboek"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"agotado/agotada",
+"uitgeput",
+"Después del viaje estoy agotada."
+],
+[
+"la librería",
+"de boekwinkel",
+"La librería abre a las diez."
+],
+[
+"el dueño / la dueña",
+"de eigenaar / eigenares",
+"La dueña del bar es muy simpática."
+],
+[
+"ofrecer",
+"aanbieden",
+"Me ofreció un café."
+],
+[
+"la caja",
+"de kassa",
+"Pago en la caja."
+],
+[
+"infantil",
+"kinder-",
+"Hay una sección infantil."
+],
+[
+"equivocarse",
+"zich vergissen",
+"Me equivoqué de calle."
+],
+[
+"amable",
+"vriendelijk",
+"El camarero fue muy amable."
+],
+[
+"recomendar",
+"aanraden",
+"Te recomiendo este restaurante."
+],
+[
+"el regalo",
+"het cadeau",
+"Busco un regalo para mi madre."
+],
+[
+"el nieto / la nieta",
+"de kleinzoon / kleindochter",
+"Su nieto tiene cinco años."
+],
+[
+"quedarse",
+"blijven",
+"Me quedo en casa esta noche."
+]
+]
+},
+[
+"lees",
+"Mi primer día en la librería",
+"Lunes, por la noche\n\nQuerido diario:\n\nHoy ha sido mi primer día en la librería Luna y estoy agotada, pero muy contenta. Me levanté a las seis y media porque no quería llegar tarde. Cuando llegué, la dueña, Amparo, ya estaba en la tienda y me ofreció un café.\n\nPor la mañana aprendí a usar la caja y ordené los libros infantiles. Al principio estaba nerviosa y me equivoqué con el precio de un libro, pero el cliente fue muy amable y esperó con una sonrisa. Después de comer vino un señor mayor que buscaba un regalo para su nieta. Le recomendé un cuento que me encantaba cuando era pequeña y lo compró. ¡Mi primera venta!\n\nMañana voy a abrir la tienda con Amparo y el jueves voy a quedarme sola por primera vez. Espero no tener problemas. Ya le he escrito un mensaje a mi madre para contarle todo.",
+"Maandagavond\n\nLief dagboek,\n\nVandaag was mijn eerste dag in boekhandel Luna en ik ben doodmoe, maar heel blij. Ik stond om half zeven op omdat ik niet te laat wilde komen. Toen ik aankwam, was de eigenares, Amparo, al in de winkel en ze bood me een kop koffie aan.\n\n's Ochtends leerde ik de kassa te gebruiken en ruimde ik de kinderboeken op. In het begin was ik zenuwachtig en ik vergiste me in de prijs van een boek, maar de klant was heel aardig en wachtte met een glimlach. Na de lunch kwam er een oudere meneer die een cadeau zocht voor zijn kleindochter. Ik raadde hem een verhaaltje aan dat ik als klein meisje prachtig vond, en hij kocht het. Mijn eerste verkoop!\n\nMorgen ga ik de winkel samen met Amparo openen en donderdag ga ik voor het eerst alleen in de winkel blijven. Ik hoop dat ik geen problemen krijg. Ik heb al een berichtje aan mijn moeder gestuurd om haar alles te vertellen."
+],
+[
+"oef",
+"lezen-en-luisteren-a2-2",
+"a",
+"Begrijpen: Mi primer día en la librería"
+],
+[
+"num",
+[
+"¿Cómo está Clara por la noche? a) agotada pero contenta b) triste y enfadada c) nerviosa y aburrida",
+"¿Por qué se levantó Clara a las seis y media? a) porque tenía clase b) porque la tienda abría a las seis c) porque no quería llegar tarde",
+"Waar of niet waar? Amparo llegó a la tienda después que Clara.",
+"¿Qué hizo Clara por la mañana? a) vendió un cuento b) aprendió a usar la caja c) abrió la tienda",
+"¿Qué va a hacer Clara el jueves? a) abrir la tienda con Amparo b) escribir a su madre c) quedarse sola en la tienda",
+"Cuando llegué, Amparo ya ___ en la tienda. (estaba / estuvo)",
+"En \"lo compró\", ¿qué sustituye \"lo\"? a) el cuento b) el señor c) el café"
+]
+],
+[
+"ans",
+"1 a  ·  2 c  ·  3 niet waar  ·  4 b  ·  5 c  ·  6 estaba  ·  7 a"
+],
+[
+"key",
+[
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Estoy agotada, pero muy contenta."
+},
+{
+"a": [
+"c"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Me levanté a las seis y media porque no quería llegar tarde."
+},
+{
+"a": [
+"niet waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "Cuando llegué, la dueña, Amparo, ya estaba en la tienda: Amparo was er eerder."
+},
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Por la mañana aprendí a usar la caja y ordené los libros infantiles."
+},
+{
+"a": [
+"c"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "El jueves voy a quedarme sola por primera vez."
+},
+{
+"a": [
+"estaba"
+],
+"opts": [
+"estaba",
+"estuvo"
+],
+"why": "Een toestand op dat moment: imperfecto (estaba)."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Lo vervangt el cuento, het verhaaltje dat Clara aanraadde."
+}
+]
+],
+[
+"h3",
+"2. Een recensie van Casa Mirasol (klantbeoordeling van een restaurant)"
+],
+[
+"p",
+"Je leest een beoordeling van een verzonnen restaurant, zoals je die op internet vindt. Leestip: de schrijfster vertelt wat er gebeurde (pedimos, esperamos), hoe het was (estaba lleno) en wat ze gaat doen (vamos a volver). Let ook op 'lo mejor' en 'lo peor'."
+],
+[
+"h3",
+"Woorden: een restaurant"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"la copa",
+"het glas (op een voet)",
+"Una copa de vino tinto, por favor."
+],
+[
+"reservar",
+"reserveren",
+"Reservamos una mesa para dos."
+],
+[
+"la barra",
+"de bar, de toog",
+"Tomamos algo en la barra."
+],
+[
+"invitar",
+"trakteren",
+"Te invito a un café."
+],
+[
+"la espera",
+"het wachten",
+"La espera fue larga."
+],
+[
+"compartir",
+"delen",
+"Compartimos las tapas."
+],
+[
+"el pulpo",
+"de octopus",
+"El pulpo es un plato típico de Galicia."
+],
+[
+"cremoso/cremosa",
+"romig",
+"La salsa es muy cremosa."
+],
+[
+"salado/salada",
+"zout, te zout",
+"La sopa está salada."
+],
+[
+"tardar",
+"er lang over doen",
+"El tren tarda dos horas."
+],
+[
+"lo mejor / lo peor",
+"het beste / het slechtste",
+"Lo mejor del viaje fue la playa."
+],
+[
+"razonable",
+"redelijk",
+"El precio es razonable."
+]
+]
+},
+[
+"lees",
+"Reseña de Casa Mirasol",
+"Casa Mirasol: cuatro estrellas de cinco\n\nFuimos el sábado pasado a cenar para celebrar el cumpleaños de mi marido. Reservamos una mesa para las nueve, pero cuando llegamos el restaurante estaba completamente lleno y tuvimos que esperar veinte minutos en la barra. El camarero, que se llamaba Samuel, fue muy amable y nos invitó a una copa de vino por la espera.\n\nPedimos croquetas, pulpo a la gallega y un arroz con verduras para compartir. Nunca he comido unas croquetas tan cremosas y el pulpo estaba perfecto. El arroz, en cambio, estaba un poco salado y tardó mucho en llegar. De postre tomamos tarta de queso; era grande y buenísima.\n\nLo mejor: la comida y el servicio. Lo peor: había mucho ruido y no podíamos hablar con tranquilidad. Pagamos 28 euros por persona, un precio razonable. El mes que viene vamos a volver con mis padres, pero esta vez vamos a reservar una mesa en la terraza. Lo recomiendo, sobre todo si reservas con tiempo.",
+"Casa Mirasol: vier van de vijf sterren\n\nWe gingen afgelopen zaterdag uit eten om de verjaardag van mijn man te vieren. We reserveerden een tafel voor negen uur, maar toen we aankwamen was het restaurant helemaal vol en moesten we twintig minuten aan de bar wachten. De ober, die Samuel heette, was heel vriendelijk en trakteerde ons op een glas wijn omdat we moesten wachten.\n\nWe bestelden kroketten, octopus op z'n Galicisch en een rijstgerecht met groenten om te delen. Ik heb nog nooit zulke romige kroketten gegeten en de octopus was perfect. De rijst was daarentegen een beetje te zout en het duurde lang voordat hij kwam. Als toetje namen we kaastaart; die was groot en heerlijk.\n\nHet beste: het eten en de bediening. Het slechtste: er was veel lawaai en we konden niet rustig praten. We betaalden 28 euro per persoon, een redelijke prijs. Volgende maand gaan we met mijn ouders terug, maar deze keer gaan we een tafel op het terras reserveren. Ik raad het aan, vooral als je ruim van tevoren reserveert."
+],
+[
+"oef",
+"lezen-en-luisteren-a2-2",
+"b",
+"Begrijpen: Reseña de Casa Mirasol"
+],
+[
+"num",
+[
+"¿Para qué fueron al restaurante? a) para celebrar un cumpleaños b) para una reunión de trabajo c) para ver un partido",
+"¿Cuánto tiempo esperaron en la barra? a) cinco minutos b) veinte minutos c) una hora",
+"Waar of niet waar? El camarero les invitó a una copa de vino.",
+"¿Qué pasó con el arroz? a) estaba frío b) no tenía verduras c) estaba un poco salado y tardó mucho",
+"¿Qué fue lo peor de la noche? a) el ruido b) el servicio c) el precio",
+"Cuando llegamos, el restaurante ___ lleno. (estaba / estuvo)",
+"\"Nunca he comido unas croquetas tan cremosas\": ¿qué tiempo es \"he comido\"? a) pretérito perfecto b) indefinido c) imperfecto"
+]
+],
+[
+"ans",
+"1 a  ·  2 b  ·  3 waar  ·  4 c  ·  5 a  ·  6 estaba  ·  7 a"
+],
+[
+"key",
+[
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Fuimos a cenar para celebrar el cumpleaños de mi marido."
+},
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Tuvimos que esperar veinte minutos en la barra."
+},
+{
+"a": [
+"waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "Nos invitó a una copa de vino por la espera."
+},
+{
+"a": [
+"c"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "El arroz estaba un poco salado y tardó mucho en llegar."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Lo peor: había mucho ruido."
+},
+{
+"a": [
+"estaba"
+],
+"opts": [
+"estaba",
+"estuvo"
+],
+"why": "Een beschrijving van de situatie bij aankomst: imperfecto (estaba)."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "He comido = haber (presente) + participio: pretérito perfecto."
+}
+]
+],
+[
+"h3",
+"3. Welkom in je flat (instructies van de huisbaas)"
+],
+[
+"p",
+"Je leest een briefje van een huisbaas aan zijn nieuwe huurster. Leestip: let op de bevelen voor tú (abre, saca, apágala, ten cuidado) en op wat er al gedaan is: door de huisbaas (limpiamos, cambié, pintamos) en door de loodgieter (ha arreglado)."
+],
+[
+"h3",
+"Woorden: een huurflat"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"el casero",
+"de huisbaas",
+"El casero vive en el piso de arriba."
+],
+[
+"la bombilla",
+"de gloeilamp",
+"La bombilla del baño no funciona."
+],
+[
+"la calefacción",
+"de verwarming",
+"La calefacción está encendida."
+],
+[
+"apagar",
+"uitzetten",
+"Apaga la luz, por favor."
+],
+[
+"la factura",
+"de rekening",
+"La factura de la luz es cara."
+],
+[
+"la basura",
+"het afval",
+"Saco la basura por la noche."
+],
+[
+"el contenedor",
+"de container",
+"Los contenedores están abajo."
+],
+[
+"la humedad",
+"het vocht",
+"Hay humedad en la pared."
+],
+[
+"el fontanero",
+"de loodgieter",
+"El fontanero llega a las cinco."
+],
+[
+"arreglar",
+"repareren",
+"Mi padre arregló la puerta."
+],
+[
+"el contador",
+"de meter",
+"Mira el contador de la luz."
+],
+[
+"avisar",
+"laten weten",
+"Avísame si llegas tarde."
+]
+]
+},
+[
+"lees",
+"Bienvenida al piso",
+"Hola, Mónica:\n\nSoy Ernesto, tu casero. Bienvenida a tu nuevo piso. Antes de tu llegada, mi mujer y yo limpiamos todo y yo cambié las bombillas del pasillo. El mes pasado pintamos el salón, así que todavía huele un poco a pintura: abre las ventanas por la mañana.\n\nAlgunas cosas importantes. La calefacción se enciende con el botón del pasillo; apágala siempre cuando sales de casa, porque la factura es cara. Saca la basura cada noche: los contenedores están en la esquina de la calle. En septiembre había un problema de humedad en el baño, pero un fontanero ya lo ha arreglado. Si algo no funciona, escríbeme un mensaje.\n\nComo hay un vecino mayor en el piso de abajo, ten cuidado con el ruido por la noche. El viernes voy a pasar por el piso para revisar el contador del agua. Avísame si no vas a estar en casa. ¡Bienvenida otra vez!\n\nErnesto",
+"Hoi Mónica,\n\nIk ben Ernesto, je huisbaas. Welkom in je nieuwe flat. Voordat je aankwam, hebben mijn vrouw en ik alles schoongemaakt en heb ik de lampen in de gang vervangen. Vorige maand hebben we de woonkamer geschilderd, dus het ruikt nog een beetje naar verf: zet 's ochtends de ramen open.\n\nEen paar belangrijke dingen. De verwarming gaat aan met de knop in de gang; zet hem altijd uit als je de deur uit gaat, want de rekening is hoog. Breng elke avond het afval naar buiten: de containers staan op de hoek van de straat. In september was er een vochtprobleem in de badkamer, maar een loodgieter heeft het al gerepareerd. Als iets niet werkt, stuur me een berichtje.\n\nOnder je woont een oudere buurman, dus wees 's nachts voorzichtig met lawaai. Vrijdag kom ik even langs om de watermeter te controleren. Laat het me weten als je niet thuis bent. Nogmaals welkom!\n\nErnesto"
+],
+[
+"oef",
+"lezen-en-luisteren-a2-2",
+"c",
+"Begrijpen: Bienvenida al piso"
+],
+[
+"num",
+[
+"¿Quién escribe la nota? a) el fontanero b) el casero c) un vecino",
+"¿Por qué huele a pintura el salón? a) porque lo pintaron el mes pasado b) porque cocinan mucho c) porque hay humedad",
+"Waar of niet waar? Mónica tiene que apagar la calefacción cuando sale de casa.",
+"¿Dónde están los contenedores? a) en el baño b) en el pasillo c) en la esquina de la calle",
+"¿Qué problema ha arreglado un fontanero? a) el de la calefacción b) el de humedad en el baño c) el de la puerta",
+"El viernes ___ pasar por el piso. (voy a / fui a)",
+"En \"apágala\", ¿a qué se refiere \"la\"? a) a la calefacción b) a la basura c) a la bombilla"
+]
+],
+[
+"ans",
+"1 b  ·  2 a  ·  3 waar  ·  4 c  ·  5 b  ·  6 voy a  ·  7 a"
+],
+[
+"key",
+[
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Bienvenida a tu nuevo piso … mi mujer y yo limpiamos todo: de schrijver is de eigenaar."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "El mes pasado pintamos el salón, así que todavía huele un poco a pintura."
+},
+{
+"a": [
+"waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "Apágala siempre cuando sales de casa."
+},
+{
+"a": [
+"c"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Los contenedores están en la esquina de la calle."
+},
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "En septiembre había un problema de humedad en el baño, pero un fontanero ya lo ha arreglado."
+},
+{
+"a": [
+"voy a"
+],
+"opts": [
+"voy a",
+"fui a"
+],
+"why": "Een plan voor de toekomst: ir a + infinitivo (voy a pasar)."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "La vervangt la calefacción, het onderwerp van het zinsdeel ervoor (La calefacción se enciende…)."
+}
+]
+],
+[
+"h3",
+"4. Het verloren paspoort (kort verhaal)"
+],
+[
+"p",
+"Je leest een kort verhaal met een duidelijk einde. De personen zijn verzonnen. Leestip: de gebeurtenissen staan in de indefinido (buscó, llamó, llegó); wat er al was of hoe iets was, staat in de imperfecto (tenía, estaba). Wat gebeurt er aan het eind?"
+],
+[
+"h3",
+"Woorden: een verhaal over een vliegveld"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"tener prisa",
+"haast hebben",
+"Tengo prisa; el tren sale ya."
+],
+[
+"el vuelo",
+"de vlucht",
+"El vuelo sale a las cinco."
+],
+[
+"el mostrador",
+"de balie",
+"Espero en el mostrador."
+],
+[
+"el bolsillo",
+"de (kleding)zak",
+"Tengo las llaves en el bolsillo."
+],
+[
+"encontrar",
+"vinden",
+"No encuentro mis gafas."
+],
+[
+"acordarse de",
+"zich herinneren",
+"Me acuerdo del viaje."
+],
+[
+"el recibo",
+"het bonnetje",
+"Guardo el recibo."
+],
+[
+"el taxista",
+"de taxichauffeur",
+"El taxista es muy simpático."
+],
+[
+"el asiento",
+"de stoel, de zitplaats",
+"Mi asiento es el 12A."
+],
+[
+"facturar",
+"inchecken (bagage)",
+"Facturo la maleta aquí."
+],
+[
+"la puerta de embarque",
+"de gate",
+"La puerta de embarque es la 14."
+],
+[
+"la cremallera",
+"de rits",
+"La mochila tiene cremallera."
+]
+]
+},
+[
+"lees",
+"El pasaporte perdido",
+"El último día de sus vacaciones en Barcelona, Anouk se despertó tarde y tenía mucha prisa. Su vuelo a Ámsterdam salía a las cinco de la tarde. Metió todo en la maleta, pagó el hotel y tomó un taxi al aeropuerto. Llegó a las tres.\n\nEn el mostrador, el empleado le pidió el pasaporte. Anouk buscó en el bolso, en la mochila y en todos los bolsillos, pero no lo encontró. Estaba muy nerviosa. «Esta mañana lo tenía en la mano», pensó. Llamó al hotel, pero el recepcionista le dijo que no estaba en la habitación.\n\nEntonces se acordó del taxi. No sabía el nombre del taxista, pero tenía el recibo con el teléfono de la empresa. Llamó y un hombre contestó: «Sí, lo he encontrado debajo del asiento. Estoy a diez minutos del aeropuerto».\n\nUn cuarto de hora después, el taxista, que se llamaba Joaquín, llegó corriendo con el pasaporte en la mano. Anouk le dio las gracias y un abrazo. Después facturó la maleta, pasó el control y llegó a la puerta de embarque cuando ya estaban llamando a los pasajeros. Ya en el avión, pensó: «La próxima vez voy a guardar el pasaporte en un bolsillo con cremallera».",
+"Op de laatste dag van haar vakantie in Barcelona werd Anouk laat wakker en had ze veel haast. Haar vlucht naar Amsterdam vertrok om vijf uur 's middags. Ze stopte alles in haar koffer, betaalde het hotel en nam een taxi naar het vliegveld. Ze kwam om drie uur aan.\n\nAan de balie vroeg de medewerker om haar paspoort. Anouk zocht in haar tas, in haar rugzak en in al haar zakken, maar ze vond het niet. Ze was heel zenuwachtig. 'Vanochtend had ik het nog in mijn hand', dacht ze. Ze belde het hotel, maar de receptionist zei dat het niet op de kamer lag.\n\nToen herinnerde ze zich de taxi. Ze kende de naam van de taxichauffeur niet, maar ze had het bonnetje met het telefoonnummer van het bedrijf. Ze belde en een man nam op: 'Ja, ik heb het gevonden, het lag onder de stoel. Ik ben tien minuten van het vliegveld vandaan.'\n\nEen kwartier later kwam de taxichauffeur, die Joaquín heette, rennend aan met het paspoort in zijn hand. Anouk bedankte hem en gaf hem een knuffel. Daarna checkte ze haar koffer in, ging door de controle en kwam bij de gate aan toen de passagiers al werden opgeroepen. In het vliegtuig dacht ze: 'De volgende keer stop ik het paspoort in een zak met een rits.'"
+],
+[
+"oef",
+"lezen-en-luisteren-a2-2",
+"d",
+"Begrijpen: El pasaporte perdido"
+],
+[
+"num",
+[
+"¿Adónde viaja Anouk en avión? a) a Barcelona b) a Ámsterdam c) a Sevilla",
+"¿Qué problema tiene Anouk en el mostrador? a) perdió la maleta b) no encuentra su pasaporte c) llega tarde al hotel",
+"Waar of niet waar? En el hotel encontraron el pasaporte.",
+"¿Dónde estaba el pasaporte? a) en la mochila b) en el hotel c) debajo del asiento del taxi",
+"¿Cómo consigue Anouk el teléfono de la empresa de taxis? a) lo pregunta en el hotel b) lo busca en internet c) tiene el recibo del taxi",
+"¿Cómo termina la historia? a) Anouk pierde el vuelo b) Anouk vuelve al hotel c) Anouk viaja a Ámsterdam con su pasaporte",
+"Anouk piensa: «La próxima vez ___ guardar el pasaporte en un bolsillo con cremallera.» (voy a / fui a)"
+]
+],
+[
+"ans",
+"1 b  ·  2 b  ·  3 niet waar  ·  4 c  ·  5 c  ·  6 c  ·  7 voy a"
+],
+[
+"key",
+[
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Su vuelo a Ámsterdam salía a las cinco de la tarde."
+},
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Buscó en el bolso, en la mochila y en todos los bolsillos, pero no lo encontró."
+},
+{
+"a": [
+"niet waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "El recepcionista le dijo que no estaba en la habitación."
+},
+{
+"a": [
+"c"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Lo he encontrado debajo del asiento."
+},
+{
+"a": [
+"c"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Tenía el recibo con el teléfono de la empresa."
+},
+{
+"a": [
+"c"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Anouk recupera el pasaporte, factura la maleta y llega a la puerta de embarque."
+},
+{
+"a": [
+"voy a"
+],
+"opts": [
+"voy a",
+"fui a"
+],
+"why": "Een plan voor de toekomst: ir a + infinitivo (voy a guardar)."
+}
+]
+],
+[
+"h3",
+"Nuttige zinnen uit de teksten"
+],
+[
+"ex",
+[
+[
+"Me levanté a las seis y media porque no quería llegar tarde.",
+"Ik stond om half zeven op omdat ik niet te laat wilde komen."
+],
+[
+"Cuando llegué, la dueña ya estaba en la tienda.",
+"Toen ik aankwam, was de eigenares al in de winkel."
+],
+[
+"Nunca he comido unas croquetas tan cremosas.",
+"Ik heb nog nooit zulke romige kroketten gegeten."
+],
+[
+"Reservamos una mesa para las nueve, pero tuvimos que esperar veinte minutos.",
+"We reserveerden een tafel voor negen uur, maar moesten twintig minuten wachten."
+],
+[
+"Lo mejor fue el servicio; lo peor, el ruido.",
+"Het beste was de bediening; het slechtste het lawaai."
+],
+[
+"Saca la basura cada noche.",
+"Breng elke avond het afval naar buiten."
+],
+[
+"El viernes voy a pasar por el piso para revisar el contador.",
+"Vrijdag kom ik even langs om de meter te controleren."
+],
+[
+"Anouk buscó en el bolso, pero no encontró el pasaporte.",
+"Anouk zocht in haar tas, maar vond het paspoort niet."
+],
+[
+"La próxima vez voy a guardar el pasaporte en un bolsillo con cremallera.",
+"De volgende keer stop ik het paspoort in een zak met een rits."
 ]
 ]
 ],
@@ -62822,6 +64456,793 @@
 ],
 [
 "h2",
+"lezen-en-luisteren-b1-2",
+"Lezen en luisteren: B1 (vervolg)",
+"B1"
+],
+[
+"doel",
+"Na deze les kun je langere Spaanse teksten lezen en verstaan: een verhaal in twee delen met spanning en een afloop, een adviesrubriek met lezersbrief en antwoord, en een informatieve tekst over de Spaanse maaltijden en eettijden."
+],
+[
+"p",
+"Dit is het vervolg op {#lezen-en-luisteren-b1}, met andere soorten tekst. Werk net als daar: luister eerst zonder mee te lezen en probeer de hoofdlijn te volgen (wie, wat, waar, waarom); lees daarna rustig door met de woordtabel erbij; maak de vragen en controleer pas daarna met de vertaling. Lees of luister op het eind nog een keer hardop mee: dat traint je uitspraak, je ritme en je gehoor."
+],
+[
+"h3",
+"1. La casa junto al mar, parte 1 (verhaal in twee delen)"
+],
+[
+"p",
+"Je leest het eerste deel van een kort verhaal. Het dorp en de personen zijn verzonnen. Leestip: schrijf voor jezelf op wie wie is (Marta, Iván, doña Pilar) en let op het verschil tussen de achtergrond (imperfecto: *olía*, *había*) en wat er gebeurt (pretérito: *llegó*, *se despertó*). Aan het eind blijft de spanning hangen: lees daarna meteen deel 2."
+],
+[
+"h3",
+"Woorden: een verhaal met spanning"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"la humedad",
+"het vocht",
+"En la casa vacía había mucha humedad."
+],
+[
+"el agente inmobiliario",
+"de makelaar",
+"El agente inmobiliario llega a las diez."
+],
+[
+"la planta baja",
+"de benedenverdieping, de begane grond",
+"La cocina está en la planta baja."
+],
+[
+"la escalera",
+"de trap",
+"Baja la escalera con cuidado."
+],
+[
+"el cajón",
+"de lade",
+"Guarda las llaves en el cajón."
+],
+[
+"la linterna",
+"de zaklamp",
+"Sin linterna no se ve nada en el sótano."
+],
+[
+"darse la vuelta",
+"zich omdraaien",
+"Se dio la vuelta y se fue."
+],
+[
+"de golpe",
+"plotseling, ineens",
+"Se abrió la puerta de golpe."
+],
+[
+"avisar",
+"waarschuwen, laten weten",
+"Avísame cuando llegues."
+],
+[
+"menos mal que",
+"gelukkig maar dat",
+"Menos mal que has traído el paraguas."
+],
+[
+"el funeral",
+"de begrafenis",
+"Fuimos todos al funeral."
+],
+[
+"cuidar",
+"zorgen voor, onderhouden",
+"Mi hermana cuida de la casa."
+]
+]
+},
+[
+"lees",
+"La casa junto al mar (1)",
+"Marta llegó a Puerto Claro un viernes de octubre, cuando ya no quedaba ningún turista en el pueblo. Llevaba cuatro horas conduciendo y estaba cansada, pero sobre todo nerviosa: no había vuelto a la casa de su abuela desde el funeral, hacía casi un año. Su hermano Iván la esperaba en la puerta con las llaves en la mano.\n\n—Llegas tarde. Pensaba que ya no vendrías —dijo él.\n\n—Había mucho tráfico. Además, no estoy segura de que debamos vender la casa.\n\n—Ya lo hemos hablado, Marta. Yo vivo en Bilbao, tú en Zaragoza, y nadie puede cuidar una casa que está a cientos de kilómetros. Mañana viene un agente inmobiliario.\n\nEntraron. Olía a humedad y a madera vieja, pero todo seguía en su sitio: el sillón azul, el reloj de la pared, las fotos del comedor. Mientras Iván abría las ventanas, apareció en la puerta la vecina, doña Pilar.\n\n—Menos mal que habéis venido —les dijo—. Esta semana he visto luz en la casa dos noches seguidas. Pensé que sería alguno de vosotros, pero nadie me había avisado.\n\n—Aquí no ha venido nadie de la familia desde el verano —respondió Iván, y miró a su hermana—. Seguramente es un ladrón. Esta noche duermo con el móvil en la mano, por si acaso.\n\nCenaron pan con queso y se acostaron pronto. A las dos de la madrugada, Marta se despertó con un ruido en la planta baja. No quiso llamar a su hermano para no hacer ruido; cogió una lámpara y bajó la escalera despacio. En la cocina había una luz pequeña, la de una linterna. Una figura delgada estaba abriendo los cajones uno por uno.\n\n—¿Quién eres? —preguntó Marta, con la voz más firme que pudo.\n\nLa figura se dio la vuelta de golpe. Llevaba en las manos el viejo cuaderno de recetas de su abuela.",
+"Marta kwam op een vrijdag in oktober aan in Puerto Claro, toen er geen enkele toerist meer in het dorp was. Ze had vier uur gereden en was moe, maar vooral zenuwachtig: ze was sinds de begrafenis, bijna een jaar geleden, niet meer in het huis van haar oma geweest. Haar broer Iván stond haar bij de deur op te wachten, met de sleutels in zijn hand.\n\n\"Je bent laat. Ik dacht dat je niet meer zou komen\", zei hij.\n\n\"Het was erg druk op de weg. En ik weet niet zeker of we het huis wel moeten verkopen.\"\n\n\"Daar hebben we het al over gehad, Marta. Ik woon in Bilbao, jij in Zaragoza, en niemand kan een huis onderhouden dat honderden kilometers verderop staat. Morgen komt er een makelaar.\"\n\nZe gingen naar binnen. Het rook naar vocht en oud hout, maar alles stond nog op zijn plek: de blauwe fauteuil, de klok aan de muur, de foto's in de eetkamer. Terwijl Iván de ramen openzette, verscheen de buurvrouw, doña Pilar, in de deuropening.\n\n\"Gelukkig dat jullie er zijn\", zei ze. \"Deze week heb ik twee nachten achter elkaar licht in het huis gezien. Ik dacht dat het wel een van jullie zou zijn, maar niemand had me iets laten weten.\"\n\n\"Sinds de zomer is er niemand van de familie hier geweest\", antwoordde Iván, en hij keek naar zijn zus. \"Het is vast een inbreker. Vannacht slaap ik met mijn telefoon in mijn hand, voor de zekerheid.\"\n\nZe aten brood met kaas en gingen vroeg naar bed. Om twee uur 's nachts werd Marta wakker van een geluid op de benedenverdieping. Ze wilde haar broer niet roepen om geen lawaai te maken; ze pakte een lamp en liep langzaam de trap af. In de keuken brandde een klein lichtje, dat van een zaklamp. Een tengere gestalte was de laden een voor een aan het openen.\n\n\"Wie ben jij?\", vroeg Marta, met de vastste stem die ze kon opbrengen.\n\nDe gestalte draaide zich met een ruk om. De gestalte hield het oude receptenschrift van Marta's oma in de handen."
+],
+[
+"oef",
+"lezen-en-luisteren-b1-2",
+"a",
+"Begrijpen: La casa junto al mar (1)"
+],
+[
+"num",
+[
+"¿Por qué estaba nerviosa Marta? a) porque había mucho tráfico b) porque no había vuelto a la casa desde el funeral c) porque no conocía a su hermano",
+"¿Qué quiere hacer Iván con la casa? a) venderla b) alquilarla a turistas c) reformarla",
+"Waar of niet waar? Doña Pilar vio luz en la casa dos noches seguidas.",
+"¿Qué llevaba la figura en las manos? a) un paraguas b) el cuaderno de recetas de la abuela c) las llaves de la casa",
+"Pensé que ___ alguno de vosotros. (sería / será)",
+"No estoy segura de que ___ vender la casa. (debemos / debamos)"
+]
+],
+[
+"ans",
+"1 b  ·  2 a  ·  3 waar  ·  4 b  ·  5 sería  ·  6 debamos"
+],
+[
+"key",
+[
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Marta had sinds de begrafenis, bijna een jaar geleden, het huis niet meer gezien."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Hij wijst op de makelaar die morgen komt."
+},
+{
+"a": [
+"waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "\"He visto luz en la casa dos noches seguidas.\""
+},
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Laatste zin van het eerste deel."
+},
+{
+"a": [
+"sería"
+],
+"opts": [
+"sería",
+"será"
+],
+"why": "In het verleden (pensé) wordt 'zou zijn' het condicional: sería."
+},
+{
+"a": [
+"debamos"
+],
+"opts": [
+"debemos",
+"debamos"
+],
+"why": "No estar seguro de que + subjuntivo: onzekerheid."
+}
+]
+],
+[
+"h3",
+"2. La casa junto al mar, parte 2 (verhaal in twee delen)"
+],
+[
+"p",
+"Je leest het tweede deel: de afloop. Leestip: zoek eerst wie de 'dief' is en waarom hij kwam. Let daarna op de brief van de oma: daarin staat de sleutel tot het einde van het verhaal. Let ook op het gebruik van *que sea* en *con tal de que* (subjuntivo)."
+],
+[
+"h3",
+"Woorden: een verhaal met een afloop"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"el nieto / la nieta",
+"de kleinzoon / kleindochter",
+"Mi nieta vive en Sevilla."
+],
+[
+"el guiso",
+"de stoofpot",
+"El guiso de pescado estaba delicioso."
+],
+[
+"la vergüenza",
+"de schaamte (me da vergüenza: ik schaam me)",
+"Me da vergüenza hablar en público."
+],
+[
+"confesar",
+"bekennen, opbiechten",
+"Al final confesó que tenía miedo."
+],
+[
+"enterarse (de)",
+"te weten komen, erachter komen",
+"Nadie se enteró de la fiesta."
+],
+[
+"el sobre",
+"de envelop",
+"Había un sobre sobre la mesa."
+],
+[
+"la letra",
+"het handschrift",
+"No entiendo tu letra."
+],
+[
+"calmarse",
+"tot rust komen, kalmeren",
+"Respira y cálmate un poco."
+],
+[
+"secarse",
+"zich afdrogen, opdrogen",
+"Se secó las manos con una toalla."
+],
+[
+"proponer",
+"voorstellen",
+"Propongo que cenemos fuera."
+],
+[
+"devolver",
+"teruggeven",
+"Te devuelvo el libro mañana."
+],
+[
+"el puerto",
+"de haven",
+"Desde el puerto se ve toda la bahía."
+]
+]
+},
+[
+"lees",
+"La casa junto al mar (2)",
+"El chico no se movió. Tenía unos diecisiete años, el pelo mojado por la lluvia y una cara de miedo que a Marta le dio casi pena.\n\n—Perdone —dijo con un hilo de voz—. Me llamo Lucas. Soy el nieto de doña Pilar. Su abuela me dio una llave hace años y nunca se la devolví.\n\nIván bajó corriendo, con el móvil en una mano y un paraguas en la otra, y lo primero que hizo fue gritar. Cuando por fin se calmaron, Lucas se sentó a la mesa de la cocina y lo explicó todo. De pequeño pasaba las tardes en esa casa, porque sus padres trabajaban en el puerto. La abuela de Marta le había enseñado a cocinar: primero tortillas, luego guisos de pescado y, al final, los postres de los domingos. Todo estaba escrito en el cuaderno.\n\n—Desde que murió, no he dejado de pensar en ese cuaderno —confesó—. Quiero estudiar cocina el año que viene, pero en casa dicen que es una pérdida de tiempo. Me daba vergüenza pediros el cuaderno; pensé que, si venía de noche, nadie se enteraría.\n\nMarta abrió el cuaderno y encontró entre las páginas un sobre doblado y, dentro, una carta con la letra de su abuela. La había escrito poco antes de morir. «Si algún día vendéis la casa, que sea a alguien que la quiera de verdad. Y si viene Lucas a buscar el cuaderno, dádselo: es suyo desde hace tiempo.»\n\nNadie dijo nada durante un rato. Al final, Iván se rio y se secó los ojos con la manga.\n\n—Está bien. Mañana llamo al agente y le digo que no hace falta que venga. No sé cómo lo vamos a hacer, pero no vamos a venderla todavía.\n\n—Podríamos venir juntos en verano —propuso Marta—. Y tú, Lucas, puedes cocinar para nosotros, con tal de que no vuelvas a entrar de noche sin avisar.",
+"De jongen bewoog niet. Hij was ongeveer zeventien, zijn haar was nat van de regen en hij keek zo bang dat Marta bijna medelijden met hem kreeg.\n\n\"Pardon\", zei hij met een dun stemmetje. \"Ik heet Lucas. Ik ben de kleinzoon van doña Pilar. Uw oma gaf mij jaren geleden een sleutel en ik heb hem nooit teruggegeven.\"\n\nIván kwam rennend naar beneden, met zijn telefoon in de ene hand en een paraplu in de andere, en het eerste wat hij deed was schreeuwen. Toen ze eindelijk gekalmeerd waren, ging Lucas aan de keukentafel zitten en vertelde alles. Als kind bracht hij de middagen in dit huis door, omdat zijn ouders in de haven werkten. Marta's oma had hem leren koken: eerst omeletten, daarna visstoofpotten en tot slot de zondagse desserts. Het stond allemaal in het schrift.\n\n\"Sinds ze is overleden, moet ik steeds aan dat schrift denken\", bekende hij. \"Ik wil volgend jaar een kookopleiding gaan doen, maar thuis zeggen ze dat het tijdverspilling is. Ik schaamde me om jullie om het schrift te vragen; ik dacht dat niemand het zou merken als ik 's nachts kwam.\"\n\nMarta sloeg het schrift open en vond tussen de bladzijden een dubbelgevouwen envelop met daarin een brief in het handschrift van haar oma. Die had ze kort voor haar dood geschreven. \"Als jullie het huis ooit verkopen, laat het dan aan iemand zijn die er echt van houdt. En als Lucas het schrift komt halen, geef het hem dan: het is al lang van hem.\"\n\nEven zei niemand iets. Uiteindelijk lachte Iván en veegde hij zijn ogen af met zijn mouw.\n\n\"Goed dan. Morgen bel ik de makelaar en zeg ik dat hij niet hoeft te komen. Ik weet niet hoe we het gaan doen, maar we gaan het nog niet verkopen.\"\n\n\"We zouden in de zomer samen kunnen komen\", stelde Marta voor. \"En jij, Lucas, mag voor ons koken, op voorwaarde dat je niet meer 's nachts binnenkomt zonder het te laten weten.\""
+],
+[
+"oef",
+"lezen-en-luisteren-b1-2",
+"b",
+"Begrijpen: La casa junto al mar (2)"
+],
+[
+"num",
+[
+"¿Quién era la persona de la cocina? a) un amigo de Iván b) el nieto de doña Pilar c) el agente inmobiliario",
+"¿Por qué pasaba Lucas las tardes en la casa cuando era pequeño? a) porque sus padres trabajaban en el puerto b) porque vivía allí c) porque la abuela era su profesora",
+"Waar of niet waar? Lucas quiere estudiar cocina.",
+"¿Qué decide Iván al final? a) llamar al agente para cancelar la visita b) vender la casa más barata c) cambiar la cerradura",
+"La abuela escribió: «que sea a alguien que la ___ de verdad». (quiere / quiera)",
+"Puedes cocinar con tal de que no ___ a entrar de noche. (vuelves / vuelvas)"
+]
+],
+[
+"ans",
+"1 b  ·  2 a  ·  3 waar  ·  4 a  ·  5 quiera  ·  6 vuelvas"
+],
+[
+"key",
+[
+{
+"a": [
+"b"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Hij stelt zich voor als de kleinzoon van doña Pilar."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "\"Sus padres trabajaban en el puerto.\""
+},
+{
+"a": [
+"waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "\"Quiero estudiar cocina el año que viene.\""
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Hij belt de makelaar en zegt dat hij niet hoeft te komen."
+},
+{
+"a": [
+"quiera"
+],
+"opts": [
+"quiere",
+"quiera"
+],
+"why": "Na een niet-bepaalde persoon (alguien que...) gebruik je de subjuntivo."
+},
+{
+"a": [
+"vuelvas"
+],
+"opts": [
+"vuelves",
+"vuelvas"
+],
+"why": "Na con tal de que (op voorwaarde dat) volgt altijd de subjuntivo."
+}
+]
+],
+[
+"h3",
+"3. Mi suegra viene todos los domingos (adviesrubriek)"
+],
+[
+"p",
+"Je leest een lezersbrief en het antwoord van de columniste van een adviesrubriek (beide verzonnen). Leestip: zoek eerst het probleem in de brief en daarna de adviezen in het antwoord. Let op de werkwoordsvormen na *te aconsejo que*, *es mejor que* en *me gustaría que*: dat zijn subjuntivo-vormen."
+],
+[
+"h3",
+"Woorden: familie en advies"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"la suegra / el suegro",
+"de schoonmoeder / schoonvader",
+"Mi suegra cocina muy bien."
+],
+[
+"la pareja",
+"de partner",
+"Vivo con mi pareja desde hace tres años."
+],
+[
+"estar harto/harta de",
+"het zat zijn, er genoeg van hebben",
+"Estoy harta del ruido de la calle."
+],
+[
+"incómodo/incómoda",
+"ongemakkelijk",
+"Me siento incómodo en las reuniones."
+],
+[
+"la buena intención",
+"de goede bedoeling",
+"Lo hizo con buena intención."
+],
+[
+"insoportable",
+"onuitstaanbaar",
+"El calor de hoy es insoportable."
+],
+[
+"aconsejar",
+"aanraden, adviseren",
+"Te aconsejo que descanses."
+],
+[
+"convertir en",
+"veranderen in, maken tot",
+"No conviertas el problema en una guerra."
+],
+[
+"criticar",
+"bekritiseren",
+"No me gusta criticar a nadie."
+],
+[
+"la visita",
+"het bezoek",
+"La visita del médico es a las cinco."
+],
+[
+"con firmeza",
+"vastberaden, kordaat",
+"Se lo dijo con firmeza, pero con educación."
+],
+[
+"llevarse bien con",
+"goed overweg kunnen met",
+"Me llevo muy bien con mis compañeros."
+]
+]
+},
+[
+"lees",
+"Mi suegra viene todos los domingos",
+"Querida Elena:\n\nTengo 34 años y vivo en Valencia con mi pareja, Andrés. Nos queremos mucho, pero hay un problema: su madre vive a diez minutos de casa y, desde que nos mudamos, viene a comer todos los domingos. No avisa, entra con su propia llave y empieza a cocinar «para que comamos bien». Además, siempre comenta cómo limpio, cómo visto a nuestro hijo y hasta cómo corto las cebollas. Cuando le pido a Andrés que hable con ella, me dice que exagero y que su madre solo quiere ayudar. Quiero llevarme bien con mi suegra, pero estoy harta. ¿Qué hago?\nRaquel\n\nQuerida Raquel:\n\nLo primero que quiero decirte es que no exageras. Es normal que te sientas incómoda cuando alguien entra en tu casa sin avisar, aunque lo haga con buena intención. En muchas familias españolas la comida del domingo es sagrada, y por eso es importante que no la conviertas en una batalla.\n\nTe aconsejo que hables primero con Andrés, pero en un momento tranquilo, no justo después de una visita. Dile cómo te sientes sin criticar a su madre: «Me gustaría que avisara antes de venir» funciona mejor que «Tu madre es insoportable». Después, es mejor que sea él quien hable con ella, porque a él lo escuchará con más facilidad.\n\nTambién puedes proponerle algo concreto: que venga a comer dos domingos al mes y que cocinéis juntas. Así se sentirá útil y tú tendrás más tranquilidad. Y si todo eso no funciona, quizá tengáis que pedirle la llave, con cariño pero con firmeza.\n\nMucho ánimo.\nElena",
+"Beste Elena,\n\nIk ben 34 en woon in Valencia met mijn partner, Andrés. We houden veel van elkaar, maar er is een probleem: zijn moeder woont op tien minuten van ons huis en komt, sinds we zijn verhuisd, elke zondag eten. Ze belt niet van tevoren, komt binnen met haar eigen sleutel en begint te koken \"zodat we goed eten\". Bovendien geeft ze altijd commentaar op hoe ik schoonmaak, hoe ik onze zoon kleed en zelfs hoe ik de uien snijd. Als ik Andrés vraag om met haar te praten, zegt hij dat ik overdrijf en dat zijn moeder alleen maar wil helpen. Ik wil goed met mijn schoonmoeder overweg kunnen, maar ik ben het zat. Wat moet ik doen?\nRaquel\n\nBeste Raquel,\n\nHet eerste wat ik je wil zeggen, is dat je niet overdrijft. Het is normaal dat je je ongemakkelijk voelt als iemand je huis binnenkomt zonder het te laten weten, ook al doet diegene het met goede bedoelingen. In veel Spaanse gezinnen is de zondagse maaltijd heilig, en daarom is het belangrijk dat je er geen strijd van maakt.\n\nIk raad je aan eerst met Andrés te praten, maar op een rustig moment, niet vlak na een bezoek. Vertel hoe je je voelt zonder zijn moeder te bekritiseren: \"Ik zou graag willen dat ze het liet weten voordat ze komt\" werkt beter dan \"Je moeder is onuitstaanbaar\". Daarna is het beter dat hij degene is die met haar praat, want zij zal makkelijker naar hem luisteren.\n\nJe kunt ook iets concreets voorstellen: dat ze twee zondagen per maand komt eten en dat jullie samen koken. Zo voelt ze zich nuttig en heb jij meer rust. En als dat allemaal niet werkt, moeten jullie haar misschien om de sleutel vragen, liefdevol maar vastberaden.\n\nHeel veel sterkte.\nElena"
+],
+[
+"oef",
+"lezen-en-luisteren-b1-2",
+"c",
+"Begrijpen: Mi suegra viene todos los domingos"
+],
+[
+"num",
+[
+"¿Qué problema tiene Raquel? a) su suegra entra en casa sin avisar y critica todo b) su pareja no quiere vivir con ella c) no tiene dinero para pagar el alquiler",
+"Waar of niet waar? Andrés piensa que Raquel exagera.",
+"Waar of niet waar? Elena opina que Raquel exagera.",
+"¿Qué consejo da Elena primero? a) hablar con Andrés en un momento tranquilo b) cambiar la cerradura mañana mismo c) mudarse a otra ciudad",
+"Te aconsejo que ___ con Andrés. (hablas / hables)",
+"Zet om: Quiero que avise antes. → Me gustaría que ___ antes."
+]
+],
+[
+"ans",
+"1 a  ·  2 waar  ·  3 niet waar  ·  4 a  ·  5 hables  ·  6 avisara"
+],
+[
+"key",
+[
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Ze komt binnen zonder het te laten weten en geeft commentaar op alles."
+},
+{
+"a": [
+"waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "\"Me dice que exagero.\""
+},
+{
+"a": [
+"niet waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "Elena begint met: \"No exageras.\""
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "\"Te aconsejo que hables primero con Andrés, pero en un momento tranquilo.\""
+},
+{
+"a": [
+"hables"
+],
+"opts": [
+"hablas",
+"hables"
+],
+"why": "Na aconsejar que volgt de subjuntivo."
+},
+{
+"a": [
+"avisara",
+"avisase"
+],
+"why": "Na me gustaría que (condicional) gebruik je de imperfecto de subjuntivo: avisara of avisase."
+}
+]
+],
+[
+"h3",
+"4. Comer en España: horarios y costumbres (informatieve tekst)"
+],
+[
+"p",
+"Je leest een informatieve tekst over de Spaanse maaltijden en eettijden. Leestip: Spanjaarden delen de dag in met maaltijden, dus lees eerst alleen de tijden en de namen van de maaltijden. Let op: *la comida* is de hoofdmaaltijd (lunch), niet 'het eten' in het algemeen, en *la cena* is het avondeten."
+],
+[
+"h3",
+"Woorden: eten en eettijden"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"ligero/ligera",
+"licht",
+"Prefiero una cena ligera."
+],
+[
+"el bollo",
+"het zoete broodje, de zoete koek",
+"Tomo un café y un bollo."
+],
+[
+"el bocadillo",
+"het belegde stokbroodje",
+"Para el recreo lleva un bocadillo de jamón."
+],
+[
+"el pincho",
+"de hap op een prikker, het hapje",
+"Un pincho de tortilla y una caña, por favor."
+],
+[
+"la merienda",
+"het tussendoortje van de middag",
+"Los niños toman la merienda a las cinco."
+],
+[
+"el embutido",
+"de vleeswaren, de worst",
+"Cenamos pan con queso y embutido."
+],
+[
+"el menú del día",
+"het dagmenu (vaste prijs)",
+"El menú del día incluye postre."
+],
+[
+"por separado",
+"apart, los van elkaar",
+"¿Pagáis juntos o por separado?"
+],
+[
+"económico/económica",
+"voordelig, goedkoop",
+"Es una opción muy económica."
+],
+[
+"la caña",
+"het kleine biertje van de tap",
+"Vamos a tomar una caña."
+],
+[
+"el vermut",
+"de vermout (aperitief)",
+"El domingo tomamos el vermut en la plaza."
+],
+[
+"adaptar a",
+"aanpassen aan",
+"Adapta la receta a tus gustos."
+]
+]
+},
+[
+"lees",
+"Comer en España",
+"Para muchos extranjeros, comer en España es una pequeña aventura de horarios. El día empieza con un desayuno ligero: un café con leche y una tostada con tomate y aceite, o un bollo, en casa o en el bar de la esquina. Muchas personas toman otro desayuno a media mañana, sobre las once, que puede ser un bocadillo pequeño o un pincho de tortilla.\n\nLa comida es la más importante del día y se hace entre las dos y las tres y media de la tarde. Los restaurantes suelen abrir sus cocinas hacia la una y media; si llegas a las doce, lo más probable es que todavía no haya nada preparado. Entre semana, muchos restaurantes ofrecen el menú del día: un primer plato, un segundo, postre o café, pan y una bebida, todo a un precio fijo y más económico que pedir cada plato por separado. Es una forma muy popular de comer fuera durante la jornada de trabajo.\n\nHacia las cinco o las seis, algunas personas toman una merienda, sobre todo los niños: un bocadillo, fruta o un yogur. La cena es más ligera que la comida y se hace entre las nueve y las diez de la noche, aunque en verano puede ser aún más tarde. En muchas casas se cena una tortilla, una ensalada o un poco de embutido.\n\nAdemás, los fines de semana es habitual salir a tomar el vermut o unas cañas con unas tapas antes de comer. Un consejo para los viajeros: si no quieres cenar solo en un restaurante vacío, adapta tu horario al de los españoles o come algo ligero a media tarde. Y no te preocupes si a las ocho todavía no tienes hambre: nadie la tiene.",
+"Voor veel buitenlanders is eten in Spanje een klein avontuur als het om de tijden gaat. De dag begint met een licht ontbijt: een koffie met melk en een geroosterde boterham met tomaat en olijfolie, of een zoet broodje, thuis of in het café op de hoek. Veel mensen nemen rond elf uur nog een tweede ontbijt, dat een klein belegd stokbroodje of een stukje tortilla kan zijn.\n\nDe comida is de hoofdmaaltijd van de dag en wordt tussen twee uur en half vier 's middags gegeten. Restaurants openen hun keuken meestal rond half twee; als je om twaalf uur komt, is de kans groot dat er nog niets klaarstaat. Doordeweeks bieden veel restaurants het menú del día aan: een voorgerecht, een hoofdgerecht, een dessert of koffie, brood en een drankje, alles voor een vaste prijs die voordeliger is dan wanneer je elk gerecht apart bestelt. Het is een erg populaire manier om tijdens de werkdag buiten de deur te eten.\n\nRond vijf of zes uur nemen sommige mensen een tussendoortje, vooral kinderen: een belegd broodje, fruit of een yoghurt. Het avondeten is lichter dan de comida en wordt tussen negen en tien uur 's avonds gegeten, in de zomer soms zelfs later. In veel huizen eet men 's avonds een tortilla, een salade of wat vleeswaren.\n\nIn het weekend is het bovendien gebruikelijk om voor de maaltijd een vermout of een paar biertjes met wat tapas te gaan drinken. Een tip voor reizigers: als je niet alleen in een leeg restaurant wilt eten, pas dan je tijden aan die van de Spanjaarden of eet halverwege de middag iets lichts. En maak je geen zorgen als je om acht uur nog geen honger hebt: niemand heeft die dan."
+],
+[
+"oef",
+"lezen-en-luisteren-b1-2",
+"d",
+"Begrijpen: Comer en España"
+],
+[
+"num",
+[
+"¿Cuándo se hace la comida principal en España? a) entre las dos y las tres y media de la tarde b) hacia las siete de la tarde c) a las once de la mañana",
+"Waar of niet waar? Los restaurantes suelen abrir sus cocinas hacia las doce.",
+"¿Qué incluye normalmente el menú del día? a) primero, segundo, postre o café, pan y bebida b) solo una bebida c) solo tapas",
+"Waar of niet waar? La cena suele ser más ligera que la comida.",
+"Si llegas a las doce, lo más probable es que todavía no ___ nada preparado. (hay / haya)",
+"«Es habitual salir a tomar el vermut» betekent: a) het is gebruikelijk om een vermout te gaan drinken b) ik ga een vermout drinken c) vermout is verboden"
+]
+],
+[
+"ans",
+"1 a  ·  2 niet waar  ·  3 a  ·  4 waar  ·  5 haya  ·  6 a"
+],
+[
+"key",
+[
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "\"Se hace entre las dos y las tres y media de la tarde.\""
+},
+{
+"a": [
+"niet waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "Ze openen rond half twee (\"hacia la una y media\")."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Zo staat het in de tweede alinea."
+},
+{
+"a": [
+"waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "\"La cena es más ligera que la comida.\""
+},
+{
+"a": [
+"haya"
+],
+"opts": [
+"hay",
+"haya"
+],
+"why": "Na lo más probable es que (waarschijnlijkheid, onzekerheid) volgt de subjuntivo."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Es habitual + infinitief = het is gebruikelijk om..."
+}
+]
+],
+[
+"h3",
+"Nuttige zinnen uit de teksten"
+],
+[
+"ex",
+[
+[
+"Pensaba que ya no vendrías.",
+"Ik dacht dat je niet meer zou komen."
+],
+[
+"Menos mal que habéis venido.",
+"Gelukkig dat jullie er zijn."
+],
+[
+"Me daba vergüenza pediros el cuaderno.",
+"Ik schaamde me om jullie om het schrift te vragen."
+],
+[
+"Que sea a alguien que la quiera de verdad.",
+"Laat het aan iemand zijn die er echt van houdt."
+],
+[
+"Puedes cocinar para nosotros, con tal de que no vuelvas a entrar de noche.",
+"Je mag voor ons koken, op voorwaarde dat je niet meer 's nachts binnenkomt."
+],
+[
+"Te aconsejo que hables primero con Andrés.",
+"Ik raad je aan eerst met Andrés te praten."
+],
+[
+"Me gustaría que avisara antes de venir.",
+"Ik zou graag willen dat ze het liet weten voordat ze komt."
+],
+[
+"Es importante que no la conviertas en una batalla.",
+"Het is belangrijk dat je er geen strijd van maakt."
+],
+[
+"Si llegas a las doce, lo más probable es que todavía no haya nada preparado.",
+"Als je om twaalf uur komt, is de kans groot dat er nog niets klaarstaat."
+],
+[
+"Adapta tu horario al de los españoles.",
+"Pas je tijden aan die van de Spanjaarden aan."
+]
+]
+],
+[
+"h2",
 "lezen-en-luisteren-b2",
 "Lezen en luisteren: B2",
 "B2"
@@ -63650,6 +66071,846 @@
 [
 "Si no la hubiéramos llevado a urgencias, habría tenido que abandonar el Camino.",
 "Als we haar niet naar de spoedeisende hulp hadden gebracht, had ze de Camino moeten opgeven."
+]
+]
+],
+[
+"h2",
+"lezen-en-luisteren-b2-2",
+"Lezen en luisteren: B2 (vervolg)",
+"B2"
+],
+[
+"doel",
+"Na deze les kun je lange, genuanceerde Spaanse teksten lezen en verstaan: een column met ironie, een wetenschapsbericht in gewone taal, een debat-tekst met voor- en tegenargumenten en een literair fragment met beschrijving en dialoog."
+],
+[
+"p",
+"Dit is het vervolg op {#lezen-en-luisteren-b2}, met andere soorten tekst. Werk op dezelfde manier: luister eerst zonder mee te lezen en volg de hoofdgedachte en de toon (wat vindt de schrijver, en hoe zegt hij het?); lees daarna met de woordtabel erbij; maak de vragen en gebruik pas daarna de vertaling om te controleren. Let bij deze teksten extra op stijl: ironie, voorzichtige formuleringen, signaalwoorden in een betoog en beeldspraak."
+],
+[
+"h3",
+"1. Bienvenidos al grupo «Vecinos felices» (column met ironie)"
+],
+[
+"p",
+"Je leest een column met ironie over een alledaags fenomeen: de WhatsAppgroep van de buren. Leestip: ironie betekent dat de schrijver het tegenovergestelde zegt van wat hij bedoelt of overdrijft voor het effect. Zoek de plekken waar hij zogenaamd serieus is (\"con una intención admirable\") en kijk hoe de toon in de vierde alinea even warm wordt."
+],
+[
+"h3",
+"Woorden: columns en buren"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"la comunidad de vecinos",
+"de vereniging van eigenaren, de buurtgemeenschap in een flat",
+"La comunidad de vecinos se reúne en mayo."
+],
+[
+"el portal",
+"de hal, de ingang van een flatgebouw",
+"Hay bicicletas en el portal."
+],
+[
+"la indirecta",
+"de steek onder water, de hint",
+"Es una indirecta muy poco sutil."
+],
+[
+"darse por aludido/a",
+"zich aangesproken voelen",
+"Nadie se dio por aludido."
+],
+[
+"ladrar",
+"blaffen",
+"Los perros ladran cada vez que pasa alguien."
+],
+[
+"sacar de quicio",
+"tot wanhoop drijven, erg irriteren",
+"Tu impuntualidad me saca de quicio."
+],
+[
+"la queja",
+"de klacht",
+"Ya hay muchas quejas por el ruido."
+],
+[
+"la cadera",
+"de heup",
+"Se rompió la cadera al resbalar."
+],
+[
+"el rito",
+"het ritueel",
+"Tomar café después de comer es un rito."
+],
+[
+"silenciar",
+"dempen, het geluid uitzetten",
+"He silenciado el grupo desde ayer."
+],
+[
+"la paradoja",
+"de paradox",
+"Es una paradoja: cuanto más habla, menos dice."
+],
+[
+"el destinatario / la destinataria",
+"de geadresseerde",
+"El destinatario del mensaje no contestó."
+]
+]
+},
+[
+"lees",
+"Bienvenidos al grupo «Vecinos felices»",
+"Hay inventos que prometían cambiar el mundo y acabaron en la comunidad de vecinos. El grupo de WhatsApp de mi escalera nació hace dos años con una intención admirable: avisar de los cortes de agua y de la próxima visita del técnico del ascensor. Hoy, con treinta y cuatro miembros y un nombre, «Vecinos felices», que es toda una declaración de optimismo, sirve para casi cualquier cosa menos para eso.\n\nPor ejemplo, para saber que el vecino del tercero ha encontrado un paquete que no es suyo (a las once de la noche, con tres fotos) o que alguien ha dejado una bicicleta en el portal «unos minutos» hace ya una semana. Hay también ritos fijos. Cada lunes, una señora amabilísima nos desea una buena semana con una imagen de flores; cada viernes, otro vecino pregunta si alguien sabe quién ha puesto la lavadora a las ocho de la mañana, como si la respuesta pudiera cambiar el curso de la historia.\n\nLo más fascinante es el arte de la indirecta. Nadie escribe «tus perros ladran por la noche»; se escribe «qué ganas tengo de que llegue el verano, para dormir con la ventana abierta y escuchar, sobre todo, el silencio». Los destinatarios, naturalmente, jamás se dan por aludidos. Ni siquiera cuando, a los cinco minutos, alguien responde con un emoji de aplauso.\n\nY, sin embargo, sería injusto reducirlo todo a la queja. Cuando, el invierno pasado, la señora del primero se rompió la cadera, el grupo organizó en menos de una hora las compras, las visitas y hasta un turno para dar de comer a su gata. Nadie hizo ningún discurso ni escribió ninguna indirecta. Quizá ahí está la paradoja: este invento, tan capaz de sacarnos de quicio, es también lo que nos recuerda que, tras la puerta de enfrente, vive alguien con nombre y apellidos.\n\nAsí que sigo en el grupo. Eso sí, con las notificaciones silenciadas desde las diez de la noche y con una norma personal: antes de responder, contar hasta diez. Casi siempre, a la altura del siete, otro vecino ya ha contestado con una frase demasiado larga que lo arregla todo o lo estropea. No sé cuál de las dos cosas ocurre más a menudo. Prefiero no saberlo.",
+"Er zijn uitvindingen die beloofden de wereld te veranderen en in de vve zijn beland. De WhatsAppgroep van mijn portiek ontstond twee jaar geleden met een bewonderenswaardig doel: melden wanneer het water wordt afgesloten en voor het volgende bezoek van de liftmonteur. Tegenwoordig, met vierendertig leden en een naam, \"Gelukkige buren\", die een regelrechte verklaring van optimisme is, dient hij voor bijna alles behalve daarvoor.\n\nBijvoorbeeld om te weten dat de buurman van de derde een pakketje heeft gevonden dat niet van hem is (om elf uur 's avonds, met drie foto's), of dat iemand al een week geleden \"een paar minuutjes\" een fiets in de hal heeft laten staan. Er zijn ook vaste rituelen. Elke maandag wenst een uiterst vriendelijke mevrouw ons een fijne week met een plaatje van bloemen; elke vrijdag vraagt een andere buurman of iemand weet wie om acht uur 's ochtends de wasmachine heeft aangezet, alsof het antwoord de loop van de geschiedenis kon veranderen.\n\nHet meest fascinerende is de kunst van de steek onder water. Niemand schrijft \"jouw honden blaffen 's nachts\"; er wordt geschreven \"wat verlang ik naar de zomer, om met het raam open te slapen en vooral naar de stilte te luisteren\". De geadresseerden voelen zich natuurlijk nooit aangesproken. Zelfs niet als er vijf minuten later iemand reageert met een applausemoji.\n\nEn toch zou het onrechtvaardig zijn om alles tot klagen te herleiden. Toen de mevrouw van de eerste verdieping afgelopen winter haar heup brak, regelde de groep in minder dan een uur de boodschappen, de bezoekjes en zelfs een rooster om haar poes eten te geven. Niemand hield een toespraak of schreef een steek onder water. Misschien zit daar de paradox: deze uitvinding, die ons zo kan irriteren, herinnert ons er ook aan dat achter de deur aan de overkant iemand woont met een voor- en achternaam.\n\nDus ik blijf in de groep. Wel met de meldingen gedempt vanaf tien uur 's avonds en met een persoonlijke regel: voordat ik antwoord, tot tien tellen. Meestal heeft bij de zeven al een andere buurman geantwoord met een veel te lange zin die alles oplost of juist verpest. Ik weet niet welke van de twee vaker gebeurt. Ik weet het liever niet."
+],
+[
+"oef",
+"lezen-en-luisteren-b2-2",
+"a",
+"Begrijpen: Bienvenidos al grupo «Vecinos felices»"
+],
+[
+"num",
+[
+"¿Para qué se creó el grupo de WhatsApp? a) para avisar de cortes de agua y de la visita del técnico del ascensor b) para organizar fiestas entre los vecinos c) para vender cosas de segunda mano",
+"¿Qué tono domina en el texto? a) irónico y con humor b) solemne y técnico c) agresivo y enfadado",
+"«Los destinatarios jamás se dan por aludidos» significa que: a) no reconocen que el mensaje va dirigido a ellos b) se enfadan muchísimo con el mensaje c) contestan enseguida y con educación",
+"¿Qué cambia el tono hacia el final de la columna? a) el grupo ayuda a una vecina que se había roto la cadera b) el autor abandona el grupo c) los vecinos organizan una gran fiesta",
+"Waar of niet waar? El autor ha abandonado el grupo.",
+"Pregunta quién ha puesto la lavadora, como si la respuesta ___ cambiar la historia. (puede / pudiera)",
+"«Con nombre y apellidos» (laatste zin van alinea 4) betekent hier: a) een concrete, echte persoon b) een beroemde persoon c) een persoon met een lange naam"
+]
+],
+[
+"ans",
+"1 a  ·  2 a  ·  3 a  ·  4 a  ·  5 niet waar  ·  6 pudiera  ·  7 a"
+],
+[
+"key",
+[
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Dat staat in de eerste alinea: een \"intención admirable\"."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "De schrijver overdrijft en zegt het tegenovergestelde van wat hij bedoelt, maar zonder boosheid."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Darse por aludido = zich aangesproken voelen; met jamás: nooit."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "In de vierde alinea laat de groep zijn solidaire kant zien."
+},
+{
+"a": [
+"niet waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "\"Así que sigo en el grupo.\""
+},
+{
+"a": [
+"pudiera"
+],
+"opts": [
+"puede",
+"pudiera"
+],
+"why": "Na como si (alsof) gebruik je de imperfecto de subjuntivo."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Con nombre y apellidos = iemand die je echt kunt benoemen, een mens van vlees en bloed."
+}
+]
+],
+[
+"h3",
+"2. Por qué las noches de calor nos roban el sueño (wetenschapsbericht)"
+],
+[
+"p",
+"Je leest een wetenschapsbericht in gewone taal. Er staan geen precieze cijfers in die je moet onthouden. Leestip: let op de voorzichtige formuleringen (*suelen*, *tienden a*, *no prueba que*, *quizá*): goede wetenschapsjournalistiek doet geen te grote beloftes. Let ook op de subjuntivo na *quien haya*, *para que* en *no prueba que*."
+],
+[
+"h3",
+"Woorden: slaap en wetenschap"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"conciliar el sueño",
+"in slaap komen",
+"Me cuesta conciliar el sueño cuando hace calor."
+],
+[
+"tender a",
+"neigen tot, de neiging hebben om",
+"Tiendo a acostarme demasiado tarde."
+],
+[
+"el descanso",
+"de rust, de ontspanning",
+"El descanso es parte del entrenamiento."
+],
+[
+"no obstante",
+"toch, desalniettemin",
+"No obstante, conviene ser prudente."
+],
+[
+"almacenar",
+"opslaan, bewaren",
+"El asfalto almacena el calor del día."
+],
+[
+"la persiana",
+"de jaloezie, het rolluik",
+"Baja la persiana para que no entre el sol."
+],
+[
+"ventilar",
+"luchten, ventileren",
+"Ventilamos el dormitorio cada mañana."
+],
+[
+"copioso/copiosa",
+"overvloedig, zwaar (van een maaltijd)",
+"Una cena copiosa no ayuda a dormir."
+],
+[
+"templado/templada",
+"lauw, mild",
+"Prefiero el agua templada."
+],
+[
+"el aislamiento",
+"de isolatie",
+"Esta casa tiene un buen aislamiento."
+],
+[
+"la sombra",
+"de schaduw",
+"Busquemos una mesa a la sombra."
+],
+[
+"liberar",
+"afgeven, vrijmaken",
+"Los edificios liberan calor por la noche."
+]
+]
+},
+[
+"lees",
+"Por qué las noches de calor nos roban el sueño",
+"Quien haya pasado una noche de agosto dando vueltas en la cama sabe que el calor y el sueño no se llevan bien. Lo que quizá no sepa es que no se trata solo de incomodidad: detrás hay un mecanismo biológico bastante preciso. Para conciliar el sueño, el cuerpo necesita bajar ligeramente su temperatura central. Lo consigue, en parte, enviando sangre hacia la piel, las manos y los pies, desde donde el calor se escapa al ambiente. Si el dormitorio está demasiado caliente, ese intercambio funciona peor y al cerebro le cuesta más recibir la señal de que ya es hora de desconectar.\n\nLos investigadores que estudian el sueño han observado que, en las llamadas «noches tropicales», aquellas en las que la temperatura no baja de los veinte grados, las personas tienden a tardar más en dormirse, se despiertan con más frecuencia y pasan menos tiempo en las fases más profundas del descanso. Conviene, no obstante, no sacar conclusiones demasiado rápidas: la mayor parte de esos estudios se basa en observaciones y no prueba que el calor sea la única causa. La edad, el estrés o la costumbre de cenar tarde también influyen, y no todo el mundo reacciona igual.\n\nHay grupos especialmente vulnerables. Las personas mayores regulan peor la temperatura corporal y los niños pequeños no siempre pueden expresar que tienen calor. En las grandes ciudades, además, el asfalto y los edificios almacenan el calor durante el día y lo liberan por la noche, de modo que, aunque se ponga el sol, la temperatura casi no desciende. Es el llamado efecto de «isla de calor urbana», que ayuda a explicar por qué dormir en el centro de una ciudad puede resultar más difícil que hacerlo en un pueblo de montaña.\n\n¿Qué se puede hacer? Los expertos suelen recomendar medidas modestas pero eficaces: ventilar la casa en las horas más frescas y bajar las persianas durante el día para que el sol no caliente las habitaciones; evitar las cenas copiosas y el alcohol, que dificultan la regulación de la temperatura; y darse una ducha templada, no helada, antes de acostarse. Hay quien se pregunta si no sería más sencillo instalar aire acondicionado en todas partes. Es una solución válida para algunas personas, pero conlleva un consumo elevado de energía y, a gran escala, contribuye al mismo problema que intenta aliviar. Quizá la respuesta esté en combinar ambas cosas: mejores viviendas, con más sombra y mejor aislamiento, y un poco de sentido común.",
+"Wie ooit een augustusnacht heeft liggen woelen in bed, weet dat warmte en slaap niet goed samengaan. Wat die misschien niet weet, is dat het niet alleen om ongemak gaat: erachter zit een tamelijk nauwkeurig biologisch mechanisme. Om in slaap te kunnen vallen, moet het lichaam zijn kerntemperatuur lichtjes verlagen. Dat lukt deels door bloed naar de huid, de handen en de voeten te sturen, vanwaar de warmte naar de omgeving ontsnapt. Als de slaapkamer te warm is, werkt die uitwisseling slechter en hebben de hersenen meer moeite om het signaal te ontvangen dat het tijd is om uit te schakelen.\n\nSlaaponderzoekers hebben waargenomen dat mensen in de zogeheten \"tropische nachten\", waarin de temperatuur niet onder de twintig graden zakt, er langer over doen om in slaap te vallen, vaker wakker worden en minder tijd doorbrengen in de diepste slaapfasen. Toch is het verstandig niet te snel conclusies te trekken: het merendeel van die studies is gebaseerd op waarnemingen en bewijst niet dat de warmte de enige oorzaak is. Ook leeftijd, stress of de gewoonte om laat te eten spelen mee, en niet iedereen reageert hetzelfde.\n\nEr zijn groepen die extra kwetsbaar zijn. Ouderen regelen hun lichaamstemperatuur slechter en kleine kinderen kunnen niet altijd zeggen dat ze het warm hebben. In grote steden slaan asfalt en gebouwen bovendien overdag warmte op en geven ze die 's nachts af, zodat de temperatuur, ook al gaat de zon onder, bijna niet daalt. Dat is het zogeheten effect van het \"stedelijk hitte-eiland\", dat helpt te verklaren waarom slapen in het centrum van een stad moeilijker kan zijn dan in een bergdorp.\n\nWat kun je doen? Deskundigen raden meestal bescheiden maar doeltreffende maatregelen aan: het huis luchten op de koelste uren en overdag de jaloezieën laten zakken zodat de zon de kamers niet verwarmt; zware maaltijden en alcohol vermijden, omdat die de temperatuurregeling bemoeilijken; en voor het slapengaan een lauwe, geen ijskoude douche nemen. Sommigen vragen zich af of het niet eenvoudiger zou zijn overal airconditioning te installeren. Dat is voor sommige mensen een goede oplossing, maar het brengt een hoog energieverbruik met zich mee en draagt op grote schaal bij aan hetzelfde probleem dat het probeert te verlichten. Misschien ligt het antwoord in een combinatie van beide: betere woningen, met meer schaduw en betere isolatie, en een beetje gezond verstand."
+],
+[
+"oef",
+"lezen-en-luisteren-b2-2",
+"b",
+"Begrijpen: Por qué las noches de calor nos roban el sueño"
+],
+[
+"num",
+[
+"¿Qué necesita el cuerpo para conciliar el sueño? a) bajar ligeramente su temperatura central b) subir su temperatura central c) comer mucho antes de dormir",
+"¿Qué advierte el texto sobre los estudios? a) que se basan sobre todo en observaciones y no prueban una única causa b) que demuestran que el calor es la única causa c) que todavía no existe ningún estudio",
+"Waar of niet waar? Según el texto, las personas mayores regulan mejor la temperatura que los jóvenes.",
+"¿Qué es el efecto de «isla de calor urbana»? a) el asfalto y los edificios almacenan calor de día y lo liberan por la noche b) una zona de la ciudad con muchas playas c) un sistema de aire acondicionado",
+"Waar of niet waar? El texto recomienda una ducha helada antes de acostarse.",
+"Baja las persianas para que el sol no ___ las habitaciones. (calienta / caliente)",
+"La mayor parte de esos estudios no prueba que el calor ___ la única causa. (es / sea)"
+]
+],
+[
+"ans",
+"1 a  ·  2 a  ·  3 niet waar  ·  4 a  ·  5 niet waar  ·  6 caliente  ·  7 sea"
+],
+[
+"key",
+[
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Eerste alinea: het lichaam moet zijn kerntemperatuur lichtjes verlagen."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "\"No prueba que el calor sea la única causa.\""
+},
+{
+"a": [
+"niet waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "\"Las personas mayores regulan peor la temperatura corporal.\""
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Zo wordt het in de derde alinea uitgelegd."
+},
+{
+"a": [
+"niet waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "Er staat \"una ducha templada, no helada\"."
+},
+{
+"a": [
+"caliente"
+],
+"opts": [
+"calienta",
+"caliente"
+],
+"why": "Na para que (zodat, opdat) volgt altijd de subjuntivo: caliente."
+},
+{
+"a": [
+"sea"
+],
+"opts": [
+"es",
+"sea"
+],
+"why": "Na no probar que (ontkend) gebruik je de subjuntivo."
+}
+]
+],
+[
+"h3",
+"3. Almendral: ¿ciudad para vivir o para visitar? (debat-tekst)"
+],
+[
+"p",
+"Je leest een debat-tekst met argumenten voor en tegen toerisme in een historische binnenstad. De stad Almendral is verzonnen, maar het debat bestaat in veel echte steden. Leestip: noteer per alinea welk standpunt aan bod komt (voor, tegen, tussenpositie) en let op de signaalwoorden: *con razón*, *sin embargo*, *no obstante*, *por más que*."
+],
+[
+"h3",
+"Woorden: toerisme en stad"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"el casco antiguo",
+"de oude binnenstad",
+"El casco antiguo está lleno de terrazas."
+],
+[
+"el piso turístico",
+"het toeristische appartement",
+"Quieren limitar los pisos turísticos."
+],
+[
+"proliferar",
+"zich vermenigvuldigen, om zich heen grijpen",
+"Los apartamentos turísticos proliferan en el centro."
+],
+[
+"la masificación",
+"de massale drukte, de overvolheid",
+"La masificación es un problema en verano."
+],
+[
+"la periferia",
+"de buitenwijken, de rand van de stad",
+"Vivo en la periferia, a media hora del centro."
+],
+[
+"empedrado/empedrada",
+"met keien geplaveid",
+"Las calles empedradas son bonitas, pero incómodas."
+],
+[
+"el mantenimiento",
+"het onderhoud",
+"El mantenimiento del edificio es caro."
+],
+[
+"destinar a",
+"bestemmen voor, besteden aan",
+"El dinero se destinará a nuevas escuelas."
+],
+[
+"contraproducente",
+"averechts, contraproductief",
+"Prohibirlo todo puede ser contraproducente."
+],
+[
+"la bendición",
+"de zegen",
+"La lluvia fue una bendición para el campo."
+],
+[
+"expulsar",
+"verdrijven, buitensluiten",
+"Los precios expulsan a los vecinos del centro."
+],
+[
+"el decorado",
+"het decor",
+"El barrio parece un decorado de cine."
+]
+]
+},
+[
+"lees",
+"Almendral: ¿ciudad para vivir o para visitar?",
+"En Almendral, una ciudad con un casco antiguo medieval que cada verano recibe más visitantes que vecinos, el debate sobre el turismo ha dejado de ser un asunto de especialistas para convertirse en tema de conversación en cada bar. El ayuntamiento ha propuesto limitar los pisos turísticos en el centro y las reacciones no se han hecho esperar.\n\nQuienes defienden el turismo recuerdan, con razón, que buena parte de la economía local depende de él. Hoteles, restaurantes, guías, tiendas de artesanía y hasta el panadero de la esquina viven, en gran medida, de quienes pasean por las calles empedradas. Además, sostienen, sin visitantes sería imposible financiar el mantenimiento de unos monumentos que, de otro modo, se deteriorarían. Hay quien añade que el turismo ha salvado barrios enteros que, hace treinta años, estaban casi abandonados.\n\nLos críticos, sin embargo, no discuten que el turismo traiga dinero, sino quién se queda con él y a qué precio. Señalan que, desde que proliferan los pisos turísticos, los alquileres en el centro han subido tanto que muchos vecinos de toda la vida han tenido que marcharse a la periferia. Con ellos han desaparecido la ferretería, la panadería de barrio y el colegio con pocos alumnos, sustituidos por tiendas de recuerdos. Por si fuera poco, el ruido nocturno y la masificación de las calles estrechas hacen la vida cotidiana cada vez más difícil. «Una ciudad en la que ya no vive nadie —lamentaba un vecino— acaba convirtiéndose en un decorado.»\n\nEntre ambas posturas existe, no obstante, un terreno intermedio. Algunos expertos proponen limitar el número de licencias, repartir a los visitantes por otras zonas de la ciudad y destinar parte de los ingresos a ayudar a los residentes con el alquiler. Otros advierten de que cualquier medida llegará tarde si no se aplica con decisión y con datos fiables, y de que prohibir sin ofrecer alternativas puede resultar contraproducente.\n\nLo que parece claro es que, por más que el turismo sea una bendición económica, ninguna ciudad puede vivir exclusivamente de ser contemplada. El reto de Almendral, como el de tantos otros lugares, consiste en conseguir que quienes la visitan no expulsen a quienes la habitan. Y eso, por lo visto, requiere más que buenas intenciones.",
+"In Almendral, een stad met een middeleeuwse binnenstad die elke zomer meer bezoekers dan inwoners ontvangt, is het debat over het toerisme geen zaak meer van specialisten, maar gespreksonderwerp in elk café geworden. De gemeente heeft voorgesteld het aantal toeristische appartementen in het centrum te beperken en de reacties lieten niet op zich wachten.\n\nVoorstanders van het toerisme wijzen er terecht op dat een groot deel van de lokale economie ervan afhangt. Hotels, restaurants, gidsen, ambachtelijke winkels en zelfs de bakker om de hoek leven grotendeels van wie door de keienstraatjes slentert. Bovendien, zo stellen ze, zou het zonder bezoekers onmogelijk zijn het onderhoud te betalen van monumenten die anders zouden vervallen. Sommigen voegen eraan toe dat het toerisme hele wijken heeft gered die dertig jaar geleden bijna verlaten waren.\n\nDe critici betwisten echter niet dat het toerisme geld oplevert, maar wie het krijgt en tegen welke prijs. Ze wijzen erop dat sinds de toeristische appartementen zich vermenigvuldigen, de huren in het centrum zo gestegen zijn dat veel mensen die er al hun hele leven woonden naar de buitenwijken hebben moeten vertrekken. Samen met hen zijn de ijzerhandel, de buurtbakker en de school met weinig leerlingen verdwenen, vervangen door souvenirwinkels. Alsof dat nog niet genoeg is, maken de geluidsoverlast 's nachts en de drukte in de smalle straten het dagelijks leven steeds moeilijker. \"Een stad waarin niemand meer woont\", klaagde een bewoner, \"wordt uiteindelijk een decor.\"\n\nTussen beide standpunten bestaat echter een middenweg. Sommige deskundigen stellen voor het aantal vergunningen te beperken, de bezoekers over andere delen van de stad te spreiden en een deel van de inkomsten te gebruiken om inwoners met de huur te helpen. Anderen waarschuwen dat elke maatregel te laat zal komen als hij niet vastberaden en met betrouwbare gegevens wordt toegepast, en dat verbieden zonder alternatieven te bieden averechts kan werken.\n\nWat duidelijk lijkt, is dat, hoezeer het toerisme ook een economische zegen is, geen enkele stad uitsluitend kan leven van het bekeken worden. De uitdaging voor Almendral, zoals voor zoveel andere plaatsen, is ervoor te zorgen dat wie de stad bezoekt niet verdringt wie er woont. En daar is, zo te zien, meer voor nodig dan goede bedoelingen."
+],
+[
+"oef",
+"lezen-en-luisteren-b2-2",
+"c",
+"Begrijpen: Almendral: ¿ciudad para vivir o para visitar?"
+],
+[
+"num",
+[
+"¿Qué ha propuesto el ayuntamiento de Almendral? a) limitar los pisos turísticos del centro b) prohibir la llegada de turistas c) construir más hoteles",
+"¿Qué argumento usan los defensores del turismo? a) la economía local depende de él y ayuda a financiar el mantenimiento de los monumentos b) el turismo baja los alquileres c) el turismo hace los barrios más tranquilos",
+"Waar of niet waar? Los críticos niegan que el turismo traiga dinero.",
+"¿Qué ha sustituido a los comercios tradicionales del centro? a) tiendas de recuerdos b) bancos c) universidades",
+"¿Qué idea central expresa el último párrafo? a) conviene que los visitantes no expulsen a los residentes b) el turismo no tiene ningún problema c) la ciudad debe cerrarse a los visitantes",
+"El reto es conseguir que los visitantes no ___ a los vecinos. (expulsan / expulsen)",
+"Ninguna ciudad vive solo de ser contemplada: es necesario que los vecinos ___ viviendo en el centro. (siguen / sigan)"
+]
+],
+[
+"ans",
+"1 a  ·  2 a  ·  3 niet waar  ·  4 a  ·  5 a  ·  6 expulsen  ·  7 sigan"
+],
+[
+"key",
+[
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Dat staat in de eerste alinea."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Tweede alinea."
+},
+{
+"a": [
+"niet waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "Ze betwisten niet dat het geld oplevert, maar wie het krijgt en tegen welke prijs."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "\"Sustituidos por tiendas de recuerdos.\""
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Het reto van Almendral is dat bezoekers de bewoners niet verdringen."
+},
+{
+"a": [
+"expulsen"
+],
+"opts": [
+"expulsan",
+"expulsen"
+],
+"why": "Na conseguir que (bereiken dat) volgt de subjuntivo: expulsen."
+},
+{
+"a": [
+"sigan"
+],
+"opts": [
+"siguen",
+"sigan"
+],
+"why": "Na es necesario que volgt altijd de subjuntivo: sigan."
+}
+]
+],
+[
+"h3",
+"4. El tren de las seis (literair fragment)"
+],
+[
+"p",
+"Je leest een kort literair fragment, eigen werk en dus verzonnen: een beschrijving gevolgd door een dialoog. Leestip: in de beschrijving gebruikt de schrijver vooral de imperfecto en de pluscuamperfecto (*había creído*), in de handelingen de pretérito. Let op de beelden (de klok die stilstaat) en op wat er *niet* wordt gezegd: de stiltes zijn belangrijk."
+],
+[
+"h3",
+"Woorden: een literair fragment"
+],
+{
+"t": "table",
+"head": [
+"Spaans",
+"Nederlands",
+"Voorbeeld"
+],
+"w": [
+2600,
+2600,
+4400
+],
+"rows": [
+[
+"el andén",
+"het perron",
+"El tren sale del andén dos."
+],
+[
+"la marquesina",
+"het afdak, de overkapping",
+"Esperamos bajo la marquesina."
+],
+[
+"oxidado/oxidada",
+"roestig",
+"La verja estaba oxidada."
+],
+[
+"encogerse",
+"krimpen, kleiner worden",
+"El jersey se encogió en la lavadora."
+],
+[
+"curtido/curtida",
+"door weer en wind gelooid",
+"Tiene las manos curtidas por el trabajo."
+],
+[
+"sin disimulo",
+"openlijk, zonder te verbergen",
+"Nos miraba sin disimulo."
+],
+[
+"el bastón",
+"de wandelstok",
+"El abuelo camina con bastón."
+],
+[
+"el reencuentro",
+"het weerzien",
+"El reencuentro fue muy emotivo."
+],
+[
+"tender",
+"aanreiken, uitsteken",
+"Me tendió la mano y sonrió."
+],
+[
+"la golondrina",
+"de zwaluw",
+"Las golondrinas vuelven en primavera."
+],
+[
+"el duelo",
+"de rouw",
+"El pueblo guardó duelo por una semana."
+],
+[
+"terco/terca",
+"koppig",
+"Es un hombre terco y orgulloso."
+]
+]
+},
+[
+"lees",
+"El tren de las seis",
+"El tren de las seis llegó con diez minutos de retraso, como siempre, y dejó en el andén a una única pasajera. Clara se quedó un momento quieta, con la maleta a sus pies, mirando la estación: la misma marquesina oxidada, el mismo reloj parado a las cuatro y veinte, el mismo olor a jara y a polvo caliente que había creído olvidar. Hacía veintidós años que no pisaba Valdemora. En todo ese tiempo, el pueblo parecía haberse encogido, igual que se encogen las cosas que uno recuerda desde demasiado lejos.\n\nJunto a la puerta de la sala de espera, un hombre mayor, con gorra y bastón, la observaba sin disimulo. Tenía la cara curtida de quien ha pasado la vida al sol y unos ojos pequeños y claros que no dejaban de moverse.\n\n—¿Busca a alguien, señorita? —preguntó al fin.\n\n—A mi tío Eusebio. Me dijeron que vivía en la casa de la fuente.\n\nEl hombre se quitó la gorra despacio, como si la conversación acabara de cambiar de tono.\n\n—Eusebio murió en marzo —dijo—. Yo era su vecino. Le dejó a usted la llave, por si algún día aparecía. Siempre decía que usted volvería, aunque nadie le creyera.\n\nClara notó que se le secaba la boca. Había preparado mil frases para ese reencuentro y ninguna servía para aquello.\n\n—No lo sabía —murmuró—. Nadie me avisó.\n\n—No sabían dónde encontrarla. —El anciano sacó del bolsillo una llave larga y negra y se la tendió con una mano temblorosa—. Pero la casa está limpia. La señora Amparo la ha aireado cada semana, por si acaso.\n\nHubo un silencio largo. Sobre los tejados, las golondrinas dibujaban círculos en el aire, indiferentes al duelo y a los reencuentros. Clara cogió la llave. Estaba fría y pesaba más de lo que había imaginado.\n\n—Gracias —dijo, y no supo si hablaba de la llave o de algo más antiguo.\n\n—No me las dé a mí —respondió el hombre, y volvió a ponerse la gorra—. Déselas a él, cuando entre. Dicen que los muertos escuchan mejor que los vivos.\n\nEchó a andar hacia el pueblo y ella lo siguió, arrastrando la maleta por el camino de grava, mientras el sol empezaba a bajar hacia la sierra y el reloj de la estación, terco, seguía marcando las cuatro y veinte.",
+"De trein van zes uur kwam, zoals altijd, tien minuten te laat aan en liet één enkele passagier op het perron achter. Clara bleef even stilstaan, met haar koffer aan haar voeten, en keek naar het station: hetzelfde roestige afdak, dezelfde klok die stilstond op twintig over vier, dezelfde geur van cistusroos en warm stof die ze dacht vergeten te zijn. Ze had al tweeëntwintig jaar geen voet in Valdemora gezet. In al die tijd leek het dorp te zijn gekrompen, zoals dingen krimpen die je van te ver weg herinnert.\n\nNaast de deur van de wachtkamer stond een oudere man met een pet en een wandelstok, die haar onverholen opnam. Hij had het door de zon gelooide gezicht van iemand die zijn hele leven buiten heeft doorgebracht, en kleine, lichte ogen die steeds in beweging waren.\n\n\"Zoekt u iemand, mejuffrouw?\", vroeg hij eindelijk.\n\n\"Mijn oom Eusebio. Ze zeiden dat hij in het huis bij de bron woonde.\"\n\nDe man nam langzaam zijn pet af, alsof het gesprek net van toon was veranderd.\n\n\"Eusebio is in maart overleden\", zei hij. \"Ik was zijn buurman. Hij heeft u de sleutel nagelaten, voor het geval u ooit zou opduiken. Hij zei altijd dat u terug zou komen, ook al geloofde niemand hem.\"\n\nClara merkte dat haar mond droog werd. Ze had duizend zinnen voorbereid voor dit weerzien en geen enkele paste bij dit moment.\n\n\"Dat wist ik niet\", mompelde ze. \"Niemand heeft het me laten weten.\"\n\n\"Ze wisten niet waar ze u konden vinden.\" De oude man haalde een lange, zwarte sleutel uit zijn zak en reikte hem haar aan met een trillende hand. \"Maar het huis is schoon. Mevrouw Amparo heeft het elke week gelucht, voor het geval dat.\"\n\nEr viel een lange stilte. Boven de daken tekenden de zwaluwen cirkels in de lucht, onverschillig voor rouw en weerzien. Clara pakte de sleutel. Hij was koud en woog meer dan ze had gedacht.\n\n\"Dank u\", zei ze, en ze wist niet of ze het over de sleutel had of over iets veel ouders.\n\n\"Dank mij niet\", antwoordde de man, en hij zette zijn pet weer op. \"Zeg het hem maar, als u binnenkomt. Ze zeggen dat de doden beter luisteren dan de levenden.\"\n\nHij liep in de richting van het dorp en zij volgde hem, haar koffer over het grindpad achter zich aan trekkend, terwijl de zon langzaam naar de bergen zakte en de klok van het station, koppig, nog steeds twintig over vier aanwees."
+],
+[
+"oef",
+"lezen-en-luisteren-b2-2",
+"d",
+"Begrijpen: El tren de las seis"
+],
+[
+"num",
+[
+"¿Cuánto tiempo hacía que Clara no pisaba Valdemora? a) veintidós años b) dos años c) menos de un año",
+"¿Qué le había pasado al tío Eusebio? a) había muerto en marzo b) se había mudado a otra ciudad c) estaba enfermo en casa",
+"Waar of niet waar? Clara sabía que su tío había muerto.",
+"¿Qué había hecho la señora Amparo? a) airear la casa cada semana b) vender la casa c) escribir a Clara",
+"¿Qué detalle sugiere que en el pueblo el tiempo parece detenido? a) el reloj parado a las cuatro y veinte b) el tren siempre puntual c) la marquesina recién pintada",
+"El hombre se quitó la gorra, como si la conversación ___ de cambiar de tono. (acabó / acabara)",
+"«El olor que había creído olvidar» betekent dat Clara: a) dacht dat ze de geur vergeten was b) de geur wilde vergeten c) de geur nooit zou vergeten"
+]
+],
+[
+"ans",
+"1 a  ·  2 a  ·  3 niet waar  ·  4 a  ·  5 a  ·  6 acabara  ·  7 a"
+],
+[
+"key",
+[
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "\"Hacía veintidós años que no pisaba Valdemora.\""
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "De buurman zegt: \"Eusebio murió en marzo\"."
+},
+{
+"a": [
+"niet waar"
+],
+"opts": [
+"waar",
+"niet waar"
+],
+"why": "Ze zegt: \"No lo sabía. Nadie me avisó.\""
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "\"La señora Amparo la ha aireado cada semana.\""
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "De klok staat stil en wijst aan het begin en aan het eind van het fragment dezelfde tijd aan."
+},
+{
+"a": [
+"acabara"
+],
+"opts": [
+"acabó",
+"acabara"
+],
+"why": "Como si (alsof) + imperfecto de subjuntivo."
+},
+{
+"a": [
+"a"
+],
+"opts": [
+"a",
+"b",
+"c"
+],
+"why": "Pluscuamperfecto: ze had gedacht dat ze de geur vergeten was (eerder dan het verleden van het verhaal)."
+}
+]
+],
+[
+"h3",
+"Nuttige zinnen uit de teksten"
+],
+[
+"ex",
+[
+[
+"Los destinatarios, naturalmente, jamás se dan por aludidos.",
+"De geadresseerden voelen zich natuurlijk nooit aangesproken."
+],
+[
+"Este invento es también lo que nos recuerda que, tras la puerta de enfrente, vive alguien con nombre y apellidos.",
+"Deze uitvinding herinnert ons er ook aan dat achter de deur aan de overkant iemand woont met een voor- en achternaam."
+],
+[
+"Quien haya pasado una noche de agosto dando vueltas en la cama sabe que el calor y el sueño no se llevan bien.",
+"Wie ooit een augustusnacht heeft liggen woelen in bed, weet dat warmte en slaap niet goed samengaan."
+],
+[
+"Conviene no sacar conclusiones demasiado rápidas.",
+"Het is verstandig niet te snel conclusies te trekken."
+],
+[
+"La mayor parte de esos estudios no prueba que el calor sea la única causa.",
+"Het merendeel van die studies bewijst niet dat de warmte de enige oorzaak is."
+],
+[
+"Los críticos no discuten que el turismo traiga dinero, sino quién se queda con él.",
+"De critici betwisten niet dat het toerisme geld oplevert, maar wie het krijgt."
+],
+[
+"Por más que el turismo sea una bendición económica, ninguna ciudad puede vivir solo de ser contemplada.",
+"Hoezeer het toerisme ook een zegen is, geen enkele stad kan alleen leven van het bekeken worden."
+],
+[
+"Prohibir sin ofrecer alternativas puede resultar contraproducente.",
+"Verbieden zonder alternatieven te bieden kan averechts werken."
+],
+[
+"Se quitó la gorra despacio, como si la conversación acabara de cambiar de tono.",
+"Hij nam langzaam zijn pet af, alsof het gesprek net van toon was veranderd."
+],
+[
+"Hacía veintidós años que no pisaba Valdemora.",
+"Ze had al tweeëntwintig jaar geen voet in Valdemora gezet."
 ]
 ]
 ],
