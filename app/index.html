@@ -369,7 +369,7 @@ function prep(){
   }else{
    if(!cur)nc(slug(deel),deel,'');
    cur.b.push(x);
-   vocab(x,h2,h3,cur.lvl);
+   vocab(x,h2,h3,cur.lvl,cur.key);
   }
  }
  // oefeningen -> losse vragen
@@ -378,11 +378,17 @@ function prep(){
   const g=group(c.b,i);if(!g.items||!g.keys)continue;const oid=zt?'zt'+i:(x[2]||'');
   g.items.forEach((q,k)=>{const K=g.keys[k];if(K.open)return;QS.push({id:c.key+'|'+oid+'|'+k,ch:c,oef:zt?c.title:x[3],ctx:g.ctx,q,K})})}}
  THEMES=[...new Set(CARDS.map(c=>c.th))];
- buildRoute();
+ buildRoute();dubbel();
 }
+/* Hetzelfde woord met dezelfde betekenis staat soms in meer lessen. Zulke kaarten delen `tw`: je leert het woord één keer. Voortgang op een van de twee blijft gewoon tellen. */
+function dubbel(){const g={},deel=s=>s.toLowerCase().replace(/\([^)]*\)/g,' ').split(/[,;·\/]/).map(x=>x.trim().replace(/^(de|het|een) /,'')).filter(Boolean),rix={};ROUTE.forEach((c,i)=>rix[c.key]=i);
+ CARDS.forEach((c,i)=>{c.ri=(rix[c.ck]??999)*1e4+i});
+ for(const c of [...CARDS].sort((a,b)=>a.ri-b.ri)){const k=c.es.toLowerCase(),d=deel(c.nl),z=(g[k]=g[k]||[]).find(o=>o.d.some(x=>d.includes(x)));if(z){c.tw=z.tw;z.d.push(...d)}else{c.tw=c.id;g[k].push({tw:c.id,d})}}}
+const twSt=()=>{const m={};for(const c of CARDS)for(const d of ['es','nl']){const s=cst(c.id+'|'+d),k=c.tw+'|'+d;if(s&&(!m[k]||s.b>m[k].b))m[k]=s}return m};
+function nieuwe(){const m=twSt(),st=P.set.start||0,out=[];for(const c of selCards().sort((a,b)=>(a.ln<st)-(b.ln<st)||a.ri-b.ri))for(const d of dirsFor()){const k=c.tw+'|'+d;if(m[k])continue;m[k]={b:0};out.push({c,d,id:c.id+'|'+d})}return out}
 const seen=new Set();
-function vocab(x,h2,h3,lv){
- const ln=Math.max(0,lvlN(lv)),head=x.head.map(clean),add=(es,nl,ex,th)=>{es=clean(es);if(!es||!clean(nl))return;const id=th+'|'+es;if(seen.has(id))return;seen.add(id);CARDS.push({id,es,nl:clean(nl),ex:clean(ex),th,ln})};
+function vocab(x,h2,h3,lv,ck){
+ const ln=Math.max(0,lvlN(lv)),head=x.head.map(clean),add=(es,nl,ex,th)=>{es=clean(es);if(!es||!clean(nl))return;const id=th+'|'+es;if(seen.has(id))return;seen.add(id);CARDS.push({id,es,nl:clean(nl),ex:clean(ex),th,ln,ck})};
  if(h3.startsWith('Woorden:')&&head[0]===TL.naam&&head[1]==='Nederlands'){const th=h3.split(':')[1].trim();const T=th[0].toUpperCase()+th.slice(1);for(const r of x.rows)add(r[0],r[1],r[2]||'',T)}
  else if(h2==='Tegenstellingen')for(const r of x.rows)add(r[0],r[1],'',h2);
  else if(h2==='De belangrijkste werkwoorden')for(const r of x.rows)add(r[0],r[1],r[2],'Werkwoorden');
@@ -496,7 +502,8 @@ function dirsFor(){return P.set.dir==='mix'?['es','nl']:[P.set.dir]}
 function buildQ(){
  const t=today(),due=[],nw=[];let left=Math.max(0,P.set.newper-(dayLog().nw||0));
  for(const c of selCards())for(const d of dirsFor()){const id=c.id+'|'+d,s=cst(id);
-  if(s){if(s.d<=t)due.push({c,d,id,due:s.d})}else nw.push({c,d,id})}
+  if(s&&s.d<=t)due.push({c,d,id,due:s.d})}
+ nw.push(...nieuwe());
  due.sort((a,b)=>a.due-b.due||Math.random()-.5);
  // nieuw: thema-volgorde houden, per richting eerst es
  Q=due.concat(nw.slice(0,left).map(x=>Object.assign(x,{nw:1})));
@@ -504,7 +511,7 @@ function buildQ(){
  next();
 }
 function next(){cur=Q.shift()||null;flipped=false;typed=null;renderCard();if(cur&&P.set.auto&&cur.d==='es')say(cur.c.es)}
-function counts(){const t=today();let due=0,nw=0;const sel=selCards();for(const c of sel)for(const d of dirsFor()){const s=cst(c.id+'|'+d);if(!s)nw++;else if(s.d<=t)due++}return{due,nw}}
+function counts(){const t=today();let due=0,nw=0;const sel=selCards();for(const c of sel)for(const d of dirsFor()){const s=cst(c.id+'|'+d);if(s&&s.d<=t)due++}nw=nieuwe().length;return{due,nw}}
 let ROUTE=[];
 function lvlScore(l){const m=String(l||'').match(/A1|A2|B1|B2/g);if(!m)return null;const a=m.map(x=>LV.indexOf(x));return (Math.min(...a)+Math.max(...a))/2}
 const isPrak=c=>/praktijk|Woordenschat/i.test(c.deel)||/^lezen-en-luisteren/.test(c.key);
@@ -891,7 +898,7 @@ $('#meldsend').onclick=async()=>{const t=meldTekst();
 
 /* ---------- voortgang ---------- */
 function renderV(){
- const all=[];for(const c of CARDS)for(const d of ['es','nl'])all.push(cst(c.id+'|'+d));
+ const all=[],ts=twSt();for(const c of CARDS)if(c.tw===c.id)for(const d of ['es','nl'])all.push(ts[c.id+'|'+d]);
  const cat=s=>!s?0:s.b<=1?1:s.b<=3?2:3;const cnt=[0,0,0,0];all.forEach(s=>cnt[cat(s)]++);
  const cols=['var(--line)','var(--sun)','#e8773a','var(--red)'],lab=['Nieuw','Aan het leren','Bekend','Beheerst'];
  $('#vstack').innerHTML=cnt.map((n,i)=>`<i style="width:${100*n/all.length}%;background:${cols[i]}"></i>`).join('');
@@ -902,7 +909,7 @@ function renderV(){
  $('#vdays').innerHTML=ds.map((n,i)=>`<div title="${n} vragen en kaarten" style="height:${100*n/mx}%;opacity:${i===20?1:.75}"></div>`).join('');
  $('#vdaysl').textContent=`${ds.reduce((a,b)=>a+b,0)} kaarten en vragen in 3 weken · ${streak()} dagen op rij`;
  $('#vdeel').innerHTML=DELEN.map(d=>{const cs=CH.filter(c=>c.deel===d&&c.lvl);if(!cs.length)return'';const n=cs.filter(c=>P.les[c.key]).length;return`<div class="hrow"><span>${esc(d)}</span><div class="bar"><i style="width:${100*n/cs.length}%"></i></div><span>${n}/${cs.length}</span></div>`}).join('');
- $('#vth').innerHTML=THEMES.map(th=>{const cs=CARDS.filter(c=>c.th===th);let k=0;cs.forEach(c=>['es','nl'].forEach(d=>{const s=cst(c.id+'|'+d);if(s&&s.b>=2)k++}));const p=k/(cs.length*2);return`<div class="hrow"><span>${esc(th)}</span><div class="bar"><i style="width:${100*p}%"></i></div><span>${Math.round(100*p)}%</span></div>`}).join('');
+ $('#vth').innerHTML=THEMES.map(th=>{const cs=CARDS.filter(c=>c.th===th);let k=0;cs.forEach(c=>['es','nl'].forEach(d=>{const s=ts[c.tw+'|'+d];if(s&&s.b>=2)k++}));const p=k/(cs.length*2);return`<div class="hrow"><span>${esc(th)}</span><div class="bar"><i style="width:${100*p}%"></i></div><span>${Math.round(100*p)}%</span></div>`}).join('');
 }
 const b64e=s=>btoa(unescape(encodeURIComponent(s))),b64d=s=>decodeURIComponent(escape(atob(s)));
 $('#bkmake').onclick=()=>{$('#bktxt').value=TL.bk+b64e(JSON.stringify(P));$('#bkcopy').hidden=false;$('#bkmsg').textContent='Bewaar deze code, bijvoorbeeld in een notitie.'};
