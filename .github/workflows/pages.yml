@@ -28,3 +28,8 @@ jobs:
           path: app
       - id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # GitHub laat deze stap af en toe zonder reden mislukken: dan nog één keer
+      - name: Tweede poging
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
