@@ -2260,7 +2260,7 @@
 "a": [
 "los exámenes"
 ],
-"why": "*Examen* is klemtoon op -xa-. In het meervoud komt er een lettergreep bij, dus je moet een accent zetten: *exámenes*.",
+"why": "*Examen* heeft de klemtoon op -xa- (ex-A-men). In het meervoud komt er een lettergreep bij (ex-A-me-nes), waardoor de klemtoon op de derde lettergreep van achteren valt; zulke woorden krijgen altijd een accent: *exámenes*.",
 "fout": {
 "los examenes": "Zonder accent verandert de klemtoon; het meervoud is *exámenes*."
 }
@@ -2280,7 +2280,7 @@
 "Quiero ___ café con leche. (un / una)",
 "Voy ___ museo. (al / a la)",
 "Vengo ___ estación. (del / de la)",
-"Hay ___ turistas en la plaza. (unos / unas)",
+"Hay ___ turistas en la plaza: hombres y mujeres. (unos / unas)",
 "Me gusta ___ agua fría. (el / la)"
 ]
 ],
@@ -2407,7 +2407,8 @@
 },
 {
 "a": [
-"El mapa de la ciudad."
+"El mapa de la ciudad.",
+"El plano de la ciudad."
 ],
 "why": "*Mapa* is mannelijk (*el*) en *ciudad* vrouwelijk (*la*); “van de stad” is *de la ciudad*, zonder samentrekking.",
 "fout": {
@@ -2448,7 +2449,9 @@
 {
 "a": [
 "Es médica.",
-"Ella es médica."
+"Ella es médica.",
+"Es doctora.",
+"Ella es doctora."
 ],
 "why": "Na *ser* zeg je een beroep meestal zonder lidwoord: *es médica*. Vrouwelijk wordt *médica*.",
 "fout": {
@@ -3472,7 +3475,7 @@
 "a": [
 "aprendo"
 ],
-"why": "Bij *yo* eindigt de tegenwoordige tijd van elk werkwoord op -o: *aprendo*.",
+"why": "Bij *yo* eindigt de tegenwoordige tijd van regelmatige werkwoorden op -o: *aprendo*.",
 "fout": {
 "aprende": "*Aprende* hoort bij él/ella; bij *yo* is het -o.",
 "aprendes": "*Aprendes* is de tú-vorm."
@@ -3686,7 +3689,8 @@
 {
 "a": [
 "¿Hablas español?",
-"¿Tú hablas español?"
+"¿Tú hablas español?",
+"¿Hablas castellano?"
 ],
 "why": "*Tú* + -ar: *hablas*; een vraag begint met ¿ en eindigt met ?; geen voorzetsel voor *español*.",
 "fout": {
@@ -3709,7 +3713,8 @@
 {
 "a": [
 "Escribís muchos mensajes.",
-"Vosotros escribís muchos mensajes."
+"Vosotros escribís muchos mensajes.",
+"Vosotras escribís muchos mensajes."
 ],
 "why": "*Vosotros* + -ir: *escribís*; 'berichten' is *mensajes* met *muchos* in het meervoud.",
 "fout": {
@@ -3723,7 +3728,8 @@
 "Yo no bebo café por la noche.",
 "No tomo café por la noche.",
 "No bebo café de noche.",
-"No tomo café de noche."
+"No tomo café de noche.",
+"Por la noche no bebo café."
 ],
 "why": "De ontkenning *no* staat voor het werkwoord: *no bebo*; 's avonds is *por la noche*. Ook goed: *de noche*.",
 "fout": {
@@ -4600,7 +4606,9 @@
 {
 "a": [
 "Soy holandés.",
-"Soy holandesa."
+"Soy holandesa.",
+"Soy neerlandés.",
+"Soy neerlandesa."
 ],
 "why": "Nationaliteit is identiteit en hoort bij *ser*: *soy holandés*.",
 "fout": {
@@ -4620,7 +4628,7 @@
 "a": [
 "Hay dos museos en la ciudad."
 ],
-"why": "'Er zijn' is *hay*, ook bij het meervoud; *hay* verandert nooit. Niet *son*.",
+"why": "'Er zijn' is *hay*, ook bij het meervoud; *hay* krijgt geen meervoud. Niet *son*.",
 "fout": {
 "Son dos museos en la ciudad.": "'Er zijn' is altijd *hay*, ook bij meervoud."
 }
@@ -5125,7 +5133,8 @@
 [
 {
 "a": [
-"blanca"
+"blanca",
+"una casa blanca"
 ],
 "why": "*Casa* is vrouwelijk: blanc**a**.",
 "fout": {
@@ -5134,7 +5143,8 @@
 },
 {
 "a": [
-"rojos"
+"rojos",
+"los coches rojos"
 ],
 "why": "*Coches* is mannelijk meervoud: roj**os**.",
 "fout": {
@@ -5144,7 +5154,8 @@
 },
 {
 "a": [
-"bonitas"
+"bonitas",
+"unas playas bonitas"
 ],
 "why": "*Playas* is vrouwelijk meervoud: bonit**as**.",
 "fout": {
@@ -5154,7 +5165,8 @@
 },
 {
 "a": [
-"grande"
+"grande",
+"una ciudad grande"
 ],
 "why": "Na het zelfstandig naamwoord is het gewoon *grande* (niet *gran*); *grande* heeft dezelfde vorm voor m. en v.",
 "fout": {
@@ -5164,7 +5176,8 @@
 },
 {
 "a": [
-"buen"
+"buen",
+"un buen día"
 ],
 "why": "Vóór een mannelijk enkelvoud wordt *bueno* **buen**.",
 "fout": {
@@ -5174,7 +5187,8 @@
 },
 {
 "a": [
-"españolas"
+"españolas",
+"las chicas españolas"
 ],
 "why": "Vrouwelijk meervoud van *español*: español**as**.",
 "fout": {
@@ -5184,7 +5198,8 @@
 },
 {
 "a": [
-"alemana"
+"alemana",
+"una mujer alemana"
 ],
 "why": "Op **-án** komt in het vrouwelijk **-a** en het accent vervalt.",
 "fout": {
@@ -5194,7 +5209,8 @@
 },
 {
 "a": [
-"felices"
+"felices",
+"unos chicos felices"
 ],
 "why": "Bij **-z** wordt het meervoud **-ces**: feli**ces**.",
 "fout": {
@@ -5204,7 +5220,8 @@
 },
 {
 "a": [
-"tercer"
+"tercer",
+"el tercer piso"
 ],
 "why": "*Tercero* wordt **tercer** vóór een mannelijk enkelvoud.",
 "fout": {
@@ -5214,7 +5231,8 @@
 },
 {
 "a": [
-"primera"
+"primera",
+"la primera vez"
 ],
 "why": "Vóór een vrouwelijk woord blijft het volledig: prim**era** (alleen *primer* vóór mannelijk).",
 "fout": {
@@ -5341,7 +5359,10 @@
 {
 "a": [
 "Es una gran idea.",
-"Es una idea genial."
+"Es una idea genial.",
+"Es una idea estupenda.",
+"Eso es una gran idea.",
+"Eso es una idea genial."
 ],
 "why": "*Una idea* is vrouwelijk, dus *una gran idea* (vóór het zelfstandig naamwoord) of *una idea genial*.",
 "fout": {
@@ -8101,7 +8122,9 @@
 {
 "a": [
 "¿Cómo te llamas?",
-"¿Cuál es tu nombre?"
+"¿Cuál es tu nombre?",
+"¿Cómo se llama?",
+"¿Cómo se llama usted?"
 ],
 "why": "*¿Cómo te llamas?* = hoe heet je?",
 "fout": {
@@ -8110,7 +8133,9 @@
 },
 {
 "a": [
-"¿Cuántos años tienes?"
+"¿Cuántos años tienes?",
+"¿Cuántos años tiene?",
+"¿Cuántos años tiene usted?"
 ],
 "why": "Leeftijd zeg je met *tener … años*, dus de vraag is *¿cuántos años tienes?*, met *cuántos* passend bij *años*.",
 "fout": {
@@ -8119,7 +8144,9 @@
 },
 {
 "a": [
-"¿Dónde vives?"
+"¿Dónde vives?",
+"¿Dónde vive?",
+"¿Dónde vive usted?"
 ],
 "why": "Het antwoord noemt een plaats waar je bent (*vivo en Utrecht*), dus vraag je met *dónde*: *¿dónde vives?*",
 "fout": {
@@ -8185,7 +8212,8 @@
 },
 {
 "a": [
-"¿Cuánto cuesta el desayuno?"
+"¿Cuánto cuesta el desayuno?",
+"¿Cuánto vale el desayuno?"
 ],
 "why": "Vóór een werkwoord (*cuesta*) blijft *cuánto* onveranderd: *¿cuánto cuesta el desayuno?*",
 "fout": {
@@ -8579,7 +8607,7 @@
 "num",
 [
 "___ camisa (deze)",
-"___ zapatos (die)",
+"___ zapatos (die, bij jou)",
 "___ montaña (die daarginds)",
 "¿Qué es ___? (dit)",
 "___ libros (deze)",
@@ -8751,7 +8779,9 @@
 {
 "a": [
 "¡Mira aquella montaña!",
-"Mira aquella montaña."
+"Mira aquella montaña.",
+"¡Mira aquella montaña de allí!",
+"¡Mira aquella montaña de allá!"
 ],
 "why": "Ver weg: *aquella*.",
 "fout": {
@@ -8760,7 +8790,8 @@
 },
 {
 "a": [
-"Este fin de semana voy a Madrid."
+"Este fin de semana voy a Madrid.",
+"Este fin de semana voy a ir a Madrid."
 ],
 "why": "*Fin de semana* is mannelijk: *este*.",
 "fout": {
@@ -9292,14 +9323,15 @@
 "a": [
 "a veces"
 ],
-"why": "'Soms' is de vaste uitdrukking *a veces*; *veces* is het meervoud van *vez* en blijft altijd in het meervoud.",
+"why": "'Soms' is de vaste uitdrukking *a veces*; *veces* is het meervoud van *vez* en blijft in deze uitdrukking altijd meervoud.",
 "fout": {
 "a vez": "*A veces* is de vaste uitdrukking, met het meervoud *veces*."
 }
 },
 {
 "a": [
-"Todavía"
+"Todavía",
+"Aún"
 ],
 "why": "'Nog niet' is *todavía no* (of *aún no*): het bijwoord *todavía* staat vóór *no*. *Ya* zou 'al' betekenen."
 }
@@ -9361,7 +9393,9 @@
 {
 "a": [
 "Siempre me levanto temprano.",
-"Siempre me levanto pronto."
+"Siempre me levanto pronto.",
+"Me levanto siempre temprano.",
+"Me levanto siempre pronto."
 ],
 "why": "*Siempre* staat meestal vóór het werkwoord; 'vroeg' is *temprano* (of *pronto*). *Levantarse* is wederkerend: *me levanto*."
 },
@@ -10035,7 +10069,7 @@
 "a": [
 "detrás de la casa"
 ],
-"why": "*Detrás de* betekent 'achter'; het voorzetsel *de* hoort er altijd bij.",
+"why": "*Detrás de* betekent 'achter'; vóór een zelfstandig naamwoord hoort het voorzetsel *de* erbij.",
 "fout": {
 "detrás la casa": "Het voorzetsel *de* ontbreekt: *detrás de la casa*."
 }
@@ -10069,7 +10103,8 @@
 },
 {
 "a": [
-"Las llaves están debajo de la silla."
+"Las llaves están debajo de la silla.",
+"Las llaves están bajo la silla."
 ],
 "why": "*Debajo de* betekent 'onder'; de plaats van iets zeg je met *estar* (*las llaves están*), niet *ser*.",
 "fout": {
@@ -10469,7 +10504,7 @@
 "Vengo ___ mercado. (van de)",
 "Vamos ___ playa. (naar het strand)",
 "Conozco ___ tu hermano.",
-"Esperamos ___ autobús. (al / el)"
+"Visitamos ___ museo. (al / el)"
 ]
 ],
 [
@@ -10562,9 +10597,9 @@
 "el",
 "al"
 ],
-"why": "*Esperar* + ding (de bus): geen voorzetsel. De persoonlijke *a* hoort alleen bij personen, dus *esperamos el autobús*, niet *al*.",
+"why": "*Visitar* + ding (een museum): geen voorzetsel. De persoonlijke *a* hoort alleen bij personen, dus *visitamos el museo*, niet *al*.",
 "fout": {
-"al": "*Al* bevat de persoonlijke *a*, maar een bus is geen persoon: *esperamos el autobús*."
+"al": "*Al* bevat de persoonlijke *a*, maar een museum is geen persoon: *visitamos el museo*."
 }
 }
 ]
@@ -10787,8 +10822,8 @@
 "num",
 [
 "Este regalo es para ___. (jij)",
-"¿Vienes con ___? (mij)",
-"Voy a la fiesta con ___. (jou)",
+"¿Vienes ___? (met mij)",
+"Voy a la fiesta ___. (met jou)",
 "Hablamos de ___. (hem)",
 "Entre ___ y yo, no me gusta. (jij)",
 "Pienso en ___. (jullie)"
@@ -10911,7 +10946,8 @@
 },
 {
 "a": [
-"Llegamos a la estación a las ocho."
+"Llegamos a la estación a las ocho.",
+"Llegamos a la estación a las ocho en punto."
 ],
 "why": "*Llegar a* = aankomen in/bij, plus *a las ocho* voor het tijdstip: *llegamos a la estación a las ocho*.",
 "fout": {
@@ -10934,7 +10970,9 @@
 "Pienso a menudo en mi familia.",
 "Pienso mucho en mi familia.",
 "A menudo pienso en mi familia.",
-"Pienso en mi familia a menudo."
+"Pienso en mi familia a menudo.",
+"Muchas veces pienso en mi familia.",
+"Pienso muchas veces en mi familia."
 ],
 "why": "*Pensar en* = denken aan. Dit voorzetsel kun je niet letterlijk vertalen, en *a menudo* kan op meerdere plekken in de zin staan.",
 "fout": {
@@ -10944,7 +10982,8 @@
 },
 {
 "a": [
-"Gracias por tu ayuda."
+"Gracias por tu ayuda.",
+"Muchas gracias por tu ayuda."
 ],
 "why": "“Bedankt voor” is *gracias por*, omdat *por* de reden aangeeft: *gracias por tu ayuda*.",
 "fout": {
@@ -11834,7 +11873,8 @@
 [
 {
 "a": [
-"porque"
+"porque",
+"ya que"
 ],
 "why": "Je geeft een reden aan, dus *porque* (omdat): ziek zijn is de reden dat je niet gaat. Een tegenstelling zou *pero* zijn.",
 "fout": {
@@ -11845,7 +11885,8 @@
 {
 "a": [
 "así que",
-"por eso"
+"por eso",
+"por lo tanto"
 ],
 "why": "Het regenen is de reden, thuisblijven het gevolg: dus *así que* of *por eso* (dus, daarom). *Porque* zou de reden inleiden.",
 "fout": {
@@ -12001,7 +12042,8 @@
 {
 "a": [
 "Tengo hambre, por eso voy a comer algo.",
-"Tengo hambre, así que voy a comer algo."
+"Tengo hambre, así que voy a comer algo.",
+"Tengo hambre y por eso voy a comer algo."
 ],
 "why": "*Por eso* of *así que* leiden een gevolg in: honger is de oorzaak, eten het gevolg. Je verbindt de zinnen met een komma.",
 "fout": {
@@ -12089,7 +12131,9 @@
 },
 {
 "a": [
-"vale / Vale"
+"vale / Vale",
+"de acuerdo / De acuerdo",
+"vale / De acuerdo"
 ],
 "why": "*Vale* is het Spaanse 'oké', zowel in de vraag als in het antwoord: *¿Vale? — Vale.*",
 "fout": {
@@ -12129,7 +12173,9 @@
 },
 {
 "a": [
-"Bueno"
+"Bueno",
+"Pues nada",
+"En fin"
 ],
 "why": "*Bueno* gebruik je om een gesprek af te ronden of van onderwerp te veranderen: 'nou, ik ga'.",
 "fout": {
@@ -12184,7 +12230,9 @@
 {
 "a": [
 "Llueve, así que me quedo en casa.",
-"Llueve, por eso me quedo en casa."
+"Llueve, por eso me quedo en casa.",
+"Está lloviendo, así que me quedo en casa.",
+"Está lloviendo, por eso me quedo en casa."
 ],
 "why": "Het regenen is de oorzaak, thuisblijven het gevolg: *así que* of *por eso* ('dus'). *Porque* zou de oorzaak inleiden.",
 "fout": {
@@ -12194,7 +12242,9 @@
 {
 "a": [
 "Primero comemos y luego vamos a pasear.",
-"Primero comemos y después vamos a pasear."
+"Primero comemos y después vamos a pasear.",
+"Primero comemos y después vamos a dar un paseo.",
+"Primero comemos y luego vamos a dar un paseo."
 ],
 "why": "De volgorde geef je met *primero … luego/después*. 'We gaan wandelen' is *vamos a pasear* (*ir a* + infinitief) en de twee delen verbind je met *y*."
 },
@@ -12204,7 +12254,10 @@
 "Aunque está cansado, va a correr.",
 "Sale a correr aunque está cansado."
 ],
-"why": "*Aunque* (hoewel) neemt hier de indicativo, omdat 'hij is moe' een feit is. Let op: 'gaan hardlopen' is *salir a correr* of *ir a correr*."
+"why": "*Aunque* (hoewel) neemt hier de indicativo, omdat 'hij is moe' een feit is. Let op: 'gaan hardlopen' is *salir a correr* of *ir a correr*.",
+"fout": {
+"Aunque esté cansado, va a correr.": "Met de subjuntivo betekent *aunque* 'ook al zou hij moe zijn'; hier is het een feit dat hij moe is, dus de indicativo: *aunque está cansado*."
+}
 },
 {
 "a": [
@@ -12213,7 +12266,8 @@
 "Puesto que es tarde, me voy a casa.",
 "Dado que es tarde, me voy a casa.",
 "Me voy a casa porque es tarde.",
-"Me voy a casa, ya que es tarde."
+"Me voy a casa, ya que es tarde.",
+"Como es tarde, voy a casa."
 ],
 "why": "'Aangezien' aan het begin van een zin vertaal je met *como*, niet met *porque*. De rest: *me voy a casa* ('ik ga naar huis'). Ook goed: *ya que*, *puesto que* of *dado que* vooraan, of de reden achteraan: *me voy a casa porque es tarde*.",
 "fout": {
@@ -12539,7 +12593,7 @@
 "Si (tener, yo) ___ tiempo, te llamo.",
 "Si (llover) ___, no salimos.",
 "Creo ___ viene mañana.",
-"Me gusta ___ cocinas.",
+"Me gusta ___ cocinas. (wat)",
 "Es el bar ___ trabajo."
 ]
 ],
@@ -12563,7 +12617,8 @@
 {
 "a": [
 "donde",
-"en la que"
+"en la que",
+"en que"
 ],
 "why": "*La ciudad* is een plaats waar je woont: *donde vivo* (of *en la que vivo*). Alleen *que vivo* kan niet, want dan mist het voorzetsel.",
 "fout": {
@@ -12584,7 +12639,7 @@
 ],
 "why": "Een reële voorwaarde: *si* + presente. *Tengo* is de vorm bij *yo*; nooit een futuro na *si*.",
 "fout": {
-"tendré": "Na *si* gebruik je nooit het futuro, maar het presente: *tengo*.",
+"tendré": "Na *si* in een voorwaarde gebruik je nooit het futuro, maar het presente: *tengo*.",
 "tenga": "Een reële voorwaarde gebruikt de indicativo, niet de subjuntivo: *tengo*."
 }
 },
@@ -12594,7 +12649,7 @@
 ],
 "why": "Na *si* in een voorwaarde staat het presente, ook voor de toekomst: *si llueve*.",
 "fout": {
-"lloverá": "Na *si* gebruik je nooit het futuro: *llueve*.",
+"lloverá": "Na *si* in een voorwaarde gebruik je nooit het futuro: *llueve*.",
 "llueva": "Bij een reële voorwaarde met *si* gebruik je de indicativo, niet de subjuntivo."
 }
 },
@@ -12659,7 +12714,7 @@
 ],
 "why": "Een reële voorwaarde: *si* + presente. Bij *hacer sol* is het *hace*, derde persoon enkelvoud.",
 "fout": {
-"hará": "Na *si* gebruik je nooit het futuro: *si hace*.",
+"hará": "Na *si* in een voorwaarde gebruik je nooit het futuro: *si hace*.",
 "haga": "Een reële voorwaarde met *si* gebruikt de indicativo: *hace*."
 }
 },
@@ -12670,7 +12725,7 @@
 "why": "*Si* + presente. *Querer* is e-ie: bij *tú* wordt het *quieres*.",
 "fout": {
 "quieras": "Bij een reële voorwaarde met *si* gebruik je de indicativo: *quieres*.",
-"querrás": "Na *si* gebruik je nooit het futuro."
+"querrás": "Na *si* in een voorwaarde gebruik je nooit het futuro."
 }
 },
 {
@@ -12680,7 +12735,7 @@
 "why": "*Si* + presente. De *nosotros*-vorm van *ir* is *vamos*.",
 "fout": {
 "vayamos": "Een reële voorwaarde gebruikt de indicativo: *vamos*, niet de subjuntivo.",
-"iremos": "Na *si* gebruik je nooit het futuro: *si vamos*."
+"iremos": "Na *si* in een voorwaarde gebruik je nooit het futuro: *si vamos*."
 }
 },
 {
@@ -12690,7 +12745,7 @@
 "why": "*Si* + presente: bij *tú* wordt *estudiar* *estudias*.",
 "fout": {
 "estudies": "Na *si* in een reële voorwaarde gebruik je de indicativo: *estudias*.",
-"estudiarás": "Na *si* gebruik je nooit het futuro."
+"estudiarás": "Na *si* in een voorwaarde gebruik je nooit het futuro."
 }
 },
 {
@@ -12700,7 +12755,7 @@
 "why": "*Si* + presente. De *vosotros*-vorm van *tener* is *tenéis* (e-ie valt weg bij vosotros).",
 "fout": {
 "tengáis": "Een reële voorwaarde gebruikt de indicativo: *tenéis*.",
-"tendréis": "Na *si* gebruik je nooit het futuro: *si tenéis*."
+"tendréis": "Na *si* in een voorwaarde gebruik je nooit het futuro: *si tenéis*."
 }
 },
 {
@@ -12710,7 +12765,7 @@
 "why": "*Si* + presente. Bij *yo* is *estar* onregelmatig: *estoy*.",
 "fout": {
 "esté": "Een reële voorwaarde gebruikt de indicativo: *estoy*.",
-"estaré": "Na *si* gebruik je nooit het futuro: *si estoy*."
+"estaré": "Na *si* in een voorwaarde gebruik je nooit het futuro: *si estoy*."
 }
 }
 ]
@@ -12752,7 +12807,17 @@
 {
 "a": [
 "Es el café donde trabajo.",
-"Es el café en el que trabajo."
+"Es el café en el que trabajo.",
+"Es el bar donde trabajo.",
+"Es el bar en el que trabajo.",
+"Ese es el café donde trabajo.",
+"Ese es el café en el que trabajo.",
+"Ese es el bar donde trabajo.",
+"Ese es el bar en el que trabajo.",
+"Es la cafetería donde trabajo.",
+"Es la cafetería en la que trabajo.",
+"Esa es la cafetería donde trabajo.",
+"Esa es la cafetería en la que trabajo."
 ],
 "why": "Een plaats (*el café*) leid je in met *donde*: *donde trabajo*. Alleen *que* mist het voorzetsel. Ook goed: *en el que trabajo*.",
 "fout": {
@@ -12773,7 +12838,7 @@
 ],
 "why": "Een reële voorwaarde: *si* + presente, dus *tienes* en *comemos*. Na *si* nooit een futuro.",
 "fout": {
-"Si tendrás hambre, comemos ya.": "Na *si* gebruik je nooit het futuro: *si tienes hambre*."
+"Si tendrás hambre, comemos ya.": "Na *si* in een voorwaarde gebruik je nooit het futuro: *si tienes hambre*."
 }
 },
 {
@@ -12788,7 +12853,9 @@
 {
 "a": [
 "No sé si viene.",
-"No sé si ella viene."
+"No sé si ella viene.",
+"No sé si va a venir.",
+"No sé si vendrá."
 ],
 "why": "'Of' in een indirecte vraag is *si* zonder accent: *no sé si viene*. Met accent betekent *sí* 'ja'."
 }
@@ -12823,7 +12890,8 @@
 {
 "a": [
 "Nunca veo a nadie.",
-"No veo nunca a nadie."
+"No veo nunca a nadie.",
+"No veo a nadie nunca."
 ],
 "why": "Bij een ontkenning wordt *siempre* → *nunca* en *alguien* → *nadie*; de persoonlijke *a* blijft, want *nadie* is een persoon. {#ontkenning-en-onbepaalde-woorden}",
 "fout": {
@@ -14427,7 +14495,8 @@
 {
 "a": [
 "Quiero una cerveza.",
-"Quiero una caña."
+"Quiero una caña.",
+"Quiero una cervecita."
 ],
 "why": "*Querer* heeft e → ie; bij yo: *quiero*; “een biertje” is *una cerveza* of *una caña*.",
 "fout": {
@@ -14443,7 +14512,8 @@
 "fout": {
 "¿Cuánto costa esto?": "Je vergat de stamverandering o → ue.",
 "¿Cuánto cuesta este?": "Zonder genoemd zelfstandig naamwoord gebruik je het neutrum *esto*; *este* wijst naar een bepaald mannelijk ding."
-}
+},
+"hint": "Gebruik *costar*."
 },
 {
 "a": [
@@ -14467,7 +14537,8 @@
 },
 {
 "a": [
-"¿Cuándo empieza la clase?"
+"¿Cuándo empieza la clase?",
+"¿Cuándo comienza la clase?"
 ],
 "why": "*Empezar* heeft e → ie: *empieza*; “wanneer” is *cuándo*.",
 "fout": {
@@ -14479,7 +14550,8 @@
 "a": [
 "Juegan al fútbol los sábados.",
 "Juegan al fútbol el sábado.",
-"Ellos juegan al fútbol los sábados."
+"Ellos juegan al fútbol los sábados.",
+"Ellas juegan al fútbol los sábados."
 ],
 "why": "*Jugar* heeft u → ue: ellos *juegan*; bij een sport gebruik je *jugar al*: *al fútbol*.",
 "fout": {
@@ -14835,7 +14907,7 @@
 "Tiene",
 "Es"
 ],
-"why": "Een algemene regel die voor iedereen geldt ('men moet') is *hay que* + infinitief; *hay* blijft altijd gelijk.",
+"why": "Een algemene regel die voor iedereen geldt ('men moet') is *hay que* + infinitief; *hay* verandert niet per persoon.",
 "fout": {
 "Tiene": "*Tiene que* zegt dat één bepaalde persoon (hij, zij, u) moet; voor een algemene regel voor iedereen gebruik je *hay que*.",
 "Es": "*Es que* betekent 'het is zo dat' en staat niet voor een infinitief; 'men moet' is *hay que*."
@@ -15753,7 +15825,8 @@
 {
 "a": [
 "¿Te apetece una cerveza?",
-"¿Te apetece una caña?"
+"¿Te apetece una caña?",
+"¿Te apetece una cervecita?"
 ],
 "why": "*Apetecer* werkt als *gustar* en betekent “zin hebben in”: *¿te apetece una cerveza?*.",
 "fout": {
@@ -16338,7 +16411,8 @@
 {
 "a": [
 "Nos duchamos por la noche.",
-"Por la noche nos duchamos."
+"Por la noche nos duchamos.",
+"Nos duchamos de noche."
 ],
 "why": "Douchen is wederkerend; bij *nosotros* hoort *nos*: *nos duchamos*; 's avonds is *por la noche*.",
 "fout": {
@@ -16349,7 +16423,8 @@
 {
 "a": [
 "Se pone el abrigo.",
-"Se pone la chaqueta."
+"Se pone la chaqueta.",
+"Él se pone el abrigo."
 ],
 "why": "*Ponerse* is wederkerend; bij lichaamsdelen en kleding gebruik je het lidwoord, niet *su*: *se pone el abrigo*.",
 "fout": {
@@ -16950,7 +17025,8 @@
 ],
 "why": "Werken in een bank is een vaste situatie, dus gewone tegenwoordige tijd: *trabaja*.",
 "fout": {
-"trabajo": "*Mi hermana* is derde persoon, dus *trabaja*, niet *trabajo*."
+"trabajo": "*Mi hermana* is derde persoon, dus *trabaja*, niet *trabajo*.",
+"está trabajando": "*Está trabajando* zegt dat ze er nu tijdelijk werkt; voor haar vaste baan gebruik je de gewone presente: *trabaja*."
 }
 },
 {
@@ -16959,7 +17035,8 @@
 ],
 "why": "*Ahora* wijst op nu bezig zijn: *estar* + gerundio, dus *estás haciendo*.",
 "fout": {
-"estás hecho": "*Hecho* is het deelwoord; voor 'bezig zijn' hoort het gerundio *haciendo*."
+"estás hecho": "*Hecho* is het deelwoord; voor 'bezig zijn' hoort het gerundio *haciendo*.",
+"haces": "*¿Qué haces?* hoor je ook, maar met *ahora* vraag je wat iemand op dit moment aan het doen is: *estás haciendo*."
 }
 },
 {
@@ -17401,7 +17478,7 @@
 "why": "Twee voornaamwoorden van de 3e persoon: *le* wordt *se* vóór *lo*, dus *se lo*.",
 "fout": {
 "Le lo": "*Le* wordt *se* als er *lo* achter staat.",
-"Lo le": "Het meewerkend voorwerp staat altijd vóór het lijdend voorwerp."
+"Lo le": "Bij twee voornaamwoorden staat het meewerkend voorwerp altijd vóór het lijdend voorwerp."
 }
 },
 {
@@ -17451,7 +17528,7 @@
 "Quiero comprar las flores.",
 "Te mando la foto.",
 "Conozco a tus padres.",
-"Escribo una carta a mi tía.",
+"Escribo una carta a mi tía. (vervang beide voorwerpen)",
 "Quiero ver la película."
 ]
 ],
@@ -17514,17 +17591,18 @@
 ],
 "why": "*Tus padres* is mannelijk meervoud lijdend voorwerp: *los*.",
 "fout": {
-"Las conozco.": "*Padres* (ouders) is mannelijk meervoud: *los*."
+"Las conozco.": "*Padres* (ouders) is mannelijk meervoud: *los*.",
+"Les conozco.": "Leísmo in het meervoud (*les* voor personen als lijdend voorwerp) geldt niet als correct; gebruik *los*."
 }
 },
 {
 "a": [
-"Se la escribo.",
-"Le escribo una carta."
+"Se la escribo."
 ],
 "why": "*Le* + *la* wordt *se la*; of je laat *una carta* staan en zegt alleen *le escribo una carta*.",
 "fout": {
-"Le la escribo.": "Twee voornaamwoorden van de 3e persoon: *le* wordt *se*."
+"Le la escribo.": "Twee voornaamwoorden van de 3e persoon: *le* wordt *se*.",
+"La escribo.": "Je liet *a mi tía* weg; vervang beide voorwerpen: *se la escribo*."
 }
 },
 {
@@ -17697,7 +17775,9 @@
 {
 "a": [
 "Quiero enseñártela.",
-"Te la quiero enseñar."
+"Te la quiero enseñar.",
+"Quiero mostrártela.",
+"Te la quiero mostrar."
 ],
 "why": "Twee voornaamwoorden: *te la*; achter de infinitief met accent: *enseñártela*.",
 "fout": {
@@ -18253,13 +18333,15 @@
 "why": "Een ongelijkheid heeft *más ... que*: *más alto que yo*. Na *que* volgt een onderwerpsvorm: *yo*, geen *mí*.",
 "fout": {
 "Mi hermano es tan alto que yo.": "Voor ongelijkheid gebruik je *más ... que*; *tan* hoort bij *como*.",
-"Mi hermano es más alto como yo.": "Na *más* hoort *que*, niet *como*."
+"Mi hermano es más alto como yo.": "Na *más* hoort *que*, niet *como*.",
+"Mi hermano es mayor que yo.": "*Mayor* betekent hier 'ouder'; 'groter' (lengte) is *más alto*."
 }
 },
 {
 "a": [
 "Este hotel es tan caro como el otro.",
-"Este hotel es igual de caro que el otro."
+"Este hotel es igual de caro que el otro.",
+"Este hotel es tan caro como ese otro."
 ],
 "why": "Gelijkheid bij een bijvoeglijk naamwoord is *tan ... como*, of *igual de ... que*. *Otro* verwijst naar *hotel*.",
 "fout": {
@@ -18289,7 +18371,9 @@
 {
 "a": [
 "Corre más rápido que yo.",
-"Corre más deprisa que yo."
+"Corre más deprisa que yo.",
+"Él corre más rápido que yo.",
+"Él corre más deprisa que yo."
 ],
 "why": "Een ongelijkheid heeft *más ... que*; *corre* is een werkwoord en daarom gebruik je hier het bijwoord *rápido*: *más rápido que yo*.",
 "fout": {
@@ -18645,7 +18729,8 @@
 "why": "Vaste vraag: *¿cómo se dice ... en español?*. *Se dice* is onpersoonlijk en blijft enkelvoud, omdat het gezegde woord het onderwerp is.",
 "fout": {
 "¿Cómo dices “tot ziens” en español?": "Dat is persoonlijk ('hoe zeg jij'); de vaste vraag is onpersoonlijk: *se dice*."
-}
+},
+"hint": "Laat “tot ziens” in het Nederlands staan."
 },
 {
 "a": [
@@ -18663,7 +18748,11 @@
 "En Holanda se va mucho en bicicleta.",
 "En los Países Bajos se va mucho en bicicleta.",
 "En Holanda se va mucho en bici.",
-"En Holanda se monta mucho en bicicleta."
+"En Holanda se monta mucho en bicicleta.",
+"En los Países Bajos se monta mucho en bicicleta.",
+"En los Países Bajos se anda mucho en bici.",
+"En Holanda se anda mucho en bici.",
+"En los Países Bajos se va mucho en bici."
 ],
 "why": "*Se va en bicicleta* is onpersoonlijk: *se* + 3e persoon enkelvoud. *Mucho* hoort bij het werkwoord (bijwoord), en 'fietsen' is *ir en bicicleta*.",
 "fout": {
@@ -18942,7 +19031,7 @@
 "Siempre ___ (llevar, yo) una botella de agua a los entrenamientos.",
 "¿Cuánto tiempo ___ (llevar, tú) en Utrecht?",
 "Mi hermano ___ (venir) a verme cada domingo.",
-"Esta noche ___ (traer, yo) el postre a vuestra cena. (jij bent op het feest)"
+"Esta noche ___ (traer, yo) el postre. (je zegt het tegen de gastheer, bij wie het etentje is)"
 ]
 ],
 [
@@ -19015,9 +19104,9 @@
 "traigo"
 ],
 "hint": "Yo-vorm van traer.",
-"why": "De spreker is zelf op het feest (*vuestra cena*), dus het toetje komt daar naartoe: *traer*. De yo-vorm is onregelmatig: *traigo*.",
+"why": "Het toetje komt naar de gastheer toe, en in Spanje kies je dan het perspectief van de ontvanger: *traer*. De yo-vorm is onregelmatig: *traigo*.",
 "fout": {
-"llevo": "Je bent zelf al op de plek van het etentje, dus het toetje komt naar jouw plek: *traer*; *llevar* is meenemen naar een plek waar je niet bent.",
+"llevo": "Hier vul je *traer* in: vanuit de gastheer gezien komt het toetje naar hem toe. *Llevo* (van *llevar*) hoort niet bij het gegeven werkwoord.",
 "traio": "De yo-vorm van *traer* is *traigo*, met g."
 }
 }
@@ -19050,7 +19139,9 @@
 {
 "a": [
 "Mañana voy a la playa.",
-"Voy a la playa mañana."
+"Voy a la playa mañana.",
+"Mañana iré a la playa.",
+"Mañana voy a ir a la playa."
 ],
 "why": "Naar een andere plek (het strand) is *ir*, yo: *voy*. Voor een plan voor *mañana* is het presente heel gewoon.",
 "fout": {
@@ -19063,7 +19154,9 @@
 "Llevo tres años aquí.",
 "Llevo aquí tres años.",
 "Estoy aquí desde hace tres años.",
-"Hace tres años que estoy aquí."
+"Hace tres años que estoy aquí.",
+"Llevo ya tres años aquí.",
+"Ya llevo tres años aquí."
 ],
 "why": "*Llevar* + tijdsduur betekent “al zo lang ergens zijn”: *llevo tres años aquí*, in het presente omdat het doorloopt. Ook goed: *estoy aquí desde hace tres años* of *hace tres años que estoy aquí*.",
 "fout": {
@@ -19087,7 +19180,9 @@
 {
 "a": [
 "Llevo una botella de agua a clase.",
-"Llevo una botellita de agua a clase."
+"Llevo una botellita de agua a clase.",
+"Me llevo una botella de agua a clase.",
+"Me llevo una botellita de agua a clase."
 ],
 "why": "Je neemt iets mee naar een andere plek (de les): *llevar*. *Una botella de agua* is “een fles water”; *a clase* geeft de richting.",
 "fout": {
@@ -19580,13 +19675,18 @@
 {
 "a": [
 "Sigue recto y gira a la izquierda.",
-"Sigue todo recto y gira a la izquierda."
+"Sigue todo recto y gira a la izquierda.",
+"Sigue todo recto y tuerce a la izquierda.",
+"Sigue recto y tuerce a la izquierda.",
+"Ve todo recto y gira a la izquierda."
 ],
 "why": "Twee tú-geboden: *sigue* (van *seguir*, e → i) en *gira*. 'Rechtdoor' is *recto* of *todo recto*, 'linksaf' is *a la izquierda*."
 },
 {
 "a": [
-"Siéntate."
+"Siéntate.",
+"Siéntese.",
+"Sentaos."
 ],
 "why": "*Siéntate*: het gebod *sienta* (e → ie) + *te*, met accent om de klemtoon te behouden.",
 "fout": {
@@ -19639,7 +19739,7 @@
 "A mí me ___ (gustar) los perros.",
 "¿A qué hora ___ (levantarse, tú)?",
 "Ahora (estar + comer, nosotros) ___.",
-"Vervang: Le compro las flores a mi madre.",
+"Vervang beide voorwerpen: Le compro las flores a mi madre.",
 "Este hotel es ___ que el otro. (beter)",
 "¡(venir, tú) ___ aquí!"
 ]
@@ -19807,7 +19907,7 @@
 ],
 [
 "p",
-"Vorm: **haber** + voltooid deelwoord. Het deelwoord verandert nooit."
+"Vorm: **haber** + voltooid deelwoord. Na *haber* verandert het deelwoord nooit."
 ],
 {
 "t": "table",
@@ -20210,7 +20310,7 @@
 "why": "*Hoy* is een lopende periode: perfecto. Yo → *he* + deelwoord van *comer* (*comido*).",
 "fout": {
 "comí": "*Hoy* is een lopende periode; in het standaard-Spaans van Spanje gebruik je hier het perfecto *he comido*. Elders, zoals in Latijns-Amerika, is het indefinido hier ook gewoon.",
-"he comió": "Het deelwoord verandert nooit en eindigt op *-ido*: *comido*."
+"he comió": "Na *haber* verandert het deelwoord nooit; bij -er-werkwoorden eindigt het op *-ido*: *comido*."
 }
 },
 {
@@ -20220,7 +20320,7 @@
 "why": "*Alguna vez* gaat over ervaring tot nu toe: perfecto. Tú → *has* + *estado*.",
 "fout": {
 "estás estado": "Het hulpwerkwoord is *haber*, niet *estar*: *has estado*.",
-"has estada": "Het deelwoord verandert nooit: *estado*."
+"has estada": "Na *haber* verandert het deelwoord nooit: *estado*."
 }
 },
 {
@@ -20293,7 +20393,9 @@
 "Hoy he corrido mucho.",
 "He corrido mucho hoy.",
 "Hoy he caminado mucho.",
-"Hoy he andado mucho."
+"Hoy he andado mucho.",
+"He caminado mucho hoy.",
+"He andado mucho hoy."
 ],
 "why": "*Hoy* vraagt het perfecto. “Lopen” kan *correr* (hardlopen) of *caminar/andar* zijn. *Mucho* is een bijwoord en blijft onveranderd.",
 "fout": {
@@ -20308,13 +20410,15 @@
 ],
 "why": "Een ervaring tot nu toe vraagt het perfecto: *¿has comido paella alguna vez?*",
 "fout": {
-"¿Has comida paella alguna vez?": "Het deelwoord verandert nooit: *comido*."
+"¿Has comida paella alguna vez?": "Na *haber* verandert het deelwoord nooit: *has comido*, ook al is *paella* vrouwelijk."
 }
 },
 {
 "a": [
 "Todavía no hemos visto la película.",
-"Aún no hemos visto la película."
+"Aún no hemos visto la película.",
+"No hemos visto la película todavía.",
+"No hemos visto todavía la película."
 ],
 "why": "*Todavía no* en *aún no* staan vóór het werkwoord. Nosotros → *hemos* + *visto*; *película* is vrouwelijk, maar het deelwoord blijft gelijk.",
 "fout": {
@@ -20802,7 +20906,7 @@
 "why": "*Tener* is onregelmatig in het indefinido (stam *tuv-*), en de uitgang -o heeft geen accent: *tuvo*.",
 "fout": {
 "tenió": "*Tener* heeft de onregelmatige stam *tuv-*: *tuvo*.",
-"tuvó": "Bij de onregelmatige indefinido-vormen staat nooit een accent: *tuvo*."
+"tuvó": "Bij de onregelmatige stammen in het indefinido (*tuv-, hic-, estuv-*) staat nooit een accent: *tuvo*."
 }
 },
 {
@@ -21576,7 +21680,8 @@
 },
 {
 "a": [
-"Hacía / llovía"
+"Hacía / llovía",
+"hacía / estaba lloviendo"
 ],
 "why": "Weer als achtergrond krijgt het imperfecto: *hacía*, *llovía*; *sin parar* geeft een doorlopende toestand.",
 "fout": {
@@ -21595,7 +21700,8 @@
 },
 {
 "a": [
-"veías / hacía"
+"veías / hacía",
+"estabas viendo / estaba haciendo"
 ],
 "why": "*Mientras* verbindt twee gelijktijdige handelingen: beide in het imperfecto, *veías* en *hacía*.",
 "fout": {
@@ -21614,7 +21720,8 @@
 },
 {
 "a": [
-"hacías / Estaba"
+"hacías / Estaba",
+"estabas haciendo / Estaba"
 ],
 "why": "Je vraagt wat iemand op dat moment aan het doen *was*: imperfecto *hacías*, en *estaba* + gerundio.",
 "fout": {
@@ -21662,7 +21769,8 @@
 {
 "a": [
 "Antes vivía en Utrecht.",
-"Antes yo vivía en Utrecht."
+"Antes yo vivía en Utrecht.",
+"Vivía en Utrecht antes."
 ],
 "why": "*Antes* wijst op vroeger en 'woonde' is een toestand: imperfecto *vivía*; 'in Utrecht' is *en Utrecht*.",
 "fout": {
@@ -21701,7 +21809,7 @@
 "Quería llamarte.",
 "Te quería llamar."
 ],
-"why": "*Iba a* + infinitief betekent 'ik wilde / zou'; het *te* hangt achter de infinitief: *llamarte*.",
+"why": "'Ik wilde' is letterlijk *quería* (imperfecto van *querer*); *iba a* + infinitief ('ik was van plan') kan ook. Het voornaamwoord *te* plak je achter de infinitief (*llamarte*) of zet je vóór het vervoegde werkwoord (*te quería llamar*).",
 "fout": {
 "Iba llamarte.": "Na *iba* hoort *a* voor de infinitief: *iba a llamarte*.",
 "Fui a llamarte.": "*Fui a* is 'ik ging naar ... toe'; 'ik wilde' is *iba a*."
@@ -21723,7 +21831,9 @@
 "¿Qué hacías cuando eras pequeño?",
 "¿Qué hacías cuando eras pequeña?",
 "¿Qué hacías cuando eras niño?",
-"¿Qué hacías cuando eras niña?"
+"¿Qué hacías cuando eras niña?",
+"¿Qué hacías de pequeño?",
+"¿Qué hacías de pequeña?"
 ],
 "why": "*Cuando eras pequeño* beschrijft een periode, dus beide werkwoorden in het imperfecto: *hacías*, *eras*.",
 "fout": {
@@ -22237,7 +22347,8 @@
 [
 {
 "a": [
-"Ayer corrí diez kilómetros."
+"Ayer corrí diez kilómetros.",
+"Ayer corrí 10 kilómetros."
 ],
 "why": "*Ayer* markeert een afgeronde dag, dus indefinido: *corrí*; *diez kilómetros* heeft geen voorzetsel nodig.",
 "fout": {
@@ -22261,7 +22372,8 @@
 "a": [
 "Hoy ya he tomado tres cafés.",
 "Hoy ya me he tomado tres cafés.",
-"Hoy he tomado ya tres cafés."
+"Hoy he tomado ya tres cafés.",
+"Hoy ya he bebido tres cafés."
 ],
 "why": "*Vandaag* loopt nog, dus perfecto: *he tomado*; *tres cafés* is meervoud.",
 "fout": {
@@ -22299,7 +22411,8 @@
 "Mientras yo cocinaba, llamó mi hermana.",
 "Mi hermana llamó mientras cocinaba.",
 "Mi hermana llamó mientras yo cocinaba.",
-"Mientras cocinaba, mi hermana llamó."
+"Mientras cocinaba, mi hermana llamó.",
+"Mientras yo cocinaba, mi hermana llamó."
 ],
 "why": "*Mientras cocinaba* is de achtergrond (imperfecto), *llamó* is het moment (indefinido); let op *mi hermana* als onderwerp.",
 "fout": {
@@ -22413,7 +22526,8 @@
 {
 "a": [
 "Cuando tenía veinte años, vivía en Madrid.",
-"Cuando tenía veinte años vivía en Madrid."
+"Cuando tenía veinte años vivía en Madrid.",
+"Cuando tenía 20 años, vivía en Madrid."
 ],
 "why": "Leeftijd (*tenía veinte años*) en een situatie van toen (*vivía*) zijn beschrijvingen in het verleden: imperfecto. Let op: leeftijd is *tener … años*. {#imperfecto-beschrijving-en-gewoonte}"
 },
@@ -22961,7 +23075,9 @@
 {
 "a": [
 "Mañana lloverá.",
-"Mañana va a llover."
+"Mañana va a llover.",
+"Lloverá mañana.",
+"Va a llover mañana."
 ],
 "why": "Een voorspelling over morgen: futuro *lloverá* of *va a llover*.",
 "fout": {
@@ -22989,7 +23105,9 @@
 "Mañana no iré porque tengo que trabajar.",
 "Mañana no iré porque tendré que trabajar.",
 "Mañana no vengo porque tengo que trabajar.",
-"Mañana no voy porque tengo que trabajar."
+"Mañana no voy porque tengo que trabajar.",
+"No vendré mañana porque tengo que trabajar.",
+"No iré mañana porque tengo que trabajar."
 ],
 "why": "“Ik kom niet” wordt *no vendré* (*venir* heeft stam *vendr-*), en “moet werken” is *tener que* + inf. Het futuro duidt een komende handeling aan.",
 "fout": {
@@ -23011,7 +23129,9 @@
 {
 "a": [
 "Serán las cuatro.",
-"Serán las cuatro más o menos."
+"Serán las cuatro más o menos.",
+"Serán más o menos las cuatro.",
+"Serán sobre las cuatro."
 ],
 "why": "Een vermoeden over de klok (“zal wel vier uur zijn”) is *serán las cuatro*: futuro van *ser*, meervoud bij een uur.",
 "fout": {
@@ -23022,7 +23142,8 @@
 {
 "a": [
 "Algún día viviré en la costa.",
-"Algún día viviré en la playa."
+"Algún día viviré en la playa.",
+"Un día viviré en la costa."
 ],
 "why": "*Algún día* is een onbepaald toekomstmoment: futuro. *Vivir* is regelmatig: *viviré*. “Aan de kust” = *en la costa*.",
 "fout": {
@@ -23646,7 +23767,8 @@
 {
 "a": [
 "Espere aquí un momento.",
-"Espere un momento aquí."
+"Espere un momento aquí.",
+"Espere aquí un momentito."
 ],
 "why": "'U' vraagt de subjuntivo: *esperar* wordt *espere*. Let op: *esperar* betekent ook 'hopen', maar hier is het wachten.",
 "fout": {
@@ -23682,7 +23804,8 @@
 {
 "a": [
 "¡No lleguéis tarde!",
-"No lleguéis tarde."
+"No lleguéis tarde.",
+"¡No lleguéis tarde, chicos!"
 ],
 "why": "Ontkennend *vosotros*: de subjuntivo. *Llegar* krijgt een *u* na de g om de klank te behouden: *lleguéis*. Dus *no lleguéis*.",
 "fout": {
@@ -24088,7 +24211,8 @@
 "why": "*Querer* heeft in het condicional de stam *querr-*: *querría*, met dubbele -rr-.",
 "fout": {
 "Quería": "*Quería* is de imperfecto; die klinkt ook beleefd, maar is geen condicional. Dat heeft de dubbele -rr-: *querría*.",
-"Querería": "De stam van *querer* is *querr-*, niet de hele infinitief."
+"Querería": "De stam van *querer* is *querr-*, niet de hele infinitief.",
+"Quisiera": "*Quisiera* is ook heel beleefd, maar dat is de imperfecto de subjuntivo; hier wordt het condicional gevraagd: *querría*."
 }
 },
 {
@@ -26349,7 +26473,8 @@
 "a": [
 "Si tuviera más tiempo, cocinaría más a menudo.",
 "Si tuviese más tiempo, cocinaría más a menudo.",
-"Si tuviera más tiempo, cocinaría más."
+"Si tuviera más tiempo, cocinaría más.",
+"Si tuviera más tiempo, cocinaría con más frecuencia."
 ],
 "why": "Irreële voorwaarde: *si* + imperfecto de subjuntivo (*tuviera*) en in de hoofdzin het condicional (*cocinaría*). 'Vaker' is *más a menudo* of *más*."
 },
@@ -26359,13 +26484,17 @@
 "Mi madre quería que yo la llamara.",
 "Mi madre quería que la llamase."
 ],
-"why": "*Quería que* (verleden, wens) vraagt de imperfecto de subjuntivo: *llamara*. 'Haar' (je moeder) wordt het lijdend voorwerp *la*, vóór het werkwoord: *que la llamara*."
+"why": "*Quería que* (verleden, wens) vraagt de imperfecto de subjuntivo: *llamara*. 'Haar' (je moeder) wordt het lijdend voorwerp *la*, vóór het werkwoord: *que la llamara*.",
+"fout": {
+"Mi madre quería que le llamara.": "Je hoort in Spanje ook *le llamara*, maar 'haar bellen' is een lijdend voorwerp: de norm is *la llamara*."
+}
 },
 {
 "a": [
 "¡Ojalá fuera verano!",
 "¡Ojalá fuese verano!",
-"Ojalá fuera verano."
+"Ojalá fuera verano.",
+"¡Ojalá estuviéramos en verano!"
 ],
 "why": "*Ojalá* + imperfecto de subjuntivo drukt een wens uit die niet waar is of onwaarschijnlijk. Dus *ojalá fuera verano*. Let op het uitroepteken aan beide kanten."
 },
@@ -26951,7 +27080,8 @@
 "a": [
 "Cuando llegué, los demás ya se habían ido.",
 "Cuando llegué, los otros ya se habían ido.",
-"Cuando llegué, ya se habían ido los demás."
+"Cuando llegué, ya se habían ido los demás.",
+"Cuando llegué, los demás ya se habían marchado."
 ],
 "why": "Twee punten: *irse* is wederkerend (*se habían ido*) en *ya* staat vóór het werkwoord. 'De anderen' is *los demás*."
 },
@@ -26959,7 +27089,9 @@
 "a": [
 "Nunca había visto una ciudad tan bonita.",
 "Nunca había visto una ciudad tan guapa.",
-"Nunca había visto una ciudad tan hermosa."
+"Nunca había visto una ciudad tan hermosa.",
+"Nunca antes había visto una ciudad tan bonita.",
+"No había visto nunca una ciudad tan bonita."
 ],
 "why": "*Nunca había* + deelwoord *visto* (verleden vóór een verleden). 'Zo'n mooie' = *una ciudad tan bonita*, zonder 'zo'n' als apart woord.",
 "fout": {
@@ -27404,7 +27536,8 @@
 },
 {
 "a": [
-"Dijo que trabajaría en casa al día siguiente."
+"Dijo que trabajaría en casa al día siguiente.",
+"Dijo que al día siguiente trabajaría en casa."
 ],
 "why": "Het futuro wordt het condicional (*trabajaría*), en *mañana* wordt *al día siguiente*, omdat het niet meer vanuit het nu is gezien.",
 "fout": {
@@ -27443,7 +27576,8 @@
 [
 {
 "a": [
-"Me preguntó cuándo llegaba."
+"Me preguntó cuándo llegaba.",
+"Me preguntó cuándo llegaría."
 ],
 "why": "Een indirecte vraag houdt het vraagwoord (*cuándo*, met accent) en schuift de tijd naar achter: *llegas* wordt *llegaba*. *Me* geeft aan aan wie hij het vroeg.",
 "fout": {
@@ -27546,7 +27680,8 @@
 "a": [
 "Dijo que no podía venir al día siguiente.",
 "Dijo que no podía venir el día siguiente.",
-"Dijo que al día siguiente no podía venir."
+"Dijo que al día siguiente no podía venir.",
+"Dijo que no podría venir al día siguiente."
 ],
 "why": "Twee punten: na *dijo que* schuift *puedo* naar het imperfecto *podía*, en 'de volgende dag' is *al día siguiente* (of *el día siguiente*)."
 },
@@ -28128,7 +28263,8 @@
 },
 {
 "a": [
-"Se nos ha acabado la leche."
+"Se nos ha acabado la leche.",
+"Se nos acabó la leche."
 ],
 "why": "'Het is op bij ons': *se nos* + *acabar*; *la leche* is onderwerp en enkelvoud.",
 "fout": {
@@ -28139,7 +28275,9 @@
 {
 "a": [
 "Se le cayó el vaso.",
-"Se le ha caído el vaso."
+"Se le ha caído el vaso.",
+"A él se le ha caído el vaso.",
+"A él se le cayó el vaso."
 ],
 "why": "'Per ongeluk laten vallen' is *caérsele algo*: *se le cayó el vaso*, met *le* voor 'hij'.",
 "fout": {
@@ -28172,7 +28310,9 @@
 {
 "a": [
 "Se nos ha estropeado el horno.",
-"Se nos estropeó el horno."
+"Se nos estropeó el horno.",
+"Se nos ha roto el horno.",
+"Se nos rompió el horno."
 ],
 "why": "*Estropearse* met *se nos*: de oven is onderwerp en enkelvoud, dus *se nos ha estropeado* (of *se nos estropeó*).",
 "fout": {
@@ -28571,7 +28711,9 @@
 },
 {
 "a": [
-"de la que"
+"de la que",
+"sobre la que",
+"de la cual"
 ],
 "why": "*Hablar de* → *de la que*; *ciudad* is vrouwelijk.",
 "fout": {
@@ -28581,7 +28723,8 @@
 },
 {
 "a": [
-"del que"
+"del que",
+"sobre el que"
 ],
 "why": "*De* + *el que* wordt samengetrokken tot *del que*; *libro* is mannelijk.",
 "fout": {
@@ -28670,7 +28813,8 @@
 },
 {
 "a": [
-"Este es el recorrido por el que corro los domingos."
+"Este es el recorrido por el que corro los domingos.",
+"Este es el recorrido por donde corro los domingos."
 ],
 "why": "*Correr por él* → *por el que*; *recorrido* is mannelijk en het voorzetsel staat vooraan."
 },
@@ -28733,7 +28877,9 @@
 "a": [
 "Las personas con las que corro son muy simpáticas.",
 "Las personas con quienes corro son muy simpáticas.",
-"La gente con la que corro es muy simpática."
+"La gente con la que corro es muy simpática.",
+"La gente con la que corro es muy maja.",
+"Las personas con las que corro son muy majas."
 ],
 "why": "*Correr con* → *con las que* of *con quienes*. *Gente* is enkelvoud: *la gente con la que corro es …*",
 "fout": {
@@ -29081,7 +29227,8 @@
 },
 {
 "a": [
-"contentos"
+"contentos",
+"contentas"
 ],
 "why": "In *lo ... que* past het bijvoeglijk naamwoord zich aan het onderwerp aan: *estamos* gaat over *nosotros*, dus meervoud: *contentos*.",
 "fout": {
@@ -29235,7 +29382,11 @@
 "Lo malo de correr en invierno es que anochece pronto.",
 "Lo malo de correr en invierno es que oscurece pronto.",
 "Lo malo de correr en invierno es que anochece temprano.",
-"Lo malo de correr en invierno es que se hace de noche pronto."
+"Lo malo de correr en invierno es que se hace de noche pronto.",
+"Lo molesto de correr en invierno es que oscurece pronto.",
+"Lo molesto de correr en invierno es que anochece pronto.",
+"Lo pesado de correr en invierno es que anochece pronto.",
+"Lo pesado de correr en invierno es que oscurece pronto."
 ],
 "why": "*Lo malo de* + infinitief + *es que* + zin. Voor 'donker worden' gebruik je *anochecer* of *oscurecer*, en 'snel' is hier *pronto*."
 }
@@ -29697,7 +29848,9 @@
 {
 "a": [
 "Me pongo nervioso cuando tengo que hablar.",
-"Me pongo nerviosa cuando tengo que hablar."
+"Me pongo nerviosa cuando tengo que hablar.",
+"Cuando tengo que hablar, me pongo nervioso.",
+"Cuando tengo que hablar, me pongo nerviosa."
 ],
 "why": "'Nerveus worden' is een tijdelijke reactie, dus *ponerse nervioso*. Let op *cuando tengo que hablar*.",
 "fout": {
@@ -29757,7 +29910,10 @@
 "Mañana mi hermana cumple treinta años.",
 "Mañana cumple treinta años mi hermana.",
 "Mi hermana cumplirá treinta años mañana.",
-"Mañana mi hermana cumplirá treinta años."
+"Mañana mi hermana cumplirá treinta años.",
+"Mi hermana cumple treinta mañana.",
+"Mi hermana cumple 30 años mañana.",
+"Mañana mi hermana cumple 30 años."
 ],
 "why": "'Een leeftijd worden' is *cumplir años*, niet *hacer* of *tener*. Voor iets wat morgen vaststaat is het presente heel gewoon: *cumple*. Ook goed: het futuro *cumplirá*.",
 "fout": {
@@ -30776,7 +30932,7 @@
 "a": [
 "de él"
 ],
-"why": "*Depender de* + *él*; na een voorzetsel gebruik je het onderwerpsvoornaamwoord, en *él* (hij) krijgt een accent om het van *el* (lidwoord) te onderscheiden.",
+"why": "*Depender de* + *él*. Na een voorzetsel gebruik je dezelfde vorm als het onderwerp (*él, ella, nosotros…*), behalve bij yo en tú: *de mí, de ti*. *Él* (hij) krijgt een accent om het van *el* (lidwoord) te onderscheiden.",
 "fout": {
 "de ella": "*Ella* is vrouwelijk; voor 'hij' heb je *él* nodig."
 }
@@ -30793,7 +30949,8 @@
 },
 {
 "a": [
-"de nosotros"
+"de nosotros",
+"de nosotras"
 ],
 "why": "*Reírse de* = lachen om: het voorzetsel is *de*, gevolgd door *nosotros*. Bij een groep als 'wij' blijft *nosotros* gewoon staan.",
 "fout": {
@@ -31147,7 +31304,7 @@
 "No ___ dónde vive. (se / sé)",
 "___, claro. (Si / Sí)",
 "Este regalo es para ___. (mi / mí)",
-"___ libro es de ___. (El / Él, el / él)",
+"___ libro es de ___. (el of él)",
 "No sé ___ está. (donde / dónde)",
 "Quiero ___ café. (mas / más)"
 ]
@@ -31383,7 +31540,9 @@
 "a": [
 "¡Qué bonito!",
 "¡Qué bonita!",
-"¡Qué bien!"
+"¡Qué bien!",
+"¡Qué precioso!",
+"¡Qué preciosa!"
 ],
 "why": "In een uitroep krijgt *qué* een accent en begin je met *¡*."
 },
@@ -31398,7 +31557,9 @@
 },
 {
 "a": [
-"¡Sé amable!"
+"¡Sé amable!",
+"¡Sé simpático!",
+"¡Sé simpática!"
 ],
 "why": "*Sé* (gebiedende wijs van *ser*) heeft een accent."
 }
@@ -31525,7 +31686,8 @@
 "a": [
 "venía",
 "iba",
-"vendría"
+"vendría",
+"iría"
 ],
 "why": "In een indirecte vraag na *me preguntó si* wordt het presente imperfecto: *venía* (ook goed: *iba*, *vendría*). {#indirecte-rede-en-indirecte}",
 "fout": {
@@ -32024,7 +32186,9 @@
 },
 {
 "a": [
-"Cuando era joven, vivía en un pueblo pequeño."
+"Cuando era joven, vivía en un pueblo pequeño.",
+"Cuando era joven, vivía en un pequeño pueblo.",
+"De joven vivía en un pueblo pequeño."
 ],
 "why": "Twee punten: *cuando era joven* en *vivía* staan in het imperfecto (beschrijving van vroeger), en 'klein dorp' wordt *un pueblo pequeño* (bijvoeglijk naamwoord erachter)."
 },
@@ -32040,14 +32204,16 @@
 },
 {
 "a": [
-"Si tuviera tiempo, viajaría más."
+"Si tuviera tiempo, viajaría más.",
+"Si tuviese tiempo, viajaría más."
 ],
 "why": "Een onwaarschijnlijke voorwaarde: *si* + imperfecto de subjuntivo (*tuviera*) in de bijzin en condicional (*viajaría*) in de hoofdzin. Nooit *si* + condicional."
 },
 {
 "a": [
 "Dijo que vendría mañana.",
-"Dijo que iba a venir mañana."
+"Dijo que iba a venir mañana.",
+"Él dijo que vendría mañana."
 ],
 "why": "In de indirecte rede na *dijo que* (verleden) wordt 'zal komen' een condicional: *vendría*, of *iba a venir*. *Mañana* blijft staan."
 },
@@ -32055,14 +32221,20 @@
 "a": [
 "Se me han olvidado las llaves.",
 "Se me olvidaron las llaves.",
-"Me he olvidado de las llaves."
+"Me he olvidado de las llaves.",
+"He olvidado las llaves.",
+"He olvidado mis llaves.",
+"Me he olvidado las llaves.",
+"Me he dejado las llaves."
 ],
 "why": "Onopzettelijk vergeten: *se me* + werkwoord dat overeenkomt met *las llaves* (meervoud, het onderwerp): *se me han olvidado las llaves* (of *se me olvidaron*)."
 },
 {
 "a": [
 "Vivo en Utrecht desde hace tres años.",
-"Hace tres años que vivo en Utrecht."
+"Hace tres años que vivo en Utrecht.",
+"Llevo tres años viviendo en Utrecht.",
+"Llevo tres años en Utrecht."
 ],
 "why": "Een periode die nog doorloopt: *desde hace tres años* (of *hace tres años que*). Gebruik het presente, niet een verleden tijd.",
 "fout": {
@@ -33887,7 +34059,7 @@
 ],
 "why": "Na si in een irreële voorwaarde over het verleden: pluscuamperfecto de subjuntivo.",
 "fout": {
-"habría sonado": "Na *si* staat nooit het condicional; dat hoort in de hoofdzin.",
+"habría sonado": "Na voorwaardelijk *si* staat nooit het condicional; dat hoort in de hoofdzin.",
 "había sonado": "Na *si* in een irreële voorwaarde staat geen indicativo."
 }
 },
@@ -33902,7 +34074,7 @@
 ],
 "why": "In een irreële voorwaarde over het verleden staat na *si* de pluscuamperfecto de subjuntivo (*hubiera sabido*), nooit het condicional.",
 "fout": {
-"habría sabido": "Na *si* staat nooit het condicional; dat hoort in de hoofdzin.",
+"habría sabido": "Na voorwaardelijk *si* staat nooit het condicional; dat hoort in de hoofdzin.",
 "había sabido": "Na *si* in een irreële voorwaarde staat geen indicativo."
 }
 },
@@ -33947,7 +34119,7 @@
 ],
 "why": "*Si no hubiera sido por …* = zonder …; verleden, dus hubiera + deelwoord.",
 "fout": {
-"habría sido": "Na *si* staat nooit het condicional.",
+"habría sido": "Na voorwaardelijk *si* staat nooit het condicional.",
 "haya sido": "Na *si* gebruik je nooit de subjuntivo perfecto; voor een onwerkelijk verleden is het *hubiera sido*."
 }
 },
@@ -33997,7 +34169,9 @@
 {
 "a": [
 "hubiera sabido / habría dicho",
-"hubiese sabido / habría dicho"
+"hubiese sabido / habría dicho",
+"hubiera sabido / hubiera dicho",
+"hubiese sabido / hubiese dicho"
 ],
 "hint": "saber en decir.",
 "why": "Irreële voorwaarde over het verleden: *si* + *hubiera* + deelwoord (*hubiera sabido*), in de hoofdzin *habría* + deelwoord (*habría dicho*).",
@@ -34009,7 +34183,9 @@
 {
 "a": [
 "hubieras llegado / habrías visto",
-"hubieses llegado / habrías visto"
+"hubieses llegado / habrías visto",
+"hubieras llegado / hubieras visto",
+"hubieses llegado / hubieses visto"
 ],
 "why": "Irreëel verleden (je kwam niet eerder): *si hubieras llegado*, en in de hoofdzin het condicional compuesto *habrías visto*.",
 "fout": {
@@ -34019,7 +34195,9 @@
 {
 "a": [
 "hubiéramos cogido / habríamos llegado",
-"hubiésemos cogido / habríamos llegado"
+"hubiésemos cogido / habríamos llegado",
+"hubiéramos cogido / hubiéramos llegado",
+"hubiésemos cogido / hubiésemos llegado"
 ],
 "why": "Irreëel verleden: *si hubiéramos cogido … habríamos llegado*; let op het accent in *hubiéramos*.",
 "fout": {
@@ -34064,7 +34242,9 @@
 {
 "a": [
 "hubiera sido / habría terminado",
-"hubiese sido / habría terminado"
+"hubiese sido / habría terminado",
+"hubiera sido / hubiera terminado",
+"hubiese sido / hubiese terminado"
 ],
 "why": "*Si no hubiera sido por …* = “als … er niet was geweest”; het gevolg in het verleden staat in het condicional compuesto: *habría terminado*.",
 "fout": {
@@ -35421,7 +35601,8 @@
 {
 "a": [
 "ganarán",
-"ganen"
+"ganen",
+"van a ganar"
 ],
 "why": "*¿Crees que ...?* is een gewone vraag zonder twijfel te willen uitdrukken, dus indicativo: *ganarán*. De subjuntivo (*ganen*) kan, maar benadrukt je twijfel."
 },
@@ -35495,7 +35676,8 @@
 {
 "a": [
 "Creo que no viene.",
-"No creo que venga."
+"No creo que venga.",
+"Creo que no vendrá."
 ],
 "why": "Na *creo que no* blijft de indicativo: *creo que no viene*. De subjuntivo hoort bij *no creo que*."
 },
@@ -36075,7 +36257,8 @@
 {
 "a": [
 "Busco un hotel que tenga piscina.",
-"Busco un hotel que tenga una piscina."
+"Busco un hotel que tenga una piscina.",
+"tenga"
 ],
 "why": "Een gewenst hotel dat je nog niet kent: na *que* subjuntivo (*tenga*), niet *tiene*.",
 "fout": {
@@ -36084,7 +36267,8 @@
 },
 {
 "a": [
-"No conozco a nadie que hable ruso."
+"No conozco a nadie que hable ruso.",
+"hable"
 ],
 "why": "Na *nadie* is het antecedent niet-bestaand: subjuntivo (*hable*), niet *habla*.",
 "fout": {
@@ -36093,7 +36277,8 @@
 },
 {
 "a": [
-"Necesito un portátil que sea ligero."
+"Necesito un portátil que sea ligero.",
+"sea"
 ],
 "why": "Een gewenst, onbekend portátil: subjuntivo (*sea*), niet *es*.",
 "fout": {
@@ -36102,7 +36287,8 @@
 },
 {
 "a": [
-"Tengo un amigo que vive en Sevilla."
+"Tengo un amigo que vive en Sevilla.",
+"vive"
 ],
 "why": "De vriend bestaat en je kent hem: indicativo (*vive*), niet *viva*.",
 "fout": {
@@ -36129,7 +36315,7 @@
 ],
 [
 "ans",
-"1 Busco un trabajo en el que pueda trabajar desde casa.  ·  2 ¿Hay alguien que pueda ayudarme?  ·  3 No conozco a nadie que corra tan rápido como él.  ·  4 Quiero una tarta que no sea demasiado dulce.  ·  5 Coge lo que quieras."
+"1 Busco un trabajo en el que pueda trabajar desde casa.  ·  2 ¿Hay alguien que pueda ayudarme?  ·  3 No conozco a nadie que corra tan rápido como él.  ·  4 Quiero una tarta que no sea demasiado dulce.  ·  5 Coge lo que quieras, da igual."
 ],
 [
 "key",
@@ -36138,7 +36324,11 @@
 "a": [
 "Busco un trabajo en el que pueda trabajar desde casa.",
 "Busco un trabajo donde pueda trabajar desde casa.",
-"Busco un trabajo que me permita trabajar desde casa."
+"Busco un trabajo que me permita trabajar desde casa.",
+"Busco un trabajo en el que pueda trabajar en casa.",
+"Busco un trabajo donde pueda trabajar en casa.",
+"Busco un empleo en el que pueda trabajar desde casa.",
+"Busco un empleo donde pueda trabajar desde casa."
 ],
 "hint": "Je kunt *en el que* of *donde* gebruiken.",
 "why": "Gezocht en onbekend: subjuntivo (*pueda*); met voorzetsel: *en el que* of *donde*.",
@@ -36170,7 +36360,8 @@
 {
 "a": [
 "Quiero una tarta que no sea demasiado dulce.",
-"Quiero una tarta que no sea muy dulce."
+"Quiero una tarta que no sea muy dulce.",
+"Quiero un pastel que no sea demasiado dulce."
 ],
 "why": "Een gewenste taart die je nog niet hebt: subjuntivo van *ser*, *sea*.",
 "fout": {
@@ -36179,10 +36370,17 @@
 },
 {
 "a": [
-"Coge lo que quieras.",
-"Toma lo que quieras."
+"Coge lo que quieras, da igual.",
+"Toma lo que quieras, da igual.",
+"Coge lo que quieras, no importa.",
+"Toma lo que quieras, no importa.",
+"Coge lo que quieras, da lo mismo.",
+"Toma lo que quieras, da lo mismo."
 ],
-"why": "*Lo que quieras* = “wat je ook maar wilt”: onbepaald, dus subjuntivo; “nemen” is in Spanje *coger* of *tomar* (*coge*, *toma*)."
+"why": "*Lo que quieras* = “wat je ook maar wilt”: onbepaald, dus subjuntivo; “nemen” is in Spanje *coger* of *tomar* (*coge*, *toma*).",
+"fout": {
+"Coge lo que quieres, da igual.": "Het is nog open wat de ander wil: subjuntivo (*quieras*)."
+}
 }
 ]
 ],
@@ -36631,7 +36829,8 @@
 [
 {
 "a": [
-"Se alquilan pisos en esta calle."
+"Se alquilan pisos en esta calle.",
+"En esta calle se alquilan pisos."
 ],
 "why": "Zonder dader gebruik je *se* + werkwoord; dat volgt het meervoudige *pisos*: *se alquilan*.",
 "fout": {
@@ -36640,7 +36839,8 @@
 },
 {
 "a": [
-"Se habla portugués en Brasil."
+"Se habla portugués en Brasil.",
+"En Brasil se habla portugués."
 ],
 "why": "*Portugués* is enkelvoud, dus het werkwoord ook: *se habla portugués*.",
 "fout": {
@@ -36770,7 +36970,8 @@
 },
 {
 "a": [
-"En España se come mucho pescado."
+"En España se come mucho pescado.",
+"Se come mucho pescado en España."
 ],
 "why": "Zonder dader en met een algemeen onderwerp gebruik je *se*: *pescado* is enkelvoud, dus *se come*; let op *en España*, niet *a*.",
 "fout": {
@@ -36790,7 +36991,10 @@
 "Aquí no se pueden hacer fotos.",
 "Aquí no se pueden sacar fotos.",
 "Aquí no se hacen fotos.",
-"Aquí no se puede fotografiar."
+"Aquí no se puede fotografiar.",
+"No se pueden hacer fotos aquí.",
+"Aquí no se permite hacer fotos.",
+"Aquí no se permite sacar fotos."
 ],
 "why": "Een verbod zeg je met *no se puede(n)* + infinitief; het werkwoord volgt *fotos* als dat onderwerp is."
 },
@@ -36799,7 +37003,9 @@
 "Los ganadores serán anunciados mañana.",
 "Los ganadores se anunciarán mañana.",
 "Anunciarán a los ganadores mañana.",
-"Mañana anunciarán a los ganadores."
+"Mañana anunciarán a los ganadores.",
+"Mañana se anunciarán los ganadores.",
+"Los ganadores se anuncian mañana."
 ],
 "why": "In het futuro past *ser* + deelwoord of *se* + werkwoord; *ganadores* is meervoud, dus *serán anunciados* of *se anunciarán*."
 }
@@ -37174,7 +37380,7 @@
 "lloviendo no",
 "sin lloviendo"
 ],
-"why": "*Seguir sin* + infinitief betekent 'nog steeds niet': *sigue sin llover*. *Sin* wordt altijd gevolgd door een infinitief.",
+"why": "*Seguir sin* + infinitief betekent 'nog steeds niet': *sigue sin llover*. Een werkwoord na *sin* staat altijd in de infinitief.",
 "fout": {
 "lloviendo no": "Een ontkenning met *seguir* maak je met *sin* + infinitief, niet met *no* achter het gerundio.",
 "sin lloviendo": "Na *sin* volgt een infinitief (*sin llover*), geen gerundio."
@@ -37358,7 +37564,8 @@
 "why": "*Seguir sin* + infinitief betekent 'nog steeds niet'. Dat past bij *ni una gota este mes*: het regent nog steeds niet.",
 "fout": {
 "acaba de": "*Acabar de* betekent 'net'; de zin zegt dat het al een maand niet heeft geregend.",
-"vuelve a": "*Volver a* betekent 'opnieuw'; er is juist geen regen gevallen."
+"vuelve a": "*Volver a* betekent 'opnieuw'; er is juist geen regen gevallen.",
+"lleva sin": "*Llevar sin* vraagt een tijdsduur erbij (*lleva un mes sin llover*); zonder duur zeg je *sigue sin*."
 }
 },
 {
@@ -37369,7 +37576,8 @@
 "fout": {
 "a ir": "Na *llevar* + duur gebruik je *sin* voor 'niet'; *a ir* betekent 'om te gaan'.",
 "sin yendo": "Na *sin* volgt een infinitief, geen gerundio."
-}
+},
+"hint": "Twee woorden: 'zonder te gaan'."
 },
 {
 "a": [
@@ -37475,7 +37683,8 @@
 "a": [
 "Sigue preguntando por qué.",
 "No deja de preguntar por qué.",
-"Sigue preguntando el porqué."
+"Sigue preguntando el porqué.",
+"No para de preguntar por qué."
 ],
 "why": "'Blijven doen' is *seguir* + gerundio of *no dejar de* + infinitief. 'Waarom' staat apart: *por qué*."
 },
@@ -37491,7 +37700,9 @@
 "a": [
 "Acabamos cogiendo un taxi.",
 "Al final cogimos un taxi.",
-"Acabamos tomando un taxi."
+"Acabamos tomando un taxi.",
+"Al final tomamos un taxi.",
+"Al final hemos cogido un taxi."
 ],
 "why": "*Acabar* + gerundio betekent 'uiteindelijk': *acabamos cogiendo*. In Spanje is *coger* 'nemen'; *tomar* kan ook."
 },
@@ -37500,7 +37711,9 @@
 "Anda buscando trabajo.",
 "Anda buscando un trabajo.",
 "Anda en busca de trabajo.",
-"Está buscando trabajo."
+"Está buscando trabajo.",
+"Está buscando empleo.",
+"Anda buscando empleo."
 ],
 "why": "*Andar* + gerundio drukt iets uit dat je een tijd aan het doen bent, vaak informeel. *Buscar trabajo* is 'werk zoeken'."
 }
@@ -38168,7 +38381,8 @@
 "a": [
 "Voy a por pan.",
 "Voy por pan.",
-"Voy a por el pan."
+"Voy a por el pan.",
+"Voy un momento a por pan."
 ],
 "why": "Iets gaan halen is *ir a por* of *ir por*. Het voorzetsel *por* geeft aan wat je gaat halen.",
 "fout": {
@@ -38179,7 +38393,9 @@
 "a": [
 "Para ser extranjero, habla muy bien español.",
 "Para un extranjero, habla muy bien español.",
-"Para ser extranjero habla muy bien español."
+"Para ser extranjero habla muy bien español.",
+"Para ser extranjero, habla español muy bien.",
+"Para un extranjero, habla español muy bien."
 ],
 "why": "Een vergelijking met wat je mag verwachten krijgt *para*: *para ser extranjero*. Er is een komma na het eerste deel.",
 "fout": {
@@ -38832,7 +39048,8 @@
 },
 {
 "a": [
-"Mi hermano está de camarero este verano."
+"Mi hermano está de camarero este verano.",
+"Este verano mi hermano está de camarero."
 ],
 "why": "Een tijdelijke functie of baan: *estar de* + beroep. De opdracht vraagt hier ook uitdrukkelijk om *estar de*.",
 "fout": {
@@ -39379,7 +39596,8 @@
 "a": [
 "así que",
 "de modo que",
-"por eso"
+"por eso",
+"por tanto"
 ],
 "hint": "Twee woorden.",
 "why": "Het tweede deel is het gevolg van het eerste: *así que*, *de modo que* of *por eso* ('dus'), met indicativo.",
@@ -39475,7 +39693,8 @@
 "a": [
 "Terminé la mudanza a tiempo gracias a mi vecina.",
 "Gracias a mi vecina, terminé la mudanza a tiempo.",
-"Gracias a que mi vecina me ayudó, terminé la mudanza a tiempo."
+"Gracias a que mi vecina me ayudó, terminé la mudanza a tiempo.",
+"Gracias a la ayuda de mi vecina, terminé la mudanza a tiempo."
 ],
 "why": "*Gracias a* + zelfstandig naamwoord (*gracias a mi vecina*) of *gracias a que* + zin met indicativo geeft een positieve oorzaak.",
 "fout": {
@@ -39521,7 +39740,9 @@
 "a": [
 "Aunque llovía, nos quedamos una hora más en el parque.",
 "A pesar de que llovía, nos quedamos una hora más en el parque.",
-"Aunque llovía, nos quedamos otra hora en el parque."
+"Aunque llovía, nos quedamos otra hora en el parque.",
+"Aunque estaba lloviendo, nos quedamos una hora más en el parque.",
+"Aunque estaba lloviendo, nos quedamos otra hora en el parque."
 ],
 "why": "'Hoewel' + een feit in het verleden is *aunque* of *a pesar de que* + indicativo; het regenen is de achtergrond, dus imperfecto *llovía*.",
 "fout": {
@@ -39532,7 +39753,12 @@
 "a": [
 "Dado que la tienda está cerrada, volveremos mañana.",
 "Puesto que la tienda está cerrada, volveremos mañana.",
-"Ya que la tienda está cerrada, volveremos mañana."
+"Ya que la tienda está cerrada, volveremos mañana.",
+"Como la tienda está cerrada, volveremos mañana.",
+"Como la tienda está cerrada, volvemos mañana.",
+"Dado que la tienda está cerrada, volvemos mañana.",
+"Ya que la tienda está cerrada, volvemos mañana.",
+"Puesto que la tienda está cerrada, volvemos mañana."
 ],
 "why": "'Aangezien' is *dado que*, *puesto que* of *ya que* met een indicativo (*está cerrada*); *cerrada* sluit aan bij *tienda* (vrouwelijk) en 'we komen terug' is *volveremos*.",
 "fout": {
@@ -39556,7 +39782,8 @@
 "En resumen, el proyecto ha sido un éxito.",
 "En definitiva, el proyecto ha sido un éxito.",
 "En conclusión, el proyecto ha sido un éxito.",
-"En resumen, el proyecto fue un éxito."
+"En resumen, el proyecto fue un éxito.",
+"En pocas palabras, el proyecto ha sido un éxito."
 ],
 "why": "*En resumen* of *en definitiva* sluit een tekst af; 'is een succes geweest' is *ha sido un éxito*, met *éxito* mannelijk.",
 "fout": {
@@ -40175,7 +40402,8 @@
 "Ana me pidió que fuese con ella.",
 "Ana me pidió que fuera con ella, por favor.",
 "Ana me pidió que viniera con ella.",
-"Ana me pidió que viniese con ella."
+"Ana me pidió que viniese con ella.",
+"Ana me pidió que fuese con ella, por favor."
 ],
 "why": "Een verzoek wordt *que* + imperfecto de subjuntivo; *ven* wordt *fuera* (van *ir*, omdat het perspectief verschuift), en *conmigo* wordt *con ella*. Ook goed: *que viniera con ella*; *venir con alguien* (meekomen) hoor je in Spanje ook veel.",
 "fout": {
@@ -40288,7 +40516,9 @@
 {
 "a": [
 "Dijo que ese día no tenía tiempo.",
-"Dijo que aquel día no tenía tiempo."
+"Dijo que aquel día no tenía tiempo.",
+"Dijo que no tenía tiempo ese día.",
+"Dijo que no tenía tiempo aquel día."
 ],
 "why": "De zin bevat twee punten: *hoy* wordt *ese día* of *aquel día*, en presente (*tiene*) wordt imperfecto (*tenía*).",
 "fout": {
@@ -40311,7 +40541,9 @@
 {
 "a": [
 "Prometió que llamaría.",
-"Prometió llamar."
+"Prometió llamar.",
+"Me prometió que llamaría.",
+"Me prometió llamar."
 ],
 "why": "Een belofte kan met *prometer* + infinitief (*prometió llamar*) of met *que* + condicional (*prometió que llamaría*).",
 "fout": {
@@ -40910,7 +41142,8 @@
 "Disculpe el retraso.",
 "Le pido disculpas por el retraso.",
 "Perdone el retraso.",
-"Disculpe por el retraso."
+"Disculpe por el retraso.",
+"Perdone por el retraso."
 ],
 "why": "Formeel excuus: usted-vorm of *Le pido disculpas por el retraso*, in plaats van *perdona* (tú).",
 "fout": {
@@ -40922,7 +41155,9 @@
 "¿Podría decirme cuándo llegará mi paquete?",
 "¿Podría indicarme cuándo llegará mi paquete?",
 "¿Podría decirme cuándo llega mi paquete?",
-"¿Podría indicarme cuándo llega mi paquete?"
+"¿Podría indicarme cuándo llega mi paquete?",
+"¿Me podría decir cuándo llega mi paquete?",
+"¿Me podría decir cuándo llegará mi paquete?"
 ],
 "why": "Formeel verzoek met *podría* (condicional), zonder *oye*: *¿Podría decirme …?* *Me* hangt aan de infinitief.",
 "fout": {
@@ -40934,11 +41169,13 @@
 "Le agradezco de antemano su atención.",
 "Le agradezco de antemano su ayuda.",
 "Les agradezco de antemano su atención.",
-"Agradeciendo de antemano su atención, reciba un cordial saludo."
+"Agradeciendo de antemano su atención, reciba un cordial saludo.",
+"Se lo agradezco de antemano."
 ],
 "why": "*Agradecer* + zelfstandig naamwoord, usted-vorm: *le agradezco de antemano su atención*. Het is een vaste formule vóór de afsluiting.",
 "fout": {
-"Gracias de antemano.": "Dit is de informele vorm; maak er *le agradezco* van."
+"Gracias de antemano.": "Dit is de informele vorm; maak er *le agradezco* van.",
+"Le agradezco de antemano.": "*Agradecer* heeft een lijdend voorwerp nodig: *le agradezco de antemano su atención* of *se lo agradezco de antemano*."
 }
 }
 ]
@@ -40969,7 +41206,9 @@
 "a": [
 "Le escribo en respuesta a su correo del 5 de diciembre.",
 "Le escribo en relación con su correo del 5 de diciembre.",
-"Le escribo en relación con su correo electrónico del 5 de diciembre."
+"Le escribo en relación con su correo electrónico del 5 de diciembre.",
+"Me dirijo a usted en relación con su correo del 5 de diciembre.",
+"Le escribo con relación a su correo del 5 de diciembre."
 ],
 "why": "“Naar aanleiding van” = *en respuesta a* of *en relación con*; het presente *escribo* past bij een brief die je nu schrijft. “5 december” is *el 5 de diciembre*.",
 "fout": {
@@ -40981,7 +41220,10 @@
 "a": [
 "¿Podría decirme lo antes posible cuándo estará lista la reparación?",
 "¿Podría indicarme lo antes posible cuándo estará lista la reparación?",
-"¿Podría informarme lo antes posible de cuándo estará lista la reparación?"
+"¿Podría informarme lo antes posible de cuándo estará lista la reparación?",
+"¿Podría decirme cuanto antes cuándo estará lista la reparación?",
+"¿Podría informarme cuanto antes de cuándo estará lista la reparación?",
+"¿Podría comunicarme cuanto antes cuándo estará terminada la reparación?"
 ],
 "why": "Beleefd verzoek: *¿Podría decirme …?* De wanneer-vraag staat in het futuro (*estará lista*). *Lo antes posible* is “zo snel mogelijk”; let op dat *reparación* vrouwelijk is."
 },
@@ -40990,7 +41232,9 @@
 "No estoy conforme con el servicio y espero una solución.",
 "No estoy satisfecho con el servicio y espero una solución.",
 "No estoy satisfecha con el servicio y espero una solución.",
-"Estoy descontento con el servicio y espero una solución."
+"Estoy descontento con el servicio y espero una solución.",
+"No estoy contento con el servicio y espero una solución.",
+"No estoy contenta con el servicio y espero una solución."
 ],
 "why": "“Niet tevreden” is *no estoy conforme con* of *no estoy satisfecho con*; *estar* + bijvoeglijk naamwoord geeft een toestand. “Verwachten” = *esperar*.",
 "fout": {
@@ -41003,7 +41247,10 @@
 "Les adjunto la factura y una foto del producto defectuoso.",
 "Adjunto la factura y una foto del producto defectuoso.",
 "Le adjunto la factura y una fotografía del producto defectuoso.",
-"Les adjunto la factura y una fotografía del producto defectuoso."
+"Les adjunto la factura y una fotografía del producto defectuoso.",
+"Le adjunto la factura y una foto del producto defectuoso.",
+"Adjunto le envío la factura y una foto del producto defectuoso.",
+"Adjunta encontrará la factura y una foto del producto defectuoso."
 ],
 "why": "*Adjuntar* is het vaste woord voor bijgaand sturen. Je gebruikt het formeel met *les adjunto* of *le adjunto*. *Foto* is vrouwelijk.",
 "fout": {
@@ -41644,7 +41891,7 @@
 "hint": "toevoegen",
 "why": "*Permíteme añadir / decir algo* = sta me toe iets toe te voegen / te zeggen.",
 "fout": {
-"hablar": "*Hablar* neemt hier geen lijdend voorwerp als “een ding”; gebruik *decir* of *añadir*."
+"hablar": "*Hablar* betekent 'praten/spreken' en heeft geen lijdend voorwerp als *una cosa*; iets zeggen is *decir* (*decir una cosa*) of *añadir*."
 }
 }
 ]
@@ -41676,7 +41923,11 @@
 "a": [
 "Entiendo lo que quieres decir, pero yo lo veo de otra manera.",
 "Entiendo lo que quieres decir, pero yo lo veo de otro modo.",
-"Entiendo lo que quieres decir, pero yo no lo veo así."
+"Entiendo lo que quieres decir, pero yo no lo veo así.",
+"Entiendo lo que dices, pero yo lo veo de otra manera.",
+"Entiendo lo que quieres decir, pero lo veo de otra manera.",
+"Entiendo lo que quieres decir, pero yo lo veo de otra forma.",
+"Entiendo lo que quieres decir, pero lo veo de otra forma."
 ],
 "why": "*Lo que quieres decir* = wat je bedoelt; *lo veo de otra manera* = ik zie het anders; *pero* markeert de tegenstelling."
 },
@@ -41685,7 +41936,9 @@
 "Tienes razón en parte, pero te olvidas de algo.",
 "Tienes parte de razón, pero te olvidas de algo.",
 "Tienes razón en parte, pero olvidas algo.",
-"Tienes parte de razón, pero olvidas algo."
+"Tienes parte de razón, pero olvidas algo.",
+"Tienes parte de razón, pero se te olvida algo.",
+"Tienes razón en parte, pero se te olvida algo."
 ],
 "why": "*Tener razón* (niet *ser*), *en parte* of *parte de razón*; en *olvidarse de algo* is wederkerend, met *de*.",
 "fout": {
@@ -41697,7 +41950,8 @@
 "a": [
 "¿Puedo interrumpirte un momento?",
 "¿Me permites interrumpirte un momento?",
-"¿Puedo interrumpirte un segundo?"
+"¿Puedo interrumpirte un segundo?",
+"¿Te puedo interrumpir un momento?"
 ],
 "why": "Beleefd vragen kan met *¿Puedo…?* of *¿Me permites…?*; het voornaamwoord *te* hangt aan de infinitief: *interrumpirte*.",
 "fout": {
@@ -41708,7 +41962,8 @@
 "a": [
 "Es verdad que es caro, pero vale la pena.",
 "Es cierto que es caro, pero vale la pena.",
-"Es verdad que es caro, pero merece la pena."
+"Es verdad que es caro, pero merece la pena.",
+"Es cierto que es caro, pero merece la pena."
 ],
 "why": "*Es verdad que* + gewone vorm; *valer la pena* = de moeite waard zijn.",
 "fout": {
@@ -41719,7 +41974,9 @@
 "a": [
 "En definitiva, no creo que sea una buena idea.",
 "En resumen, no creo que sea una buena idea.",
-"En conclusión, no creo que sea una buena idea."
+"En conclusión, no creo que sea una buena idea.",
+"En definitiva, no creo que sea buena idea.",
+"En resumen, no creo que sea buena idea."
 ],
 "why": "*No creer que* (ontkend) + subjuntivo (*sea*); *en definitiva* sluit je betoog af.",
 "fout": {
@@ -42779,7 +43036,8 @@
 {
 "a": [
 "según fuentes municipales",
-"Según fuentes municipales"
+"Según fuentes municipales",
+"fuentes municipales"
 ],
 "why": "De bronvermelding staat in de eerste zin: *según fuentes municipales* (volgens gemeentelijke bronnen). *Según* + *fuentes* is de formule voor de herkomst van nieuws."
 },
@@ -42853,7 +43111,8 @@
 },
 {
 "a": [
-"gasten"
+"gasten",
+"gastemos"
 ],
 "why": "*Me parece importante que* is een oordeel over een gewenste situatie, dus subjuntivo: *gasten* (*-ar* wordt *-en*).",
 "fout": {
@@ -42922,7 +43181,10 @@
 "Se estima que el paro bajará el año que viene.",
 "Se calcula que el paro bajará el próximo año.",
 "Se estima que el paro bajará el próximo año.",
-"Se calcula que el paro bajará el año próximo."
+"Se calcula que el paro bajará el año próximo.",
+"Se calcula que el desempleo bajará el año que viene.",
+"Se estima que el desempleo bajará el año que viene.",
+"Se calcula que el paro disminuirá el año que viene."
 ],
 "why": "Twee punten: 'men schat' = *se calcula/estima que* en na 'schat dat' volgt de indicativo in het futuro (*bajará*). 'Werkloosheid' is *el paro*."
 },
@@ -44061,7 +44323,9 @@
 "Solicito el puesto de dependiente.",
 "Solicito el puesto de dependienta.",
 "Me presento al puesto de dependiente.",
-"Me presento al puesto de dependienta."
+"Me presento al puesto de dependienta.",
+"Presento mi candidatura al puesto de vendedor.",
+"Presento mi candidatura al puesto de vendedora."
 ],
 "why": "Solliciteren = *solicitar un puesto* of *presentarse a un puesto*; na *de* staat het beroep zonder lidwoord: *de vendedor*.",
 "fout": {
@@ -44118,7 +44382,9 @@
 "He dimitido porque buscaba un nuevo reto.",
 "Dejé mi trabajo porque buscaba un nuevo reto.",
 "Dejé el trabajo porque buscaba un nuevo reto.",
-"Dejé mi trabajo porque buscaba nuevos retos."
+"Dejé mi trabajo porque buscaba nuevos retos.",
+"He dejado mi trabajo porque buscaba un nuevo reto.",
+"He dejado el trabajo porque buscaba un nuevo reto."
 ],
 "why": "Ontslag nemen = *dimitir* (indefinido, afgerond), de reden in de imperfecto: *buscaba*, omdat het een toestand op dat moment was.",
 "fout": {
@@ -44549,7 +44815,7 @@
 "why": "Een irreële voorwaarde in het verleden: *si* + pluscuamperfecto de subjuntivo (*hubiera consultado*) en *habría encontrado* in de hoofdzin.",
 "fout": {
 "b": "*Ha consultado* past niet bij *habría encontrado*; de voorwaarde vraagt *hubiera*.",
-"c": "Na *si* gebruik je nooit de condicional; die hoort in de hoofdzin."
+"c": "Na voorwaardelijk *si* gebruik je nooit de condicional; die hoort in de hoofdzin."
 }
 },
 {
@@ -44770,7 +45036,7 @@
 "num",
 [
 "Para el viernes ya (terminar, nosotros) ___ el informe.",
-"Con más tiempo, (hacer, yo) ___ el curso entero, pero no tuve tiempo.",
+"Con más tiempo, (hacer, yo, condicional compuesto) ___ el curso entero, pero no tuve tiempo.",
 "Si (saber, yo) ___ que venías, habría preparado la cena.",
 "Cuando (llegar, tú) ___ a Madrid, llámame.",
 "Te lo explico otra vez para que lo (entender, tú) ___.",
@@ -44811,7 +45077,8 @@
 "why": "Je zegt wat je met meer tijd *zou* hebben gedaan maar niet deed: condicional compuesto, *habría hecho* (*hecho* is onregelmatig). Herhaal: {#futuro-perfecto-en-condicional-compuesto}.",
 "fout": {
 "hice": "Het indefinido zegt dat je het deed; het gaat om een onuitgevoerde mogelijkheid.",
-"habría hacido": "Het deelwoord van *hacer* is onregelmatig: *hecho*."
+"habría hacido": "Het deelwoord van *hacer* is onregelmatig: *hecho*.",
+"hubiera hecho": "In de spreektaal hoor je ook *hubiera hecho*, maar hier wordt het condicional compuesto gevraagd: *habría hecho*."
 }
 },
 {
@@ -44822,7 +45089,7 @@
 "why": "Een onmogelijke voorwaarde in het verleden: *si* + pluscuamperfecto de subjuntivo (*hubiera sabido*), met condicional compuesto in de hoofdzin. Herhaal: {#pluscuamperfecto-de-subjuntivo}.",
 "fout": {
 "sabía": "Na *si* in een onmogelijke verleden voorwaarde gebruik je de subjuntivo, niet de imperfecto.",
-"sabría": "Een condicional staat nooit direct na *si*; die hoort in de hoofdzin."
+"sabría": "Een condicional staat nooit direct na voorwaardelijk *si*; die hoort in de hoofdzin."
 }
 },
 {
@@ -44832,7 +45099,7 @@
 "why": "*Cuando* + een toekomstige handeling vraagt de subjuntivo: *cuando llegues*, want je weet nog niet of en wanneer het gebeurt. Herhaal: {#subjuntivo-na-voegwoorden}.",
 "fout": {
 "llegas": "Bij *cuando* + toekomst gebruik je de subjuntivo, niet de gewone tegenwoordige tijd.",
-"llegarás": "Na *cuando* staat nooit een futuro; gebruik de subjuntivo."
+"llegarás": "Na *cuando* als voegwoord ('als/zodra') staat nooit een futuro; gebruik de subjuntivo."
 }
 },
 {
@@ -45873,13 +46140,15 @@
 [
 {
 "a": [
-"Estudio español desde hace dos años."
+"Estudio español desde hace dos años.",
+"Desde hace dos años estudio español."
 ],
 "why": "Een tijdsduur geef je met *desde hace*, achteraan: *Estudio español desde hace dos años*. Het onderwerp *yo* mag wegvallen."
 },
 {
 "a": [
-"Mis padres viven en Utrecht."
+"Mis padres viven en Utrecht.",
+"En Utrecht viven mis padres."
 ],
 "why": "In Spaanse zinnen volgt na het onderwerp het werkwoord en dan de plaats: *Mis padres viven en Utrecht*."
 },
@@ -45974,7 +46243,15 @@
 },
 {
 "a": [
-"delgado/a · gordito/a"
+"delgado/a · gordito/a",
+"delgado · gordito",
+"delgada · gordita",
+"delgado · un poco gordito",
+"delgada · un poco gordita",
+"delgado/a · un poco gordito/a",
+"delgado/a · rellenito/a",
+"delgado · rellenito",
+"delgada · rellenita"
 ],
 "why": "*Delgado* is slank; *gordito* (verkleinwoord van *gordo*) is vriendelijk voor 'wat mollig'. *Gordo* alleen klinkt onbeleefd."
 },
@@ -45986,7 +46263,8 @@
 },
 {
 "a": [
-"tener los ojos azules / marrones / verdes"
+"tener los ojos azules / marrones / verdes",
+"tener los ojos azules / castaños / verdes"
 ],
 "why": "Ogen 'heb' je: *tener los ojos* + kleur. De kleur past bij *ojos*, dus meervoud: *azules*, *marrones*, *verdes*."
 },
@@ -46001,7 +46279,9 @@
 "a": [
 "enfadado/a",
 "enfadado",
-"enfadada"
+"enfadada",
+"estar enfadado",
+"estar enfadada"
 ],
 "why": "In Spanje zeg je *enfadado/a* voor 'boos'; *enojado* hoort vooral bij Latijns-Amerika."
 },
@@ -46016,17 +46296,26 @@
 "a": [
 "gracioso/a",
 "gracioso",
-"graciosa"
+"graciosa",
+"divertido/a",
+"divertido",
+"divertida"
 ],
-"why": "*Gracioso/a* is 'grappig'. *Divertido* betekent eerder leuk of gezellig, en is hier minder precies."
+"why": "*Gracioso/a* is 'grappig' (iemand die je aan het lachen maakt). *Divertido/a* (leuk, grappig om mee om te gaan) wordt ook veel gezegd."
 },
 {
 "a": [
 "abierto/a",
 "abierto",
-"abierta"
+"abierta",
+"abierto/a, extrovertido/a",
+"abierto, extrovertido",
+"abierta, extrovertida",
+"extrovertido/a",
+"extrovertido",
+"extrovertida"
 ],
-"why": "'Open, extravert' is *abierto/a*; het woord volgt het geslacht van de persoon."
+"why": "'Open, extravert' is *abierto/a* of *extrovertido/a*; het woord volgt het geslacht van de persoon."
 }
 ]
 ],
@@ -46063,21 +46352,24 @@
 },
 {
 "a": [
-"Mi padre tiene sesenta y dos años y lleva gafas."
+"Mi padre tiene sesenta y dos años y lleva gafas.",
+"Mi padre tiene 62 años y lleva gafas."
 ],
 "why": "Leeftijd met *tener … años* (niet *ser*), en een bril 'draag' je: *llevar gafas*. Vergeet *y dos* in *sesenta y dos* niet."
 },
 {
 "a": [
 "Mi vecina es muy simpática.",
-"Mi vecina es muy amable."
+"Mi vecina es muy amable.",
+"Mi vecina es muy maja."
 ],
 "why": "Karakter zeg je met *ser*, en het adjectief past zich aan: *vecina* is vrouwelijk, dus *simpática* of *amable*."
 },
 {
 "a": [
 "Estoy preocupado por mi hermano.",
-"Estoy preocupada por mi hermano."
+"Estoy preocupada por mi hermano.",
+"Me preocupa mi hermano."
 ],
 "why": "Een gevoel of toestand zeg je met *estar*, en 'bezorgd over' is *preocupado por*: het voorzetsel is *por*, niet letterlijk *sobre*."
 },
@@ -46089,7 +46381,8 @@
 },
 {
 "a": [
-"Mi tío es gracioso, pero también un poco tímido."
+"Mi tío es gracioso, pero también un poco tímido.",
+"Mi tío es divertido, pero también un poco tímido."
 ],
 "why": "Karakter met *ser*, en *un poco* staat voor het adjectief: *un poco tímido*. *Pero también* verbindt beide eigenschappen."
 },
@@ -46732,7 +47025,7 @@
 "Javier ___ barba y gafas. (es / está / lleva)",
 "Me ___ la cabeza. (duele / duelen / dolor)",
 "Me ___ los pies. (duele / duelen / dolen)",
-"Una naranja es ___. (naranja / naranjo / naranjas)",
+"Una naranja es de color ___. (naranja / naranjo / naranjas)",
 "¿___ es tu hermano? — Es alto y moreno. (Cómo / Cuál / Qué)"
 ]
 ],
@@ -47078,7 +47371,8 @@
 "Él lleva gafas y barba.",
 "Lleva gafas y tiene barba.",
 "Tiene barba y lleva gafas.",
-"Lleva gafas y lleva barba."
+"Lleva gafas y lleva barba.",
+"Él lleva gafas y tiene barba."
 ],
 "why": "Een bril of baard draag je of heb je: *llevar* of *tener*. Zonder lidwoord: *lleva gafas y barba*."
 },
@@ -47105,7 +47399,8 @@
 "a": [
 "Mi abuelo es bajo, tiene el pelo gris y bigote.",
 "Mi abuelo es bajo, tiene el pelo gris y lleva bigote.",
-"Mi abuelo es bajo y tiene el pelo gris y bigote."
+"Mi abuelo es bajo y tiene el pelo gris y bigote.",
+"Mi abuelo es bajo, tiene el pelo canoso y bigote."
 ],
 "why": "*Ser bajo* voor lengte, *tener el pelo gris* voor haar, en *tener* of *llevar bigote* voor een snor. *Gris* is gelijk voor beide geslachten.",
 "fout": {
@@ -47745,7 +48040,8 @@
 "a": [
 "el marisco / las gambas",
 "el marisco",
-"las gambas"
+"las gambas",
+"los mariscos / las gambas"
 ],
 "why": "*El marisco* (mannelijk) is de verzamelnaam voor zeevruchten; *las gambas* is vrouwelijk meervoud.",
 "fout": {
@@ -47948,7 +48244,8 @@
 },
 {
 "a": [
-"Mi hermana no bebe leche."
+"Mi hermana no bebe leche.",
+"Mi hermana no toma leche."
 ],
 "why": "*No* staat vóór het werkwoord; *mi hermana* is derde persoon, dus *bebe*.",
 "fout": {
@@ -47970,7 +48267,8 @@
 {
 "a": [
 "Me gusta el pescado, pero no me gustan las gambas.",
-"Me gusta el pescado, pero no las gambas."
+"Me gusta el pescado, pero no las gambas.",
+"Me encanta el pescado, pero no las gambas."
 ],
 "why": "*Gustar* richt zich naar wat bevalt: *el pescado* is enkelvoud (*gusta*), *las gambas* meervoud (*gustan*).",
 "fout": {
@@ -47981,7 +48279,8 @@
 {
 "a": [
 "¿Qué bebes, agua o zumo?",
-"¿Bebes agua o zumo?"
+"¿Bebes agua o zumo?",
+"¿Qué tomas, agua o zumo?"
 ],
 "why": "'Wat' is *qué*, en bij *tú* hoort *bebes*; 'sap' is *zumo*."
 },
@@ -48624,7 +48923,8 @@
 },
 {
 "a": [
-"el hielo"
+"el hielo",
+"los cubitos de hielo"
 ],
 "why": "*Hielo* is ijs in de zin van blokjes of bevroren water; roomijs is *helado*.",
 "fout": {
@@ -48782,7 +49082,8 @@
 [
 {
 "a": [
-"Una mesa para tres personas, por favor."
+"Una mesa para tres personas, por favor.",
+"Una mesa para tres, por favor."
 ],
 "why": "*Para* geeft hier het aantal personen aan, de bestemming van de tafel: *una mesa para tres personas*.",
 "fout": {
@@ -48792,7 +49093,8 @@
 },
 {
 "a": [
-"¿Qué nos recomienda?"
+"¿Qué nos recomienda?",
+"¿Qué nos aconseja?"
 ],
 "why": "Aan de ober vraag je beleefd (*usted*): *recomienda*. *Nos* = ons, en *recomendar* heeft e → ie.",
 "fout": {
@@ -48807,7 +49109,8 @@
 "why": "Het Nederlandse “allergisch voor” wordt *alérgico a*. Met *ser* geef je de eigenschap weer.",
 "fout": {
 "Soy alérgico para los frutos secos.": "“Allergisch voor” is *alérgico a*, niet *para*.",
-"Estoy alérgico a los frutos secos.": "Voor een allergie die je hebt is *ser alérgico* de gewone vorm; met *estar* klinkt het als een tijdelijke reactie."
+"Estoy alérgico a los frutos secos.": "Voor een allergie die je hebt is *ser alérgico* de gewone vorm; met *estar* klinkt het als een tijdelijke reactie.",
+"Soy alérgico a las nueces.": "*Nueces* zijn walnoten; noten in het algemeen zijn *frutos secos*: *soy alérgico a los frutos secos*."
 }
 },
 {
@@ -48815,7 +49118,8 @@
 "¿Tienen platos vegetarianos?",
 "¿Tienen algo vegetariano?",
 "¿Tenéis platos vegetarianos?",
-"¿Tenéis algo vegetariano?"
+"¿Tenéis algo vegetariano?",
+"¿Tienen ustedes platos vegetarianos?"
 ],
 "why": "*Tener* in de ustedes-vorm, *tienen*, is de beleefde manier om het personeel aan te spreken; *vegetariano* buigt mee met *platos*: *platos vegetarianos*. In Spanje spreek je het personeel ook vaak aan met *vosotros*: *¿tenéis platos vegetarianos?*"
 },
@@ -48825,7 +49129,8 @@
 "La cuenta, por favor.",
 "¿Nos puede traer la cuenta, por favor?",
 "¿Nos traes la cuenta, por favor?",
-"¿Nos puedes traer la cuenta, por favor?"
+"¿Nos puedes traer la cuenta, por favor?",
+"¿Nos podría traer la cuenta, por favor?"
 ],
 "why": "*Traer* = brengen. Beleefd vraag je *¿Nos trae la cuenta?* (usted); korter en net zo gewoon is *La cuenta, por favor*. In Spanje spreek je de ober ook vaak met *tú* aan: *¿nos traes la cuenta?*"
 },
@@ -48839,7 +49144,11 @@
 "Todo ha estado delicioso, gracias.",
 "Ha estado delicioso, gracias.",
 "Estuvo todo delicioso, gracias.",
-"Todo estuvo delicioso, gracias."
+"Todo estuvo delicioso, gracias.",
+"Estaba buenísimo, gracias.",
+"Estaba todo buenísimo, gracias.",
+"Estaba riquísimo, gracias.",
+"Estaba todo riquísimo, gracias."
 ],
 "why": "Hoe het eten was, is een beschrijving, dus *estaba*: *estaba todo delicioso*. Vlak na de maaltijd hoor je in Spanje ook vaak het perfecto *ha estado todo delicioso*. Ook goed: *estuvo todo delicioso*, de maaltijd als afgesloten geheel.",
 "fout": {
@@ -49647,7 +49956,8 @@
 },
 {
 "a": [
-"la báscula"
+"la báscula",
+"la balanza"
 ],
 "why": "De weegschaal is *la báscula*, vrouwelijk, met een geschreven accent op de eerste *a* omdat de klemtoon op de derde lettergreep van achteren valt.",
 "fout": {
@@ -49676,7 +49986,10 @@
 "a": [
 "la bandeja (de horno)",
 "la bandeja",
-"la bandeja de horno"
+"la bandeja de horno",
+"la bandeja del horno",
+"la placa de horno",
+"la placa del horno"
 ],
 "why": "*Bandeja* is vrouwelijk, dus *la bandeja*; voor de oven *bandeja de horno*. Let op: een *plato* is een bord, geen bakplaat.",
 "fout": {
@@ -49821,7 +50134,8 @@
 {
 "a": [
 "Precalentar el horno a 180 grados.",
-"Se precalienta el horno a 180 grados."
+"Se precalienta el horno a 180 grados.",
+"Precalentar el horno a 180 grados. / Se precalienta el horno a 180 grados."
 ],
 "why": "Op een recept gebruik je vaak onpersoonlijke vormen: de infinitief (*precalentar*) of *se* + 3e persoon (*se precalienta*). Let op de stamverandering e → ie.",
 "fout": {
@@ -49831,7 +50145,8 @@
 {
 "a": [
 "Tamizar la harina.",
-"Se tamiza la harina."
+"Se tamiza la harina.",
+"Tamizar la harina. / Se tamiza la harina."
 ],
 "why": "In een recept kun je de infinitief gebruiken (*tamizar*) of *se* + 3e persoon enkelvoud (*se tamiza*): de bloem is enkelvoud.",
 "fout": {
@@ -49841,7 +50156,8 @@
 {
 "a": [
 "Añadir los huevos uno a uno.",
-"Se añaden los huevos uno a uno."
+"Se añaden los huevos uno a uno.",
+"Añadir los huevos uno a uno. / Se añaden los huevos uno a uno."
 ],
 "why": "Bij *se* is *los huevos* het onderwerp en meervoud, dus *se añaden*. De infinitief *añadir* kan ook, zonder *se*.",
 "fout": {
@@ -49851,7 +50167,8 @@
 {
 "a": [
 "Dejar reposar la masa una hora.",
-"Se deja reposar la masa una hora."
+"Se deja reposar la masa una hora.",
+"Dejar reposar la masa una hora. / Se deja reposar la masa una hora."
 ],
 "why": "De infinitief (*dejar reposar*) of *se deja reposar*: *la masa* is enkelvoud, dus *se deja*. Het tweede werkwoord, *reposar*, blijft infinitief.",
 "fout": {
@@ -49862,7 +50179,10 @@
 "a": [
 "Hornear unos 35 minutos.",
 "Se hornea unos 35 minutos.",
-"Se hornea durante unos 35 minutos."
+"Se hornea durante unos 35 minutos.",
+"Hornear unos 35 minutos. / Se hornea unos 35 minutos.",
+"Hornear unos treinta y cinco minutos.",
+"Se hornea unos treinta y cinco minutos."
 ],
 "why": "Gewoon *se hornea* (enkelvoud, onpersoonlijk) of de infinitief *hornear*. Je kunt *durante* gebruiken, of zonder voorzetsel de tijdsduur noemen.",
 "fout": {
@@ -49872,7 +50192,8 @@
 {
 "a": [
 "Engrasar el molde.",
-"Se engrasa el molde."
+"Se engrasa el molde.",
+"Engrasar el molde. / Se engrasa el molde."
 ],
 "why": "Net als bij de andere recepten: de infinitief (*engrasar*) of *se engrasa el molde* met enkelvoud, want *el molde* is enkelvoud.",
 "fout": {
@@ -49929,7 +50250,11 @@
 {
 "a": [
 "Monta las claras y mezcla con cuidado.",
-"Monta las claras a punto de nieve y mezcla con cuidado."
+"Monta las claras a punto de nieve y mezcla con cuidado.",
+"Bate las claras a punto de nieve y mezcla con cuidado.",
+"Monta las claras a punto de nieve y mezcla suavemente.",
+"Monta las claras y mezcla suavemente.",
+"Monta las claras a punto de nieve y mezcla con suavidad."
 ],
 "why": "Eiwitten stijfkloppen is *montar las claras* (a punto de nieve). Het tweede bevel is *mezcla*, 'voorzichtig' is *con cuidado*."
 },
@@ -49937,7 +50262,8 @@
 "a": [
 "Espolvorea azúcar glas sobre la tarta.",
 "Espolvorea azúcar glas por encima de la tarta.",
-"Espolvorea la tarta con azúcar glas."
+"Espolvorea la tarta con azúcar glas.",
+"Espolvorea azúcar glasé sobre la tarta."
 ],
 "why": "*Espolvorear* wordt *espolvorea* in het bevel voor *tú*; poedersuiker is *azúcar glas*. Let op *sobre* of *por encima de*, niet *en*."
 },
@@ -50909,7 +51235,9 @@
 [
 {
 "a": [
-"Quiero un billete de ida y vuelta a Sevilla."
+"Quiero un billete de ida y vuelta a Sevilla.",
+"Quisiera un billete de ida y vuelta a Sevilla.",
+"Quiero un billete de ida y vuelta para Sevilla."
 ],
 "why": "Een retourtje is *un billete de ida y vuelta*; de bestemming volgt met *a*: *a Sevilla*."
 },
@@ -50926,7 +51254,8 @@
 {
 "a": [
 "El tren tiene diez minutos de retraso.",
-"El tren lleva diez minutos de retraso."
+"El tren lleva diez minutos de retraso.",
+"El tren viene con diez minutos de retraso."
 ],
 "why": "Vertraging 'heb' je: *tener retraso* of *llevar retraso*, dus niet *ser* of *estar*. De hoeveelheid komt vóór *de retraso*."
 },
@@ -50941,7 +51270,13 @@
 "a": [
 "Perdone, ¿hay una gasolinera cerca?",
 "Perdone, ¿hay una gasolinera por aquí?",
-"Perdone, ¿hay una gasolinera cerca de aquí?"
+"Perdone, ¿hay una gasolinera cerca de aquí?",
+"Perdone, ¿hay una gasolinera por aquí cerca?",
+"Perdone, ¿hay alguna gasolinera cerca?",
+"Perdone, ¿hay alguna gasolinera por aquí?",
+"Perdona, ¿hay una gasolinera cerca?",
+"Perdona, ¿hay una gasolinera por aquí?",
+"Perdona, ¿hay una gasolinera por aquí cerca?"
 ],
 "why": "Bestaan en aanwezigheid zeg je met *hay*; 'in de buurt' is *cerca* of *por aquí*. Spreek een onbekende met *perdone* aan."
 },
@@ -50950,7 +51285,9 @@
 "Toma la segunda calle a la izquierda.",
 "Tome la segunda calle a la izquierda.",
 "Coge la segunda calle a la izquierda.",
-"Coja la segunda calle a la izquierda."
+"Coja la segunda calle a la izquierda.",
+"Gira por la segunda calle a la izquierda.",
+"Gire por la segunda calle a la izquierda."
 ],
 "why": "Je kunt *tomar*/*coger* gebruiken, bij *tú* of *usted*; 'links' is *a la izquierda*, met voorzetsel en lidwoord."
 }
@@ -51574,7 +51911,8 @@
 },
 {
 "a": [
-"la planta"
+"la planta",
+"el piso"
 ],
 "why": "*Planta* is vrouwelijk en betekent verdieping in een gebouw. *Piso* kan ook, maar de eerste keus in het hotel is *planta*.",
 "fout": {
@@ -51612,7 +51950,8 @@
 },
 {
 "a": [
-"la llave / la tarjeta"
+"la llave / la tarjeta",
+"la llave / la tarjeta de la habitación"
 ],
 "why": "*Llave* en *tarjeta* zijn allebei vrouwelijk, dus *la* ervoor. *Llave* wordt met *ll* geschreven.",
 "fout": {
@@ -51621,7 +51960,8 @@
 },
 {
 "a": [
-"la contraseña"
+"la contraseña",
+"la clave"
 ],
 "why": "*Contraseña* is vrouwelijk en bevat een ñ: *la contraseña*. Letterlijk: tegen-teken.",
 "fout": {
@@ -51771,7 +52111,8 @@
 },
 {
 "a": [
-"¿A qué hora es el desayuno?"
+"¿A qué hora es el desayuno?",
+"¿A qué hora se sirve el desayuno?"
 ],
 "why": "Een tijdstip van een gebeurtenis geef je met *ser*: *¿a qué hora es el desayuno?* Het voorzetsel *a* hoort bij 'hoe laat'.",
 "fout": {
@@ -51782,7 +52123,9 @@
 {
 "a": [
 "¿A qué hora hay que dejar la habitación?",
-"¿A qué hora tengo que dejar la habitación?"
+"¿A qué hora tengo que dejar la habitación?",
+"¿A qué hora tengo que hacer el check-out?",
+"¿A qué hora hay que hacer el check-out?"
 ],
 "why": "*Hay que* of *tengo que* + infinitief drukt een verplichting uit. *Dejar la habitación* is uitchecken en *a qué hora* is 'hoe laat'.",
 "fout": {
@@ -51804,7 +52147,8 @@
 "a": [
 "Quiero una habitación individual para dos noches.",
 "Quisiera una habitación individual para dos noches.",
-"Quería una habitación individual para dos noches."
+"Quería una habitación individual para dos noches.",
+"Me gustaría una habitación individual para dos noches."
 ],
 "why": "*Habitación* is vrouwelijk, dus *una habitación individual*. *Quiero* of het beleefdere *quisiera* drukt een wens uit; de periode is *para dos noches*.",
 "fout": {
@@ -52778,7 +53122,8 @@
 "why": "*Ella* + wederkerend *se*, en de stam verandert o → ue: *se prueba*.",
 "fout": {
 "se proba": "Bij *probarse* verandert de stam o → ue: *prueba*, niet *proba*.",
-"me prueba": "Bij *ella* hoort *se*, niet *me*."
+"me prueba": "Bij *ella* hoort *se*, niet *me*.",
+"prueba": "Vergeet het wederkerend voornaamwoord niet: bij *probarse* hoort *se prueba*."
 }
 },
 {
@@ -52788,7 +53133,8 @@
 "why": "Bij *yo* hoort *me*, en de stam verandert o → ue: *me pruebo*.",
 "fout": {
 "me probo": "Bij *probarse* verandert de stam o → ue: *pruebo*.",
-"te pruebo": "*Te* hoort bij tú; bij *yo* is het *me*."
+"te pruebo": "*Te* hoort bij tú; bij *yo* is het *me*.",
+"pruebo": "Vergeet het wederkerend voornaamwoord niet: bij *probarse* hoort *me pruebo*."
 }
 },
 {
@@ -52894,7 +53240,10 @@
 },
 {
 "a": [
-"el bañador"
+"el bañador",
+"el traje de baño",
+"el bañador, el traje de baño",
+"el bañador / el traje de baño"
 ],
 "why": "*El bañador* is zowel zwembroek als badpak; het woord komt van *bañarse* (zwemmen, baden).",
 "fout": {
@@ -52913,7 +53262,8 @@
 },
 {
 "a": [
-"de algodón · de lana · de cuero"
+"de algodón · de lana · de cuero",
+"de algodón · de lana · de piel"
 ],
 "why": "Een materiaal geef je aan met *de* + materiaal: *de algodón* (katoen), *de lana* (wol), *de cuero* (leer).",
 "fout": {
@@ -52967,7 +53317,8 @@
 },
 {
 "a": [
-"en efectivo"
+"en efectivo",
+"al contado"
 ],
 "why": "Contant betalen is de vaste uitdrukking *en efectivo*, met *en*."
 },
@@ -52984,7 +53335,9 @@
 "a": [
 "el recibo",
 "el tique",
-"el recibo / el tique"
+"el recibo / el tique",
+"el ticket",
+"el tíquet"
 ],
 "why": "Voor de kassabon gebruik je *el recibo* of *el tique*; beide woorden zijn mannelijk.",
 "fout": {
@@ -53049,7 +53402,9 @@
 },
 {
 "a": [
-"Pago en efectivo."
+"Pago en efectivo.",
+"Pago al contado.",
+"Voy a pagar en efectivo."
 ],
 "why": "Contant is *en efectivo*; *pagar* is regelmatig en krijgt bij *yo* -o: *pago*.",
 "fout": {
@@ -53069,7 +53424,9 @@
 {
 "a": [
 "¿Dónde está el cajero?",
-"¿Dónde está el cajero automático?"
+"¿Dónde está el cajero automático?",
+"¿Dónde hay un cajero?",
+"¿Dónde hay un cajero automático?"
 ],
 "why": "Voor de plaats van iets gebruik je *estar*: *¿Dónde está …?*. De geldautomaat is *el cajero*.",
 "fout": {
@@ -53079,7 +53436,9 @@
 {
 "a": [
 "¿Cuánto cuesta el abrigo?",
-"¿Cuánto cuesta la chaqueta?"
+"¿Cuánto cuesta la chaqueta?",
+"¿Cuánto vale el abrigo?",
+"¿Cuánto vale la chaqueta?"
 ],
 "why": "Een prijs vraag je met *¿Cuánto cuesta …?*; één jas is enkelvoud, dus *cuesta*.",
 "fout": {
@@ -53089,7 +53448,8 @@
 },
 {
 "a": [
-"Busco un bolso negro."
+"Busco un bolso negro.",
+"Estoy buscando un bolso negro."
 ],
 "why": "Een kleur staat ná het zelfstandig naamwoord en komt overeen: *un bolso negro*. *Buscar* heeft geen voorzetsel nodig.",
 "fout": {
@@ -53102,7 +53462,11 @@
 "¿Me da el tique, por favor?",
 "¿Me puede dar el recibo, por favor?",
 "¿Me da el recibo, por favor?",
-"¿Me puede dar el tique, por favor?"
+"¿Me puede dar el tique, por favor?",
+"¿Me da el ticket, por favor?",
+"¿Puede darme el tique, por favor?",
+"¿Puede darme el recibo, por favor?",
+"¿Me puede dar el ticket, por favor?"
 ],
 "why": "Beleefd vraag je met *¿Me da …?* of *¿Me puede dar …?*; kassabon is *el tique* of *el recibo*, mannelijk.",
 "fout": {
@@ -54313,7 +54677,9 @@
 "Me han robado la cartera. Quiero poner una denuncia.",
 "Me han robado el monedero. Quiero poner una denuncia.",
 "Me han robado la cartera. Quiero denunciarlo.",
-"Me han robado la cartera y quiero poner una denuncia."
+"Me han robado la cartera y quiero poner una denuncia.",
+"Me han robado la cartera. Quiero hacer una denuncia.",
+"Me han robado el monedero. Quiero hacer una denuncia."
 ],
 "why": "Twee punten: *me han robado* (onbekende daders, derde persoon meervoud) en *poner una denuncia* voor aangifte doen."
 },
@@ -54333,7 +54699,8 @@
 "Tiene que rellenar este formulario y firmar aquí.",
 "Usted tiene que rellenar este formulario y firmar aquí.",
 "Rellene este formulario y firme aquí.",
-"Tiene que rellenar este impreso y firmar aquí."
+"Tiene que rellenar este impreso y firmar aquí.",
+"Debe rellenar este formulario y firmar aquí."
 ],
 "why": "Twee mogelijkheden: *tener que* + infinitief, of de beleefde gebiedende wijs (*rellene*, *firme*). *Formulario* of *impreso* kan allebei."
 },
@@ -54341,7 +54708,8 @@
 "a": [
 "¿Cuánta comisión cobra el banco?",
 "¿Cuánto cobra el banco de comisión?",
-"¿Cuánto es la comisión?"
+"¿Cuánto es la comisión?",
+"¿Qué comisión cobra el banco?"
 ],
 "why": "*Comisión* is vrouwelijk, dus *cuánta*; een bank 'rekent' kosten met *cobrar*.",
 "fout": {
@@ -54376,7 +54744,12 @@
 "¿Hay comisión por la transferencia?",
 "¿Cobran comisión por hacer una transferencia?",
 "¿Cobran comisión por las transferencias?",
-"¿Tiene comisión la transferencia?"
+"¿Tiene comisión la transferencia?",
+"¿Hay alguna comisión por hacer una transferencia?",
+"¿Hay comisión por hacer una transferencia?",
+"¿Hay comisión por una transferencia?",
+"¿Hay alguna comisión por la transferencia?",
+"¿Tiene comisión hacer una transferencia?"
 ],
 "why": "Je spreekt de medewerker met *usted* aan. Noem *comisión* en *transferencia*, en vraag met *¿hay…?* of met *cobrar*."
 },
@@ -55341,7 +55714,7 @@
 "num",
 [
 "het haar",
-"het oor / het gehoor, het binnenoor",
+"het (uitwendige) oor / het gehoor, het binnenoor",
 "de vinger, de teen",
 "de knie",
 "de enkel",
@@ -55360,7 +55733,8 @@
 [
 {
 "a": [
-"el pelo"
+"el pelo",
+"el cabello"
 ],
 "why": "*Pelo* is mannelijk: *el pelo*. Net als 'het haar' is het enkelvoud voor al je haar samen: *tengo el pelo largo*.",
 "fout": {
@@ -55369,13 +55743,17 @@
 },
 {
 "a": [
-"la oreja / el oído"
+"la oreja / el oído",
+"la oreja, el oído",
+"la oreja y el oído"
 ],
 "why": "Het zichtbare, uitwendige oor is *la oreja* (vrouwelijk); het gehoor of binnenoor is *el oído* (mannelijk). Het Nederlands heeft één woord, het Spaans twee."
 },
 {
 "a": [
-"el dedo"
+"el dedo",
+"el dedo / el dedo del pie",
+"el dedo, el dedo del pie"
 ],
 "why": "*Dedo* is mannelijk en geldt voor zowel vinger als teen: *el dedo* (voor de teen ook *el dedo del pie*).",
 "fout": {
@@ -55411,7 +55789,8 @@
 },
 {
 "a": [
-"el medicamento"
+"el medicamento",
+"la medicina"
 ],
 "why": "*Medicamento* eindigt op -mento en is mannelijk: *el medicamento*.",
 "fout": {
@@ -55509,7 +55888,9 @@
 "a": [
 "¿Tengo que pedir cita?",
 "¿Tengo que pedir hora?",
-"¿Hay que pedir cita?"
+"¿Hay que pedir cita?",
+"¿Tengo que pedir una cita?",
+"¿Debo pedir cita?"
 ],
 "why": "*Pedir cita* is een afspraak maken (bij de dokter); *tengo que* + onbepaalde wijs drukt 'ik moet' uit. Let op: niet *hacer una cita*."
 },
@@ -55527,7 +55908,9 @@
 {
 "a": [
 "Me duele la garganta desde hace tres días.",
-"Tengo dolor de garganta desde hace tres días."
+"Tengo dolor de garganta desde hace tres días.",
+"Hace tres días que me duele la garganta.",
+"Llevo tres días con dolor de garganta."
 ],
 "why": "Een tijdsduur die nog doorloopt, geef je met *desde hace* + de tegenwoordige tijd: *me duele ... desde hace tres días*. Niet het perfecto of *durante*.",
 "fout": {
@@ -56361,7 +56744,9 @@
 },
 {
 "a": [
-"Está nublado."
+"Está nublado.",
+"El cielo está nublado.",
+"Está nuboso."
 ],
 "why": "*Nublado* is een bijvoeglijk naamwoord, dus *estar*: *está nublado*.",
 "fout": {
@@ -56394,7 +56779,10 @@
 "a": [
 "Estamos a 25 grados.",
 "Hace 25 grados.",
-"Hay 25 grados."
+"Hay 25 grados.",
+"Estamos a veinticinco grados.",
+"Hace veinticinco grados.",
+"Hay veinticinco grados."
 ],
 "why": "Temperatuur zeg je met *estar a* + graden (meestal *estamos a*) of met *hace* + graden; in de spreektaal hoor je ook *hay 25 grados*.",
 "fout": {
@@ -56425,7 +56813,9 @@
 {
 "a": [
 "Me gusta el otoño, pero no me gusta la lluvia.",
-"Me gusta el otoño, pero no la lluvia."
+"Me gusta el otoño, pero no la lluvia.",
+"Me encanta el otoño, pero no la lluvia.",
+"Me encanta el otoño, pero no me gusta la lluvia."
 ],
 "why": "*Gustar* werkt met het lidwoord (*el otoño*, *la lluvia*) en het voornaamwoord vooraan: *me gusta el otoño*.",
 "fout": {
@@ -57274,7 +57664,7 @@
 ],
 "why": "*Levantarse* is wederkerend en bij *yo* hoort *me* plus de uitgang *-o*: *me levanto*. Vergeet het voornaamwoord niet.",
 "fout": {
-"levanto": "Je vergat het wederkerende *me*: *levantarse* heeft altijd een voornaamwoord nodig.",
+"levanto": "Je vergat het wederkerende *me*: voor 'opstaan' heeft *levantarse* altijd een voornaamwoord nodig.",
 "me levantas": "*Levantas* is de tú-vorm; bij *yo* hoort *me levanto*."
 }
 },
@@ -57399,7 +57789,9 @@
 [
 {
 "a": [
-"el salón"
+"el salón",
+"la sala de estar",
+"el cuarto de estar"
 ],
 "why": "*Salón* is mannelijk, dus *el salón* (de woonkamer).",
 "fout": {
@@ -57435,7 +57827,9 @@
 },
 {
 "a": [
-"poner la lavadora"
+"poner la lavadora",
+"poner una lavadora",
+"hacer la colada"
 ],
 "why": "Een was draaien is in het Spaans *poner la lavadora*: je 'zet' de wasmachine aan. *Hacer* of *girar* gebruik je hier niet."
 },
@@ -57462,7 +57856,10 @@
 "enseguida",
 "en seguida"
 ],
-"why": "Zo meteen is *enseguida*. Het is een vast bijwoord en verandert niet. Los geschreven *en seguida* is ook correct."
+"why": "Zo meteen is *enseguida*. Het is een vast bijwoord en verandert niet. Los geschreven *en seguida* is ook correct.",
+"fout": {
+"ahora mismo": "*Ahora mismo* is 'nu meteen, op dit moment'; 'zo meteen' is *enseguida*."
+}
 },
 {
 "a": [
@@ -57535,7 +57932,8 @@
 },
 {
 "a": [
-"Mi hermana se acuesta a las once."
+"Mi hermana se acuesta a las once.",
+"Mi hermana se va a la cama a las once."
 ],
 "why": "*Acostarse* is wederkerend en heeft o → ue: *se acuesta*. Het uur is *a las once*.",
 "fout": {
@@ -57546,7 +57944,8 @@
 {
 "a": [
 "¿Puedes fregar los platos?",
-"¿Puedes lavar los platos?"
+"¿Puedes lavar los platos?",
+"¿Puedes fregar?"
 ],
 "why": "*Poder* + infinitief voor een verzoek: *¿puedes fregar los platos?*. 'De vaat doen' is *fregar los platos*, met lidwoord *los*.",
 "fout": {
@@ -57574,7 +57973,9 @@
 {
 "a": [
 "De vez en cuando como fuera.",
-"A veces como fuera."
+"A veces como fuera.",
+"De vez en cuando como fuera de casa.",
+"A veces como fuera de casa."
 ],
 "why": "*De vez en cuando* en *a veces* betekenen allebei af en toe. *Fuera* is buiten de deur (bijwoord), dus *como fuera*.",
 "fout": {
@@ -58912,12 +59313,14 @@
 ],
 "why": "Na *si* bij een onwaarschijnlijke of hypothetische voorwaarde volgt de imperfecto de subjuntivo: *fuera/fuese*, met condicional in de hoofdzin.",
 "fout": {
-"sería": "Na *si* staat nooit de condicional; die hoort in de hoofdzin (*lo alquilaría*)."
+"sería": "Na voorwaardelijk *si* staat nooit de condicional; die hoort in de hoofdzin (*lo alquilaría*)."
 }
 },
 {
 "a": [
-"envíe"
+"envíe",
+"envíes",
+"envíen"
 ],
 "why": "Na *necesito que* volgt de subjuntivo, omdat je iets van een ander vraagt: *me envíe*, met accent op de i.",
 "fout": {
@@ -58971,7 +59374,9 @@
 "Busco un piso amueblado de dos habitaciones cerca del centro.",
 "Busco un piso amueblado con dos habitaciones cerca del centro.",
 "Busco un apartamento amueblado con dos dormitorios cerca del centro.",
-"Busco un piso amueblado de dos dormitorios cerca del centro."
+"Busco un piso amueblado de dos dormitorios cerca del centro.",
+"Busco un piso amueblado con dos dormitorios, cerca del centro.",
+"Estoy buscando un piso amueblado con dos habitaciones, cerca del centro."
 ],
 "why": "Let op: *buscar* zonder *a* bij zaken, *de dos habitaciones* of *con dos habitaciones*, en *cerca del centro* (de + el = del).",
 "fout": {
@@ -58983,7 +59388,8 @@
 "¿Están incluidos los gastos en el alquiler?",
 "¿El alquiler incluye los gastos?",
 "¿Los gastos están incluidos en el alquiler?",
-"¿Están los gastos incluidos en el alquiler?"
+"¿Están los gastos incluidos en el alquiler?",
+"¿El alquiler incluye gastos?"
 ],
 "why": "*Los gastos* is meervoud, dus *incluidos* en *están*; of gebruik het actieve *el alquiler incluye los gastos*.",
 "fout": {
@@ -59008,7 +59414,11 @@
 "No tengo agua caliente. ¿Podría arreglarlo lo antes posible?",
 "No tenemos agua caliente. ¿Puede arreglarlo lo antes posible?",
 "No hay agua caliente. ¿Puede arreglarlo lo más pronto posible?",
-"No hay agua caliente. ¿Podría arreglarlo lo más pronto posible?"
+"No hay agua caliente. ¿Podría arreglarlo lo más pronto posible?",
+"No hay agua caliente. ¿Puede repararlo lo antes posible?",
+"No hay agua caliente. ¿Puede arreglarlo cuanto antes?",
+"No hay agua caliente. ¿Lo puede arreglar lo antes posible?",
+"No hay agua caliente. ¿Podría arreglarlo cuanto antes?"
 ],
 "why": "Je meldt *no hay agua caliente* (*agua* krijgt *el* maar is vrouwelijk) en vraagt met *puede* of beleefder *podría*; *arreglarlo* krijgt *lo* voor 'het'. Ook goed: *lo más pronto posible*.",
 "fout": {
@@ -59033,7 +59443,9 @@
 "El mes que viene nos mudamos a una casa más grande.",
 "Nos mudamos el mes que viene a una casa más grande.",
 "El próximo mes nos mudamos a una casa más grande.",
-"Nos mudamos a una casa más grande el mes que viene."
+"Nos mudamos a una casa más grande el mes que viene.",
+"Nos vamos a mudar a una casa más grande el mes que viene.",
+"Nos mudamos a una casa más grande el próximo mes."
 ],
 "why": "*Mudarse a* + bestemming, *el mes que viene* voor volgende maand; de tegenwoordige tijd drukt de nabije toekomst uit.",
 "fout": {
@@ -59070,7 +59482,10 @@
 "¿Se permiten mascotas?",
 "¿Puedo tener mascotas en el piso?",
 "¿Puedo tener una mascota?",
-"¿Aceptan mascotas?"
+"¿Aceptan mascotas?",
+"¿Están permitidas las mascotas?",
+"¿Se admiten animales?",
+"¿Puedo tener mascotas?"
 ],
 "why": "Met onpersoonlijk *se* vraag je naar regels: *se admiten mascotas*; *mascotas* is meervoud, dus *admiten*.",
 "fout": {
@@ -59760,7 +60175,7 @@
 "why": "Een onwaarschijnlijke voorwaarde (met *viajaría* in de hoofdzin): *si* + imperfecto de subjuntivo, dus *tuviera*.",
 "fout": {
 "tengo": "Met *viajaría* in de hoofdzin hoort bij *si* de imperfecto de subjuntivo, niet het presente.",
-"tendré": "Na *si* gebruik je nooit het futuro; hier past *tuviera*."
+"tendré": "Na *si* in een voorwaarde gebruik je nooit het futuro; hier past *tuviera*."
 }
 }
 ]
@@ -59848,7 +60263,8 @@
 {
 "a": [
 "salir de tapas",
-"ir de tapas"
+"ir de tapas",
+"tapear"
 ],
 "why": "Een vaste uitdrukking: *salir de tapas* of *ir de tapas* (tapas gaan eten). Je gebruikt *de*, niet *a* of *para*.",
 "fout": {
@@ -59919,18 +60335,19 @@
 ],
 "why": "Een reële voorwaarde (kan echt gebeuren): *si* + presente, dus *hace*. Na *si* komt nooit een futuro.",
 "fout": {
-"hará": "Na *si* gebruik je nooit het futuro: *si hace*.",
+"hará": "Na *si* in een voorwaarde gebruik je nooit het futuro: *si hace*.",
 "haga": "Een reële voorwaarde gebruikt na *si* de indicativo, niet de subjuntivo."
 }
 },
 {
 "a": [
-"tuviera"
+"tuviera",
+"tuviese"
 ],
 "why": "Een onwaarschijnlijke voorwaarde (de hoofdzin heeft *iría*): *si* + imperfecto de subjuntivo, dus *tuviera*.",
 "fout": {
 "tengo": "Met *iría* in de hoofdzin hoort bij *si* de imperfecto de subjuntivo, niet het presente.",
-"tendría": "Na *si* gebruik je nooit de condicional; die hoort in de hoofdzin."
+"tendría": "Na voorwaardelijk *si* gebruik je nooit de condicional; die hoort in de hoofdzin."
 }
 },
 {
@@ -59983,7 +60400,8 @@
 {
 "a": [
 "¿Te apetece ir al concierto el sábado?",
-"¿Te apetece ir a un concierto el sábado?"
+"¿Te apetece ir a un concierto el sábado?",
+"¿Te apetece ir el sábado al concierto?"
 ],
 "why": "Twee punten: *apetecer* werkt als *gustar* (*¿te apetece ir…?*) en 'naar het concert' is *al concierto* (*a* + *el* = *al*). Dagen krijgen *el*: *el sábado*."
 },
@@ -59995,7 +60413,8 @@
 },
 {
 "a": [
-"¿Puedo hablar con Marta?"
+"¿Puedo hablar con Marta?",
+"¿Podría hablar con Marta?"
 ],
 "why": "Aan de telefoon: *¿Puedo hablar con Marta?* Let op het voorzetsel *con* bij *hablar* en dat 'kan ik' hier *puedo* is."
 },
@@ -60003,14 +60422,17 @@
 "a": [
 "Si tuviera más tiempo, iría a nadar más a menudo.",
 "Si tuviera más tiempo, nadaría más a menudo.",
-"Si tuviera más tiempo, nadaría más."
+"Si tuviera más tiempo, nadaría más.",
+"Si tuviera más tiempo, iría a nadar más.",
+"Si tuviese más tiempo, iría a nadar más a menudo."
 ],
 "why": "Een onwaarschijnlijke voorwaarde: *si* + imperfecto de subjuntivo (*tuviera*) en de condicional (*iría/nadaría*). 'Vaker' is *más a menudo*."
 },
 {
 "a": [
 "Lo siento, no puedo; es que tengo que trabajar.",
-"Lo siento, no puedo, tengo que trabajar."
+"Lo siento, no puedo, tengo que trabajar.",
+"Perdona, no puedo; tengo que trabajar."
 ],
 "why": "Een beleefde afwijzing: *lo siento, no puedo*, met een excuus met *es que* of *tengo que* + infinitief. 'Moeten' is *tener que*."
 },
@@ -60588,7 +61010,8 @@
 [
 {
 "a": [
-"la tirada larga"
+"la tirada larga",
+"el rodaje largo"
 ],
 "why": "Dit is de vaste Spaanse term voor de lange duurloop. *Tirada* is vrouwelijk: *la tirada larga*.",
 "fout": {
@@ -60606,7 +61029,8 @@
 },
 {
 "a": [
-"la meta"
+"la meta",
+"la línea de meta"
 ],
 "why": "De finish is *la meta*, vrouwelijk; je zegt *cruzar la meta*.",
 "fout": {
@@ -60630,7 +61054,9 @@
 "batir mi marca",
 "mejorar mi marca (personal)",
 "mejorar mi marca personal",
-"mejorar mi marca"
+"mejorar mi marca",
+"batir mi récord personal",
+"mejorar mi mejor marca"
 ],
 "why": "Een record of PR verbeter je met *batir*; *la marca* is de besttijd of het record. Ook goed: *mejorar mi marca (personal)*.",
 "fout": {
@@ -60649,7 +61075,8 @@
 },
 {
 "a": [
-"el avituallamiento"
+"el avituallamiento",
+"el puesto de avituallamiento"
 ],
 "why": "De post met drinken en eten onderweg heet *el avituallamiento*; woorden op -miento zijn mannelijk.",
 "fout": {
@@ -60757,7 +61184,8 @@
 },
 {
 "a": [
-"tuviera / correría"
+"tuviera / correría",
+"tuviese / correría"
 ],
 "why": "Een denkbeeldige voorwaarde: *si* + imperfecto de subjuntivo (*tuviera*), en in de hoofdzin het condicional (*correría*).",
 "fout": {
@@ -60814,7 +61242,10 @@
 {
 "a": [
 "Llevo tres meses entrenando para mi primera media maratón.",
-"Llevo tres meses preparando mi primera media maratón."
+"Llevo tres meses preparando mi primera media maratón.",
+"Hace tres meses que entreno para mi primera media maratón.",
+"Llevo tres meses entrenándome para mi primera media maratón.",
+"Llevo tres meses entrenando para mi primer medio maratón."
 ],
 "why": "*Llevar* + tijd + gerundio in het presente voor iets dat nog doorloopt; 'voor' is hier *para* (doel). Een letterlijke vertaling met *entreno tres meses* mist die constructie.",
 "fout": {
@@ -60824,7 +61255,8 @@
 {
 "a": [
 "Ayer tenía agujetas en las piernas.",
-"Ayer tenía agujetas."
+"Ayer tenía agujetas.",
+"Ayer tuve agujetas en las piernas."
 ],
 "why": "Een toestand in het verleden: imperfecto *tenía*. *Agujetas* is meervoud, en bij lichaamsdelen gebruik je het lidwoord: *en las piernas*."
 },
@@ -60833,7 +61265,9 @@
 "Cuando crucé la meta, estaba muy contento.",
 "Cuando crucé la meta, estaba muy contenta.",
 "Cuando crucé la meta, me puse muy contento.",
-"Cuando crucé la meta, me puse muy contenta."
+"Cuando crucé la meta, me puse muy contenta.",
+"Cuando llegué a la meta, estaba muy contento.",
+"Cuando llegué a la meta, estaba muy contenta."
 ],
 "why": "De gebeurtenis (over de finish komen) is indefinido: *crucé*; het gevoel is een toestand: imperfecto, met *estar*: *estaba contento*. Ook goed: *me puse muy contento* (blij worden op dat moment).",
 "fout": {
@@ -60854,7 +61288,10 @@
 {
 "a": [
 "Ojalá bata mi marca personal.",
-"Ojalá bata mi marca."
+"Ojalá bata mi marca.",
+"Ojalá mejore mi marca personal.",
+"Ojalá mejore mi marca.",
+"Espero mejorar mi marca personal."
 ],
 "why": "*Ojalá* + presente de subjuntivo; *batir* wordt *bata*, en *mi marca (personal)* is je PR.",
 "fout": {
@@ -61262,7 +61699,7 @@
 "why": "De vaste wens rond Kerst en oud en nieuw is *¡Felices fiestas!*: *felices* is meervoud en de wens gaat over alle feestdagen samen.",
 "fout": {
 "fiesta": "*Felices* is meervoud, dus het zelfstandig naamwoord ook: *fiestas*.",
-"festivos": "*Los festivos* zijn officiële vrije dagen in de agenda; de vaste kerstwens is altijd *¡Felices fiestas!*"
+"festivos": "*Los festivos* zijn officiële vrije dagen in de agenda; de vaste kerstwens is *¡Felices fiestas!*"
 }
 }
 ]
@@ -61297,7 +61734,9 @@
 "¡Enhorabuena!",
 "¡Enhorabuena por el nuevo trabajo!",
 "¡Felicidades!",
-"¡Felicidades por el nuevo trabajo!"
+"¡Felicidades por el nuevo trabajo!",
+"¡Enhorabuena por tu nuevo trabajo!",
+"¡Felicidades por tu nuevo trabajo!"
 ],
 "why": "Een nieuwe baan is goed nieuws of een prestatie: *enhorabuena* of *felicidades*.",
 "fout": {
@@ -61308,7 +61747,9 @@
 {
 "a": [
 "¡Que te mejores!",
-"¡Que te recuperes pronto!"
+"¡Que te recuperes pronto!",
+"¡Que te mejores pronto!",
+"¡Mejórate!"
 ],
 "why": "Bij ziekte: *que* + subjuntivo, dus *¡Que te mejores!* of *¡Que te recuperes pronto!*",
 "fout": {
@@ -61331,7 +61772,8 @@
 "a": [
 "¡Mucha suerte con el examen!",
 "¡Mucha suerte en el examen!",
-"¡Mucha suerte!"
+"¡Mucha suerte!",
+"¡Suerte!"
 ],
 "why": "Voor succes zeg je *mucha suerte*, eventueel met *con el examen*.",
 "fout": {
@@ -61341,7 +61783,8 @@
 {
 "a": [
 "¡Buen viaje!",
-"¡Feliz viaje!"
+"¡Feliz viaje!",
+"¡Que tengas buen viaje!"
 ],
 "why": "Een vaste wens bij vertrek; *buen* is *bueno* verkort voor een mannelijk zelfstandig naamwoord. Ook goed: *¡Feliz viaje!*",
 "fout": {
@@ -61520,7 +61963,8 @@
 "a": [
 "¡Que te mejores! Espero que te recuperes pronto.",
 "¡Que te mejores! Espero que estés mejor pronto.",
-"¡Que te mejores! Espero que te mejores pronto."
+"¡Que te mejores! Espero que te mejores pronto.",
+"¡Que te mejores! Espero que te pongas bien pronto."
 ],
 "why": "Beterschap met *que* + subjuntivo (*que te mejores*), en na *espero que* weer de subjuntivo: *te recuperes*.",
 "fout": {
@@ -61539,7 +61983,10 @@
 },
 {
 "a": [
-"Mi más sentido pésame."
+"Mi más sentido pésame.",
+"Te acompaño en el sentimiento.",
+"Le acompaño en el sentimiento.",
+"Mi sentido pésame."
 ],
 "why": "Dit is de vaste formele condoleance: *mi más sentido pésame*."
 },
@@ -62319,7 +62766,10 @@
 "a": [
 "el jefe / la jefa",
 "el jefe",
-"la jefa"
+"la jefa",
+"el responsable",
+"el jefe, el responsable",
+"el superior"
 ],
 "why": "Voor een man *el jefe*, voor een vrouw *la jefa*.",
 "fout": {
@@ -62328,7 +62778,8 @@
 },
 {
 "a": [
-"el móvil"
+"el móvil",
+"el teléfono móvil"
 ],
 "why": "In Spanje heet een mobiele telefoon *el móvil*; *el celular* hoor je in Latijns-Amerika.",
 "fout": {
@@ -62337,7 +62788,9 @@
 },
 {
 "a": [
-"la tienda online"
+"la tienda online",
+"la tienda en línea",
+"la tienda virtual"
 ],
 "why": "Een webwinkel is *la tienda online*; *tienda* is vrouwelijk.",
 "fout": {
@@ -62346,7 +62799,9 @@
 },
 {
 "a": [
-"estar en paro"
+"estar en paro",
+"estar en el paro",
+"estar parado/a"
 ],
 "why": "Werkloos zijn is een toestand, dus *estar*, met vaste uitdrukking *en paro*.",
 "fout": {
@@ -62367,7 +62822,9 @@
 },
 {
 "a": [
-"Trabajo a tiempo parcial."
+"Trabajo a tiempo parcial.",
+"Trabajo media jornada.",
+"Trabajo a media jornada."
 ],
 "why": "*A tiempo parcial* = deeltijd (*a tiempo completo* = voltijd); *trabajo* is de yo-vorm.",
 "fout": {
@@ -62377,7 +62834,9 @@
 {
 "a": [
 "El cliente tiene una reclamación.",
-"El cliente ha puesto una reclamación."
+"El cliente ha puesto una reclamación.",
+"El cliente tiene una queja.",
+"El cliente ha puesto una queja."
 ],
 "why": "Een klacht is *una reclamación* (vrouwelijk); de klant *tiene* een klacht of *ha puesto* (heeft ingediend) een klacht.",
 "fout": {
@@ -62387,7 +62846,9 @@
 {
 "a": [
 "Mi compañero está de baja.",
-"Mi compañera está de baja."
+"Mi compañera está de baja.",
+"Mi compañero está enfermo en casa.",
+"Mi compañera está enferma en casa."
 ],
 "why": "Ziek thuis is *estar de baja* (met *de*); *compañero/a* is collega.",
 "fout": {
@@ -62998,7 +63459,10 @@
 },
 {
 "a": [
-"No se puede meter en el lavavajillas."
+"No se puede meter en el lavavajillas.",
+"No se puede poner en el lavavajillas.",
+"No puede ir al lavavajillas.",
+"No puede ir en el lavavajillas."
 ],
 "why": "*Se puede* + infinitief is het Spaanse 'het kan'. 'Erin doen' is *meter en*. *Lavavajillas* is mannelijk, dus *el*.",
 "fout": {
@@ -63684,7 +64148,8 @@
 [
 {
 "a": [
-"Creo que hay un error en la cuenta."
+"Creo que hay un error en la cuenta.",
+"Creo que hay un error en la factura."
 ],
 "why": "*Hay* + *un error* voor 'er zit een fout'; *creo que* leidt de mening in. De rekening is *la cuenta*.",
 "fout": {
@@ -63715,7 +64180,9 @@
 "a": [
 "Mi pedido todavía no ha llegado.",
 "Mi pedido no ha llegado todavía.",
-"Mi pedido aún no ha llegado."
+"Mi pedido aún no ha llegado.",
+"Todavía no ha llegado mi pedido.",
+"Aún no ha llegado mi pedido."
 ],
 "why": "*Todavía no* + perfecto geeft aan dat iets nog niet is gebeurd. *Pedido* is mannelijk, dus *mi pedido ... ha llegado*.",
 "fout": {
@@ -63736,7 +64203,8 @@
 {
 "a": [
 "¿Me puede devolver el dinero?",
-"¿Puede devolverme el dinero?"
+"¿Puede devolverme el dinero?",
+"¿Puede devolver el dinero?"
 ],
 "why": "Een beleefd verzoek is *¿me puede devolver ...?* of *¿puede devolverme ...?*. *Devolver el dinero* is het geld terugbetalen.",
 "fout": {
@@ -63760,7 +64228,9 @@
 "Me gustaría hablar con el responsable.",
 "Quería hablar con el responsable.",
 "Quería hablar con la responsable.",
-"Me gustaría hablar con la responsable."
+"Me gustaría hablar con la responsable.",
+"Quiero hablar con el responsable.",
+"Quisiera hablar con la responsable."
 ],
 "why": "Een beleefd verzoek om te spreken met *quisiera*, *me gustaría* of *quería* + infinitief. *Con el responsable* is de bepaling bij *hablar*.",
 "fout": {
@@ -64185,7 +64655,7 @@
 "descargo",
 "descargando"
 ],
-"why": "Na *voy a* volgt altijd een infinitief: *voy a descargar* ('ik ga downloaden').",
+"why": "Na *voy a* in de betekenis 'ik ga (doen)' volgt een infinitief: *voy a descargar* ('ik ga downloaden').",
 "fout": {
 "descargo": "Na *voy a* staat een infinitief, geen persoonsvorm.",
 "descargando": "*Voy a descargando* bestaat niet; na *voy a* volgt de infinitief."
@@ -64362,7 +64832,8 @@
 {
 "a": [
 "subir una foto",
-"colgar una foto"
+"colgar una foto",
+"publicar una foto"
 ],
 "why": "'Plaatsen/uploaden' is *subir* (letterlijk 'omhoog brengen') of *colgar*; *foto* is vrouwelijk: *una foto*.",
 "fout": {
@@ -64373,7 +64844,9 @@
 {
 "a": [
 "mandar un wasap",
-"enviar un wasap"
+"enviar un wasap",
+"mandar un WhatsApp",
+"enviar un WhatsApp"
 ],
 "why": "'Een appje sturen' is *mandar un wasap* (of *enviar*); *wasap* is mannelijk.",
 "fout": {
@@ -64436,7 +64909,8 @@
 },
 {
 "a": [
-"¿Tienes un cargador?"
+"¿Tienes un cargador?",
+"¿Tienes cargador?"
 ],
 "why": "*Un cargador* is mannelijk; je vraagt het met *tienes* (tú) en een vraagteken.",
 "fout": {
@@ -64835,7 +65309,7 @@
 "repito",
 "repetido"
 ],
-"why": "Na *poder* volgt altijd een infinitief: *¿Puede repetir …?*",
+"why": "Na *poder* ('kunnen') volgt een infinitief: *¿Puede repetir …?*",
 "fout": {
 "repito": "Na *puede* staat de infinitief, niet een vervoegde vorm.",
 "repetido": "*Repetido* is het deelwoord; na *poder* gebruik je de infinitief."
@@ -64946,7 +65420,8 @@
 {
 "a": [
 "da",
-"pone"
+"pone",
+"manda"
 ],
 "why": "*Dar deberes* of *poner deberes*: derde persoon enkelvoud (*mi profesora*): *da* of *pone*. *Nos* is “ons”.",
 "fout": {
@@ -64986,7 +65461,8 @@
 [
 {
 "a": [
-"el instituto"
+"el instituto",
+"el instituto de secundaria"
 ],
 "why": "In Spanje is de middelbare school *el instituto*. *Instituto* is mannelijk.",
 "fout": {
@@ -65022,7 +65498,8 @@
 },
 {
 "a": [
-"el profesor / la profesora"
+"el profesor / la profesora",
+"el maestro / la maestra"
 ],
 "why": "*Profesor* is mannelijk, *profesora* vrouwelijk: *el profesor / la profesora*.",
 "fout": {
@@ -65044,7 +65521,11 @@
 {
 "a": [
 "Aprendo español desde hace un año.",
-"Estudio español desde hace un año."
+"Estudio español desde hace un año.",
+"Llevo un año estudiando español.",
+"Llevo un año aprendiendo español.",
+"Hace un año que estudio español.",
+"Hace un año que aprendo español."
 ],
 "why": "“Sinds een jaar” is *desde hace un año*, met het presente omdat het nog doorgaat.",
 "fout": {
@@ -65054,7 +65535,8 @@
 },
 {
 "a": [
-"¿Qué significa esta palabra?"
+"¿Qué significa esta palabra?",
+"¿Qué quiere decir esta palabra?"
 ],
 "why": "*Significar* = betekenen; *palabra* is vrouwelijk, dus *esta palabra*.",
 "fout": {
@@ -65077,7 +65559,9 @@
 "a": [
 "Me cuesta la pronunciación.",
 "Me resulta difícil la pronunciación.",
-"La pronunciación me cuesta."
+"La pronunciación me cuesta.",
+"La pronunciación me parece difícil.",
+"La pronunciación me resulta difícil."
 ],
 "why": "*Me cuesta* + zelfstandig naamwoord: *la pronunciación* is enkelvoud, dus *cuesta*.",
 "fout": {
@@ -65583,9 +66067,11 @@
 {
 "a": [
 "he encontrado / he llegado",
-"encontré / llegué"
+"encontré / llegué",
+"encontraba / he llegado",
+"encontraba / llegué"
 ],
-"why": "*Esta mañana* hoort bij vandaag, een periode die nog niet voorbij is; in Spanje gebruik je dan het perfecto: *no he encontrado / he llegado*. Ook goed: *no encontré / llegué*; veel Spanjaarden gebruiken de indefinido als de ochtend voor hen al voorbij is."
+"why": "*Esta mañana* hoort bij vandaag, een periode die nog niet voorbij is; in Spanje gebruik je dan het perfecto: *no he encontrado / he llegado*. Ook goed: *no encontré / llegué* (de ochtend is voor jou al voorbij), of *no encontraba* als je de situatie beschrijft (ik was mijn sleutels kwijt)."
 },
 {
 "a": [
@@ -65625,7 +66111,8 @@
 [
 {
 "a": [
-"De repente empezó a llover."
+"De repente empezó a llover.",
+"De repente se puso a llover."
 ],
 "why": "*De repente* + een plotselinge gebeurtenis: indefinido, *empezó a llover*.",
 "fout": {
@@ -65635,7 +66122,9 @@
 {
 "a": [
 "Por suerte encontré mi cartera.",
-"Por suerte, encontré la cartera."
+"Por suerte, encontré la cartera.",
+"Afortunadamente encontré mi cartera.",
+"Menos mal que encontré mi cartera."
 ],
 "why": "*Por suerte* leidt een eenmalige gebeurtenis in: indefinido, *encontré*.",
 "fout": {
@@ -65654,7 +66143,9 @@
 },
 {
 "a": [
-"Al final llegamos tarde."
+"Al final llegamos tarde.",
+"Finalmente llegamos tarde.",
+"Al final llegamos demasiado tarde."
 ],
 "why": "*Al final* leidt een afgeronde gebeurtenis in: indefinido *llegamos*; *tarde* zonder *a*.",
 "fout": {
@@ -65665,7 +66156,20 @@
 "a": [
 "Al principio estaba nervioso, pero luego todo salió bien.",
 "Al principio estaba nervioso, pero luego todo fue bien.",
-"Al principio estaba nerviosa, pero luego todo salió bien."
+"Al principio estaba nerviosa, pero luego todo salió bien.",
+"Al principio estaba nervioso, pero después todo salió bien.",
+"Al principio estaba nervioso, pero después todo fue bien.",
+"Al principio estaba nerviosa, pero luego todo fue bien.",
+"Al principio estaba nerviosa, pero después todo salió bien.",
+"Al principio estaba nerviosa, pero después todo fue bien.",
+"Primero estaba nervioso, pero luego todo salió bien.",
+"Primero estaba nervioso, pero luego todo fue bien.",
+"Primero estaba nervioso, pero después todo salió bien.",
+"Primero estaba nervioso, pero después todo fue bien.",
+"Primero estaba nerviosa, pero luego todo salió bien.",
+"Primero estaba nerviosa, pero luego todo fue bien.",
+"Primero estaba nerviosa, pero después todo salió bien.",
+"Primero estaba nerviosa, pero después todo fue bien."
 ],
 "why": "Een gevoel in het verleden is imperfecto (*estaba nervioso*), de afloop (*luego todo salió bien*) indefinido; *nervioso* past bij het geslacht."
 }
@@ -66675,7 +67179,7 @@
 "a": [
 "pongan"
 ],
-"hint": "ponen → subjuntivo",
+"hint": "welke wijs na *me molesta que*?",
 "why": "*Me molesta que* + ander onderwerp (*mis vecinos*) vraagt de subjuntivo van *poner*: *pongan*.",
 "fout": {
 "ponen": "*Ponen* is aantonende wijs; na *me molesta que* hoort de subjuntivo: *pongan*.",
@@ -66902,7 +67406,9 @@
 {
 "a": [
 "Mi hermana tiene celos de mí.",
-"Mi hermana está celosa de mí."
+"Mi hermana está celosa de mí.",
+"Mi hermana me tiene envidia.",
+"Mi hermana tiene envidia de mí."
 ],
 "why": "Jaloezie: *tener celos de* of *estar celoso/a de*. Let op het voorzetsel *de* en *mí* met accent."
 },
@@ -66930,7 +67436,8 @@
 "Rompieron el mes pasado.",
 "Ellos rompieron el mes pasado.",
 "Se separaron el mes pasado.",
-"Lo dejaron el mes pasado."
+"Lo dejaron el mes pasado.",
+"Cortaron el mes pasado."
 ],
 "why": "Een afgesloten moment ('vorige maand') vraagt de indefinido: *rompieron el mes pasado*. *Lo dejaron* en *se separaron* kunnen ook."
 },
@@ -67549,7 +68056,9 @@
 [
 {
 "a": [
-"en mi opinión / para mí"
+"en mi opinión / para mí",
+"a mi juicio / para mí",
+"desde mi punto de vista / para mí"
 ],
 "why": "Twee vaste uitdrukkingen voor 'volgens mij': *en mi opinión* en *para mí*. Het voornaamwoord is na *para* *mí* (met accent), niet *yo*.",
 "fout": {
@@ -67569,7 +68078,8 @@
 },
 {
 "a": [
-"la ventaja / la desventaja"
+"la ventaja / la desventaja",
+"la ventaja / el inconveniente"
 ],
 "why": "*Ventaja* en *desventaja* eindigen op -a en zijn vrouwelijk: *la ventaja*, *la desventaja*.",
 "fout": {
@@ -67578,13 +68088,17 @@
 },
 {
 "a": [
-"por un lado … por otro lado"
+"por un lado … por otro lado",
+"por un lado … por otro",
+"por una parte … por otra parte",
+"por una parte … por otra"
 ],
 "why": "*Por un lado … por otro lado* is de vaste combinatie voor 'enerzijds … anderzijds'. Je gebruikt hem om twee kanten van een argument te noemen."
 },
 {
 "a": [
-"estar a favor / en contra (de)"
+"estar a favor / en contra (de)",
+"estar a favor (de) / estar en contra (de)"
 ],
 "why": "*Estar a favor de* en *estar en contra de* gebruiken *estar*, niet *ser*. Dit gaat over je standpunt, dus *estar*.",
 "fout": {
@@ -67619,7 +68133,10 @@
 },
 {
 "a": [
-"En mi opinión, es una buena idea."
+"En mi opinión, es una buena idea.",
+"Para mí, es una buena idea.",
+"A mi juicio, es una buena idea.",
+"Desde mi punto de vista, es una buena idea."
 ],
 "why": "Na *en mi opinión* zeg je gewoon wat je vindt, in de indicativo: *es una buena idea*. De subjuntivo hoort er niet bij.",
 "fout": {
@@ -68224,7 +68741,8 @@
 },
 {
 "a": [
-"quería"
+"quería",
+"quisiera"
 ],
 "why": "Een beleefd verzoek formuleer je met het imperfecto: *quería reservar*, zie {#condicional-zou}.",
 "fout": {
@@ -68243,7 +68761,8 @@
 },
 {
 "a": [
-"de"
+"de",
+"sobre"
 ],
 "why": "*Hablar de* = het hebben over; het voorzetsel is *de*.",
 "fout": {
@@ -68287,7 +68806,8 @@
 [
 {
 "a": [
-"Voy a hablar de mi familia porque es muy importante para mí."
+"Voy a hablar de mi familia porque es muy importante para mí.",
+"Voy a hablar sobre mi familia porque es muy importante para mí."
 ],
 "why": "Openingsformule: *voy a hablar de … porque …*; 'belangrijk voor mij' is *importante para mí*.",
 "fout": {
@@ -68299,7 +68819,8 @@
 "a": [
 "En la foto se ven dos personas que toman café.",
 "En la foto se ven dos personas tomando café.",
-"En la foto se ven dos personas que están tomando café."
+"En la foto se ven dos personas que están tomando café.",
+"En la foto se ven dos personas que beben café."
 ],
 "why": "*Se ven* staat in het meervoud omdat er twee personen zijn; 'die koffie drinken' is *que toman café* of een gerundio.",
 "fout": {
@@ -68309,7 +68830,11 @@
 {
 "a": [
 "Te recomiendo que vengas temprano.",
-"Te aconsejo que vengas temprano."
+"Te aconsejo que vengas temprano.",
+"Te recomiendo que vengas pronto.",
+"Te aconsejo que vengas pronto.",
+"Te recomiendo venir pronto.",
+"Te recomiendo venir temprano."
 ],
 "why": "*Recomendar que* + subjuntivo: *te recomiendo que vengas temprano*.",
 "fout": {
@@ -68683,7 +69208,7 @@
 "Waar of niet waar? En el menú hay vino.",
 "¿Qué pide Marta de segundo plato? a) tortilla de patatas b) pescado a la plancha c) pollo con patatas",
 "¿Qué bebe Pablo? a) agua b) vino c) cerveza",
-"Waar of niet waar? Pablo pide pescado.",
+"Waar of niet waar? Pablo pide pollo con patatas.",
 "Yo ___ sopa y tortilla. (quiero / quieres)"
 ]
 ],
@@ -68762,7 +69287,7 @@
 ],
 "why": "Pablo bestelt *sopa y tortilla de patatas*, geen vis.",
 "fout": {
-"waar": "Pablo bestelt soep en tortilla, geen vis."
+"waar": "Het *pollo con patatas* is voor Marta; Pablo bestelt soep en tortilla."
 }
 },
 {
@@ -70565,7 +71090,9 @@
 "a": [
 "las patatas",
 "a las patatas",
-"patatas"
+"patatas",
+"las patatas fritas",
+"a las patatas fritas"
 ],
 "why": "*Las* is een voornaamwoord voor een meervoud vrouwelijk woord. De zin ervoor gaat over de aardappels (*patatas*, vrouwelijk meervoud), dus *sácalas* is 'haal ze eruit'.",
 "hint": "Kijk naar de zin ervoor."
@@ -74019,7 +74546,7 @@
 "habría"
 ],
 "fout": {
-"habría": "Na *si* gebruik je nooit de condicional; die hoort in de hoofdzin (*estaríamos*), in de *si*-zin staat *hubiera*."
+"habría": "Na voorwaardelijk *si* gebruik je nooit de condicional; die hoort in de hoofdzin (*estaríamos*), in de *si*-zin staat *hubiera*."
 }
 },
 {
@@ -76090,7 +76617,7 @@
 "a": [
 "difícil"
 ],
-"why": "*Fácil* is makkelijk en *difícil* is moeilijk; het voorvoegsel *di-* wijst op het tegendeel. Beide zijn onveranderlijk in geslacht."
+"why": "*Fácil* is makkelijk en *difícil* is moeilijk (let op het accent op de tweede i). Beide zijn gelijk voor mannelijk en vrouwelijk. Het Spaanse voorvoegsel voor 'on-' is meestal *in-/im-* (*imposible*), niet *di-*."
 },
 {
 "a": [
@@ -76120,7 +76647,7 @@
 "a": [
 "fuerte"
 ],
-"why": "*Débil* (zwak) tegenover *fuerte* (sterk). Beide eindigen op -e en zijn gelijk voor mannelijk en vrouwelijk."
+"why": "*Débil* (zwak) tegenover *fuerte* (sterk). Beide zijn gelijk voor mannelijk en vrouwelijk: *débil* omdat het op een medeklinker eindigt, *fuerte* omdat het op -e eindigt."
 },
 {
 "a": [
@@ -76275,7 +76802,8 @@
 "a": [
 "La casa es grande pero vieja.",
 "La casa es grande, pero vieja.",
-"La casa es grande, pero es vieja."
+"La casa es grande, pero es vieja.",
+"La casa es grande pero antigua."
 ],
 "why": "Een eigenschap van het huis, dus *ser*. *Viejo* wordt bij *casa* vrouwelijk (*vieja*); *grande* blijft gelijk: *la casa es grande pero vieja*."
 },
@@ -77543,7 +78071,8 @@
 },
 {
 "a": [
-"¿Cuánto cuesta este pan?"
+"¿Cuánto cuesta este pan?",
+"¿Cuánto vale este pan?"
 ],
 "why": "*Costar* heeft o → ue: *cuesta* bij *este pan* (enkelvoud). “Hoeveel” is *cuánto*, met accent.",
 "fout": {
@@ -78845,9 +79374,11 @@
 },
 {
 "a": [
-"hago"
+"hago",
+"haré",
+"voy a hacer"
 ],
-"why": "'Een vraag stellen' is in het Spaans *hacer una pregunta*, niet letterlijk 'stellen'. *Hacer* is onregelmatig bij *yo*: *hago*.",
+"why": "'Een vraag stellen' is in het Spaans *hacer una pregunta*, niet letterlijk 'stellen'. *Hacer* is onregelmatig bij *yo*: *hago*. Omdat het om *mañana* gaat, kan ook *haré* of *voy a hacer*.",
 "fout": {
 "hacer": "Je moet het werkwoord vervoegen: bij *yo* is het *hago*."
 }
@@ -78864,11 +79395,12 @@
 },
 {
 "a": [
-"tuviera"
+"tuviera",
+"tuviese"
 ],
 "why": "Een irreële voorwaarde vraagt na *si* de imperfecto de subjuntivo: *si tuviera tiempo*, met het condicional in de hoofdzin (*iría*).",
 "fout": {
-"tendría": "Na *si* komt nooit het condicional; dat hoort in de hoofdzin.",
+"tendría": "Na voorwaardelijk *si* komt nooit het condicional; dat hoort in de hoofdzin.",
 "tengo": "Het presente past bij een reële voorwaarde; met *iría* in de hoofdzin vraag je *tuviera*."
 }
 }
@@ -78949,7 +79481,8 @@
 "a": [
 "Pido la cuenta, por favor.",
 "La cuenta, por favor.",
-"¿Me trae la cuenta, por favor?"
+"¿Me trae la cuenta, por favor?",
+"¿Nos trae la cuenta, por favor?"
 ],
 "why": "'Vragen om iets' is *pedir*; *preguntar* betekent een vraag stellen. Dus *pido la cuenta*. Een aardige variant is *¿me trae la cuenta?*."
 },
@@ -79006,13 +79539,18 @@
 "a": [
 "Vemos la tele.",
 "Vemos la televisión.",
-"Vemos televisión."
+"Vemos televisión.",
+"Nosotros vemos la televisión.",
+"Nosotros vemos la tele.",
+"Estamos viendo la televisión.",
+"Estamos viendo la tele."
 ],
 "why": "'Televisie kijken' is *ver la tele* of *ver la televisión*: het werkwoord is *ver*, niet letterlijk *mirar*. Let op: *vemos* is de *nosotros*-vorm. Ook *vemos televisión*, zonder lidwoord, is goed."
 },
 {
 "a": [
-"Espero a mi hermana."
+"Espero a mi hermana.",
+"Estoy esperando a mi hermana."
 ],
 "why": "*Esperar* heeft geen voorzetsel nodig voor 'wachten op', maar bij een persoon zet je *a*: *espero a mi hermana*. Dus niet *por* of *para*."
 },
@@ -79634,7 +80172,9 @@
 [
 {
 "a": [
-"Me da igual."
+"Me da igual.",
+"Me es igual.",
+"No me importa."
 ],
 "why": "*Me da igual* (letterlijk 'het geeft me hetzelfde') is de vaste uitdrukking voor 'het maakt me niet uit'."
 },
@@ -79642,11 +80182,15 @@
 "a": [
 "Te echo de menos."
 ],
-"why": "*Echar de menos* is 'missen'; de persoon die je mist is lijdend voorwerp (*te*), dus *te echo de menos*."
+"why": "*Echar de menos* is 'missen'; de persoon die je mist is lijdend voorwerp (*te*), dus *te echo de menos*.",
+"fout": {
+"Te extraño.": "*Te extraño* is Latijns-Amerikaans; in Spanje zeg je *te echo de menos*."
+}
 },
 {
 "a": [
-"No hace falta."
+"No hace falta.",
+"No es necesario."
 ],
 "why": "*Hacer falta* betekent nodig zijn; ontkend: *no hace falta*, 'dat hoeft niet'."
 },
@@ -79675,7 +80219,7 @@
 "num",
 [
 "¿Me estás ___ el pelo? (tomar)",
-"Me llevo ___ con mi vecina.",
+"Me llevo ___ con mi vecina. (goed)",
 "Tengo ___ de salir a correr.",
 "Hay mucha gente en la caja: hay que hacer ___.",
 "Ese móvil ___ un ojo de la cara. (costar)",
@@ -79725,7 +80269,9 @@
 },
 {
 "a": [
-"cuesta"
+"cuesta",
+"costó",
+"ha costado"
 ],
 "why": "*Costar un ojo de la cara* is peperduur zijn; *ese móvil* is enkelvoud, dus *cuesta*.",
 "fout": {
@@ -79735,7 +80281,8 @@
 },
 {
 "a": [
-"cae"
+"cae",
+"cayó"
 ],
 "why": "Bij *caer bien* is de persoon die je aardig vindt het onderwerp (*tu hermana*), dus *cae* in de derde persoon enkelvoud.",
 "fout": {
@@ -79773,7 +80320,9 @@
 "Tengo ganas de salir a correr.",
 "Tengo ganas de correr.",
 "Me apetece salir a correr.",
-"Me apetece correr."
+"Me apetece correr.",
+"Tengo ganas de ir a correr.",
+"Me apetece ir a correr."
 ],
 "why": "*Tener ganas de* + infinitief (of *apetecer*) is 'zin hebben in'; let op *ganas de* en *salir a correr*.",
 "fout": {
@@ -79782,7 +80331,9 @@
 },
 {
 "a": [
-"¡Ni hablar!"
+"¡Ni hablar!",
+"¡De ninguna manera!",
+"¡Ni de broma!"
 ],
 "why": "*¡Ni hablar!* is een vaste uitdrukking voor 'geen sprake van' en kan niet letterlijk vertaald worden."
 },
@@ -80173,7 +80724,8 @@
 [
 {
 "a": [
-"comunicación"
+"comunicación",
+"la comunicación"
 ],
 "why": "*-tie* wordt *-ción*; de dubbele *m* uit *communicatie* wordt enkel in het Spaans: *comunicación*.",
 "fout": {
@@ -80183,7 +80735,8 @@
 },
 {
 "a": [
-"realidad"
+"realidad",
+"la realidad"
 ],
 "why": "*-teit* wordt *-dad*: *realiteit* → *realidad*.",
 "fout": {
@@ -80193,7 +80746,9 @@
 },
 {
 "a": [
-"optimista"
+"optimista",
+"el optimista",
+"la optimista"
 ],
 "why": "*-ist* wordt *-ista*, met dezelfde vorm voor man en vrouw: *optimista*.",
 "fout": {
@@ -80202,12 +80757,14 @@
 },
 {
 "a": [
-"creativo"
+"creativo",
+"creativo/a",
+"creativa"
 ],
 "why": "*-ief* wordt *-ivo* (mannelijk) of *-iva* (vrouwelijk): *creativo*.",
 "fout": {
 "creatief": "Dat is het Nederlandse woord; *-ief* wordt *-ivo*.",
-"creativ": "Spaanse bijvoeglijke naamwoorden eindigen op een klinker: *creativo*."
+"creativ": "Nederlands *-ief* wordt in het Spaans *-ivo*: *creativo*."
 }
 },
 {
@@ -80251,7 +80808,7 @@
 ],
 "why": "Nederlands *-ant* wordt Spaans *-ante*, met een *e* erbij: *elegante*.",
 "fout": {
-"elegant": "Spaanse adjectieven eindigen op een klinker: *elegante*."
+"elegant": "Nederlands *-ant* wordt in het Spaans *-ante*: *elegante*."
 }
 },
 {
@@ -80346,7 +80903,8 @@
 },
 {
 "a": [
-"Es una turista creativa."
+"Es una turista creativa.",
+"Ella es una turista creativa."
 ],
 "why": "*Turista* is hetzelfde voor man en vrouw; *creativo* wordt *creativa* bij een vrouw. Werkwoord *ser* (*es*).",
 "fout": {
