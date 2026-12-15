@@ -239,12 +239,13 @@ details summary{cursor:pointer;font-weight:600;min-height:32px}
 <div class="acc" id="acc" aria-label="Speciale tekens">á é í ó ú ü ñ ¿ ¡</div>
 <div id="intro" role="dialog" aria-modal="true" aria-labelledby="introt"><div class="dlgc">
  <h2 id="introt" style="font-size:30px;margin-bottom:8px">¡Bienvenido!</h2>
- <p>Kies waar je begint. Je kunt dit later altijd aanpassen.</p>
+ <p style="margin-bottom:10px">Een kwartier per dag is genoeg; onder <b>Vandaag</b> staat steeds wat je doet. Waar begin je?</p>
+ <p style="margin:0 0 6px"><button id="ptstart" class="pri" style="width:100%">Weet je het niet zeker? Doe de instaptoets (5–15 min)</button></p>
+ <p class="mut" style="font-size:14px;margin:8px 0 2px">Of kies zelf:</p>
  <button class="lv" data-l="0"><b>Ik begin bij nul</b>Uitspraak, eerste woorden, zijn en hebben (A1)</button>
  <button class="lv" data-l="1"><b>Ik ken de basis</b>Ik kan me voorstellen en iets bestellen (A2)</button>
  <button class="lv" data-l="2"><b>Ik red me op vakantie</b>Ik ken de verleden tijden en wil vlotter praten (B1)</button>
  <button class="lv" data-l="3"><b>Ik spreek het goed</b>Ik wil nuance, subjuntivo en formeel schrijven (B2)</button>
- <p style="margin-top:16px" class="mut">Twijfel je? <button id="ptstart" class="pri" style="margin-left:6px">Doe de instaptoets (5–15 min)</button></p>
 </div></div>
 
 <script>
@@ -424,7 +425,8 @@ function buildRoute(){
   const last=Math.max(...r.map((c,i)=>c.deel===z.deel&&lvlScore(c.lvl)<=lim?i:-1));if(last>=0)r.splice(last+1,0,z)}
  if(CHK.intro)r.unshift(CHK.intro);
  ROUTE=r}
-function nextLes(){return ROUTE.find(c=>(c.lvl?chOk(c):true)&&!P.les[c.key])}
+function nextLes(){const st=P.set.start!=null?P.set.start:(P.set.lvl||0),open=c=>c.key!=='intro'&&(c.lvl?chOk(c):true)&&!P.les[c.key];
+ return ROUTE.find(c=>open(c)&&lvlN(c.lvl)>=st)||ROUTE.find(open)}
 function renderToday(){
  const L=dayLog(),k=counts(),left=Math.max(0,P.set.newper-(L.nw||0)),nl=nextLes(),todo=Q.length+(cur?1:0);
  $('#plan').innerHTML=`<ol style="margin:0;padding-left:20px"><li>${todo?`Woorden herhalen: nog ${todo}`:'Woorden: klaar voor vandaag ✓'}</li><li>${nl?`Les: <a href="#les-${nl.key}">${esc(nl.title)}</a>`:'Alle lessen van je niveau beheerst ✓'}</li><li>${(L.q||0)>=10?`Oefenen: ${L.q} vragen gedaan ✓`:`Oefenen: <a href="#oefenen">10 vragen</a> (${L.q||0} gedaan)`}</li>${(n=>n?`<li>Herhalen: <a href="#oefenen" id="planrep">${n} oefenvragen</a> zijn weer aan de beurt</li>`:'')(dueQ())}</ol>`;
@@ -490,7 +492,7 @@ $('#auto').onchange=e=>{P.set.auto=e.target.checked;save()};
 $('#newper').onchange=e=>{P.set.newper=Math.max(0,Math.min(100,+e.target.value||0));save();buildQ()};
 $('#themes').onclick=e=>{const b=e.target.closest('[data-th]');if(!b)return;const t=b.dataset.th,a=P.set.th;const i=a.indexOf(t);i<0?a.push(t):a.splice(i,1);save();renderSettings();buildQ()};
 $('#allth').onclick=()=>{P.set.th=[];save();renderSettings();buildQ()};
-function setLvl(n){P.set.lvl=n;P.set.th=[];qDeel='Mijn niveau';save();renderSettings();buildQ();$('#intro').classList.remove('on')}
+function setLvl(n){P.set.lvl=n;P.set.start=n;P.set.th=[];qDeel='Mijn niveau';save();renderSettings();buildQ();$('#intro').classList.remove('on')}
 $('#lvl').onclick=e=>{const b=e.target.closest('[data-l]');if(b)setLvl(+b.dataset.l)};
 $('#intro').onclick=e=>{const b=e.target.closest('[data-l]');if(b){setLvl(+b.dataset.l);const nl=nextLes();location.hash=nl?'les-'+nl.key:'trainen'}};
 $('#vsel').onchange=e=>{P.set.voice=e.target.value;save();pickVoice();say('Hola, ¿qué tal? Vamos a practicar español.')};
@@ -508,13 +510,13 @@ function ptAdvice(){const lg=PT.log,last=lg[lg.length-1],L=LV.indexOf(last.L);
  if(last.ok>=7)return L;if(last.ok>=5)return L;return Math.max(0,L-1)}
 function ptRender(){const d=$('#intro .dlgc');if(!PT){d.innerHTML=introHome;$('#ptstart').onclick=ptBegin;return}
  if(PT.done!=null){const L=PT.done,top=L===3&&PT.log[PT.log.length-1].ok>=7;
-  const seen=new Set(),rec=[];for(const q of PT.wrong){const c=CHK[q.les];if(!c||seen.has(q.les))continue;const n=lvlN(c.lvl);if(n>L+0)continue;seen.add(q.les);rec.push(c)}
+  const seen=new Set(),rec=[];for(const q of PT.wrong){const c=CHK[q.les];if(!c||seen.has(q.les))continue;const n=lvlN(c.lvl);if(n>=L||isPrak(c)||/^zelftoets|^dele/i.test(c.key))continue;seen.add(q.les);rec.push(c)}
   rec.sort((a,b)=>lvlN(b.lvl)-lvlN(a.lvl));const recs=rec.slice(0,5);
   P.set.pt={lvl:L,t:Date.now(),log:PT.log,rec:recs.map(c=>c.key)};save();
   const txt=['Je begint bij de basis: uitspraak, zijn en hebben, de eerste werkwoorden en woorden voor elke dag.','Je kent de basis. Je gaat verder met de verleden tijden, voornaamwoorden en dagelijkse situaties.','Je hebt een goede basis. Nu de subjuntivo, toekomende tijd en condicional, en vlot vertellen.',top?'Je beheerst B2-stof al goed. Gebruik de B2-lessen om gaten te dichten en lees en luister veel.':'Je zit al hoog. Nu nuance, de imperfecto de subjuntivo, si-zinnen en formeel schrijven.'][L];
-  d.innerHTML=`<h2 style="font-size:28px;margin-bottom:6px">Advies: begin op ${LV[L]}</h2><p class="mut" style="margin-top:0">${PT.log.map(x=>`${x.L}: ${x.ok} van ${x.n}`).join(' · ')}</p><p>${txt}</p>${recs.length?`<p style="margin-bottom:4px"><b>Herhaal eerst</b> (hier ging het mis):</p><ul style="margin-top:0">${recs.map(c=>`<li><a href="#les-${c.key}" data-go="${c.key}">${esc(c.title)}</a> <span class="mut">${esc(c.lvl||'')}</span></li>`).join('')}</ul>`:''}${PT.wrong.length?`<details style="margin:8px 0"><summary>Bekijk je fouten (${PT.wrong.length})</summary>${PT.wrong.map(q=>`<div style="border-top:1px solid var(--line);padding:8px 0;font-size:15px">${q.tekst?`<div class="mut" lang="es" style="font-size:14px">${esc(q.tekst)}</div>`:''}<div ${q.soort==='lezen'?'':'lang="es"'}>${esc(q.q)}</div><div>Goed: <b>${esc(q.opts[q.a||0])}</b></div>${q.why?`<div class="why">${esc(q.why).replace(/\*([^*]+)\*/g,'<i>$1</i>')}</div>`:''}</div>`).join('')}</details>`:''}<p class="mut" style="font-size:14px">Lessen van andere niveaus kun je altijd openen. Je kunt de toets later opnieuw doen via Voortgang → Niveau opnieuw kiezen.</p><div class="row"><button class="pri" id="ptok">Begin op ${LV[L]}</button><button id="ptother">Zelf kiezen</button></div>`;
+  d.innerHTML=`<h2 style="font-size:28px;margin-bottom:6px">Advies: begin op ${LV[L]}</h2><p class="mut" style="margin-top:0">${PT.log.map(x=>`${x.L}: ${x.ok} van ${x.n}`).join(' · ')}</p><p>${txt}</p>${recs.length?`<p style="margin-bottom:4px"><b>Herhaal eerst</b> (hier ging het mis; kun je tussendoor doen):</p><ul style="margin-top:0">${recs.map(c=>`<li><a href="#les-${c.key}" data-go="${c.key}">${esc(c.title)}</a> <span class="mut">${esc(c.lvl||'')}</span></li>`).join('')}</ul>`:''}${PT.wrong.length?`<details style="margin:8px 0"><summary>Bekijk je fouten (${PT.wrong.length})</summary>${PT.wrong.map(q=>`<div style="border-top:1px solid var(--line);padding:8px 0;font-size:15px">${q.tekst?`<div class="mut" lang="es" style="font-size:14px">${esc(q.tekst)}</div>`:''}<div ${q.soort==='lezen'?'':'lang="es"'}>${esc(q.q)}</div><div>Goed: <b>${esc(q.opts[q.a||0])}</b></div>${q.why?`<div class="why">${esc(q.why).replace(/\*([^*]+)\*/g,'<i>$1</i>')}</div>`:''}</div>`).join('')}</details>`:''}<p class="mut" style="font-size:14px">Lessen van andere niveaus kun je altijd openen. Je kunt de toets later opnieuw doen via Voortgang → Niveau opnieuw kiezen.</p><div class="row"><button class="pri" id="ptok">Begin op ${LV[L]}</button><button id="ptother">Zelf kiezen</button></div>`;
   d.onclick=e=>{const a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();setLvl(L);PT=null;d.onclick=null;ptRender();location.hash='les-'+a.dataset.go};
-  $('#ptok').onclick=()=>{setLvl(L);PT=null;d.onclick=null;ptRender();const nl=recs[0]||nextLes();location.hash=nl?'les-'+nl.key:'trainen'};$('#ptother').onclick=()=>{PT=null;d.onclick=null;ptRender()};return}
+  $('#ptok').onclick=()=>{setLvl(L);PT=null;d.onclick=null;ptRender();const nl=nextLes();location.hash=nl?'les-'+nl.key:'trainen'};$('#ptother').onclick=()=>{PT=null;d.onclick=null;ptRender()};return}
  const q=PT.qs[PT.i],tot=PT.qs.length,stap=PT.log.length;
  d.innerHTML=`<p class="mut" style="margin:0">Instaptoets · niveau ${LV[PT.L]} · vraag ${PT.i+1} van ${tot}</p><div class="bar" style="margin:6px 0 12px"><i style="width:${(stap*tot+PT.i)/(4*tot)*100}%"></i></div>${q.tekst?`<div lang="es" style="background:var(--pan);border-left:4px solid var(--sun);border-radius:10px;padding:10px 14px;margin-bottom:10px;font-size:17px;line-height:1.5">${esc(q.tekst).replace(/\n/g,'<br>')}</div>`:''}<p style="font-size:19px;margin:6px 0 10px" ${q.soort==='lezen'?'':'lang="es"'}>${esc(q.q).replace(/___/g,'<span style="display:inline-block;min-width:3em;border-bottom:2px solid currentColor">&nbsp;</span>')}</p><div class="pt">${mix(q.opts,q.id+PT.seed).map(o=>`<button class="opt" data-o="${esc(o)}" ${q.soort==='lezen'?'':'lang="es"'}>${esc(o)}</button>`).join('')}<button class="opt" data-o="" style="opacity:.7">Weet ik niet</button></div><p class="mut" style="font-size:14px">Gok niet: kies "Weet ik niet" als je het niet weet, dan klopt het advies beter.</p><p class="row" style="justify-content:space-between"><button id="ptstop">Stoppen</button><button class="meldb" data-meld="pt">Klopt deze vraag niet?</button></p>`;
  d.querySelector('.pt').onclick=e=>{const b=e.target.closest('[data-o]');if(!b)return;const ok=b.dataset.o!==''&&b.dataset.o===q.opts[q.a||0];if(ok)PT.ok++;else PT.wrong.push(q);PT.i++;
@@ -752,7 +754,8 @@ async function setRem(){const on=$('#remon').checked,[h,m]=($('#remt').value||'1
   await LN.schedule({notifications:[{id:1,title:'Tijd voor Spaans',body:'Een paar minuten oefenen houdt je woorden vers. ¡Vamos!',schedule:{on:{hour:h,minute:m},allowWhileIdle:true}}]});
   $('#remmsg').textContent=`Elke dag om ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}.`}catch(e){$('#remmsg').textContent='Herinnering instellen lukte niet.'}}
 if(NAT&&NAT.LocalNotifications){$('#rembox').hidden=false;const r=P.set.rem;if(r){$('#remon').checked=!!r.on;$('#remt').value=`${String(r.h).padStart(2,'0')}:${String(r.m).padStart(2,'0')}`}$('#remon').onchange=setRem;$('#remt').onchange=()=>{if($('#remon').checked)setRem()}}
-$('#reset').onclick=()=>{const c=$('#rconf');c.innerHTML='Zeker weten? <button id="rok" class="pri">Ja, wis alles</button>';$('#rok').onclick=()=>{P.cards={};P.daily={};P.les={};P.ex={};save();c.textContent='Gewist.';renderToc();renderV();buildQ()}};
+$('#reset').onclick=()=>{const c=$('#rconf');c.innerHTML='Zeker weten? <button id="rok" class="pri">Ja, wis alles</button>';$('#rok').onclick=()=>{const oud=JSON.stringify(P);IDB.set(KEY+'-voor-wissen',oud).catch(()=>{});P.cards={};P.daily={};P.les={};P.ex={};save();c.innerHTML='Gewist. <button id="rundo">Ongedaan maken</button>';renderToc();renderV();buildQ();
+  $('#rundo').onclick=()=>{const o=JSON.parse(oud);P=Object.assign(P,o,{set:Object.assign(P.set,o.set)});save();c.textContent='Je voortgang is terug.';renderSettings();renderToc();renderV();buildQ()}}};
 
 /* ---------- accenten ---------- */
 {const bar=$('#acc');bar.innerHTML='á é í ó ú ü ñ ¿ ¡'.split(' ').map(c=>`<button type="button" data-c="${c}">${c}</button>`).join('');let last=null;
@@ -788,6 +791,7 @@ async function start(){
    dref=ref;$('#sync').textContent='Voortgang: opgeslagen in je account';if(!snap.exists&&P.t)save()}}}catch(e){}
 }
 /* installeren: op iPhone wist Safari websitegegevens na 7 dagen zonder bezoek; een app op het beginscherm niet */
+window.addEventListener('storage',e=>{if(e.key!==KEY||!e.newValue)return;try{const s=JSON.parse(e.newValue);if(s&&s.v===1&&(s.t||0)>(P.t||0)){P=Object.assign(P,s,{set:Object.assign(P.set,s.set)});renderSettings();renderToc();buildQ();route()}}catch(x){}});
 let instEvt=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEvt=e;installTip()});
 function installTip(){try{
  if(NAT||dref||P.set.instHide||matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;
