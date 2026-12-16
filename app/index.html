@@ -377,7 +377,7 @@ function taalScherm(terug){const d=$('#intro .dlgc');$('#intro').classList.add('
  if(terug)$('#taalx').onclick=()=>{PT=null;ptRender();if(P.set.lvl!=null)$('#intro').classList.remove('on')}}
 
 /* ---------- opslag ---------- */
-const KEY=TL.key,VERSIE='spaans-2026-12-16c';/* gelijk houden met sw.js */
+const KEY=TL.key,VERSIE='spaans-2026-12-16d';/* gelijk houden met sw.js */
 let P={v:1,t:0,cards:{},daily:{},les:{},ex:{},res:{},stap:{},mp:{},set:{dir:'auto',mode:'auto',auto:false,newper:15,th:[],lvl:null}};
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===1)P=Object.assign(P,s,{set:Object.assign(P.set,{sv:0},s.set)})}catch(e){}
 let db=null,dref=null,saveT=null;
