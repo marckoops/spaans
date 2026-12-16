@@ -3,7 +3,7 @@
   "short_name": "Spaans",
   "description": "Spaans leren van A1 tot B2: woorden, lessen en oefeningen.",
   "lang": "nl",
-  "start_url": "./#trainen",
+  "start_url": "./#vandaag",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",

@@ -5,7 +5,7 @@
  ],
  [
   "p",
-  "Deze app brengt je van nul naar B2. Je hoeft niets te plannen: onder **Vandaag** (tabblad Woorden) staat elke dag wat je doet. Een kwartier per dag is genoeg; elke dag een beetje werkt beter dan één keer per week veel."
+  "Deze app brengt je van nul naar B2. Je hoeft niets te plannen: onder **Vandaag** staat elke dag wat je doet. Een kwartier per dag is genoeg; elke dag een beetje werkt beter dan één keer per week veel."
  ],
  [
   "h3",
@@ -27,7 +27,7 @@
   "bullets",
   [
    "**Luisteren en nazeggen**: tik op ▶ om Spaans te horen. Bij Oefenen → Nazeggen spreek je zelf zinnen in en zie je welke woorden goed gingen.",
-   "**Je niveau**: kies je niveau of doe de instaptoets onder Voortgang → Niveau opnieuw kiezen. Lessen van andere niveaus kun je altijd openen.",
+   "**Je niveau**: kies je niveau of doe de instaptoets onder Instellingen (het tandwiel). Lessen van andere niveaus kun je altijd openen.",
    "**Je voortgang** blijft bewaard op dit apparaat. Op een iPhone: zet de app op je beginscherm (Deel → Zet op beginscherm), anders kan Safari je voortgang na een week zonder oefenen wissen.",
    "**Klopt er iets niet?** Tik op „Meld een fout” bij de vraag; dan kunnen we het verbeteren."
   ]
@@ -57,6 +57,129 @@
   "doel",
   "Na deze les kun je Spaanse woorden die je leest zonder fouten hardop uitspreken, de klemtoon op de juiste lettergreep leggen en een woord in het Spaans spellen."
  ],
+ [
+  "h3",
+  "Woorden: eerste woorden"
+ ],
+ [
+  "p",
+  "Met deze twintig woorden red je je al een heel eind. Luister, zeg ze na en lees daarna hoe de uitspraak werkt. Je oefent ze ook als kaarten bij **Woorden**."
+ ],
+ {
+  "t": "table",
+  "head": [
+   "Spaans",
+   "Nederlands",
+   "Voorbeeld"
+  ],
+  "w": [
+   3300,
+   3200,
+   3138
+  ],
+  "rows": [
+   [
+    "**hola**",
+    "hallo, hoi",
+    "¡Hola! ¿Qué tal? (Hoi! Hoe gaat het?)"
+   ],
+   [
+    "**buenos días**",
+    "goedemorgen",
+    "Buenos días, señora. (Goedemorgen, mevrouw.)"
+   ],
+   [
+    "**buenas tardes**",
+    "goedemiddag",
+    "Buenas tardes, ¿una mesa? (Goedemiddag, een tafel?)"
+   ],
+   [
+    "**buenas noches**",
+    "goedenavond, welterusten",
+    "Buenas noches, hasta mañana. (Welterusten, tot morgen.)"
+   ],
+   [
+    "**gracias**",
+    "bedankt, dank je",
+    "Muchas gracias. (Heel erg bedankt.)"
+   ],
+   [
+    "**de nada**",
+    "graag gedaan",
+    "Gracias. – De nada. (Bedankt. – Graag gedaan.)"
+   ],
+   [
+    "**por favor**",
+    "alsjeblieft, alstublieft",
+    "Un café, por favor. (Een koffie, alstublieft.)"
+   ],
+   [
+    "**sí**",
+    "ja",
+    "Sí, gracias. (Ja, graag.)"
+   ],
+   [
+    "**no**",
+    "nee; niet",
+    "No, gracias. (Nee, dank je.)"
+   ],
+   [
+    "**perdón**",
+    "sorry, pardon",
+    "Perdón, ¿dónde está el baño? (Pardon, waar is het toilet?)"
+   ],
+   [
+    "**el agua**",
+    "het water",
+    "Un agua sin gas, por favor. (Een water zonder bubbels, alstublieft.)"
+   ],
+   [
+    "**el café**",
+    "de koffie; het café",
+    "Un café con leche. (Een koffie met melk.)"
+   ],
+   [
+    "**el pan**",
+    "het brood",
+    "El pan está rico. (Het brood is lekker.)"
+   ],
+   [
+    "**la casa**",
+    "het huis",
+    "La casa es bonita. (Het huis is mooi.)"
+   ],
+   [
+    "**el amigo / la amiga**",
+    "de vriend / de vriendin",
+    "Es un amigo. (Hij is een vriend.)"
+   ],
+   [
+    "**bien**",
+    "goed",
+    "Estoy bien. (Het gaat goed met me.)"
+   ],
+   [
+    "**mal**",
+    "slecht",
+    "Estoy mal. (Het gaat niet goed met me.)"
+   ],
+   [
+    "**hasta luego**",
+    "tot ziens, tot straks",
+    "Hasta luego, Ana. (Tot straks, Ana.)"
+   ],
+   [
+    "**adiós**",
+    "dag, tot ziens",
+    "Adiós y gracias. (Dag en bedankt.)"
+   ],
+   [
+    "**¿Qué tal?**",
+    "Hoe gaat het?",
+    "Hola, Luis. ¿Qué tal? (Hoi Luis. Hoe gaat het?)"
+   ]
+  ]
+ },
  [
   "p",
   "Spaans spreek je bijna altijd uit zoals je het schrijft. Deze letters wijken af van het Nederlands:"
@@ -1789,107 +1912,107 @@
    [
     "**el día**",
     "de dag",
-    "Hace buen día. · mannelijk ondanks -a"
+    "Hace buen día. (Het is mooi weer.) · mannelijk ondanks -a"
    ],
    [
     "**el mapa**",
     "de kaart, de plattegrond",
-    "el mapa de Madrid"
+    "el mapa de Madrid (de kaart van Madrid)"
    ],
    [
     "**el problema**",
     "het probleem",
-    "No hay problema."
+    "No hay problema. (Geen probleem.)"
    ],
    [
     "**el idioma**",
     "de taal",
-    "Estudio un idioma nuevo."
+    "Estudio un idioma nuevo. (Ik leer een nieuwe taal.)"
    ],
    [
     "**el programa**",
     "het programma",
-    "el programa de televisión"
+    "el programa de televisión (het televisieprogramma)"
    ],
    [
     "**la mano**",
     "de hand",
-    "Tengo las manos frías. · vrouwelijk ondanks -o"
+    "Tengo las manos frías. (Ik heb koude handen.) · vrouwelijk ondanks -o"
    ],
    [
     "**la foto**",
     "de foto",
-    "Hago una foto del hotel."
+    "Hago una foto del hotel. (Ik maak een foto van het hotel.)"
    ],
    [
     "**la moto**",
     "de motor, de brommer",
-    "Mi hermano tiene una moto."
+    "Mi hermano tiene una moto. (Mijn broer heeft een motor.)"
    ],
    [
     "**el agua**",
     "het water",
-    "el agua fría · las aguas"
+    "el agua fría (het koude water) · las aguas"
    ],
    [
     "**la ciudad**",
     "de stad",
-    "Utrecht es una ciudad bonita."
+    "Utrecht es una ciudad bonita. (Utrecht is een mooie stad.)"
    ],
    [
     "**la estación**",
     "het station",
-    "La estación está cerca."
+    "La estación está cerca. (Het station is dichtbij.)"
    ],
    [
     "**la televisión**",
     "de televisie",
-    "Veo la televisión por la noche."
+    "Veo la televisión por la noche. ('s Avonds kijk ik televisie.)"
    ],
    [
     "**la libertad**",
     "de vrijheid",
-    "la libertad de elegir"
+    "la libertad de elegir (de vrijheid om te kiezen)"
    ],
    [
     "**el lápiz**",
     "het potlood",
-    "los lápices"
+    "los lápices (de potloden)"
    ],
    [
     "**la vez**",
     "de keer",
-    "una vez · tres veces"
+    "una vez · tres veces (een keer · drie keer)"
    ],
    [
     "**el viaje**",
     "de reis",
-    "Hago un viaje a Sevilla."
+    "Hago un viaje a Sevilla. (Ik maak een reis naar Sevilla.)"
    ],
    [
     "**la noche**",
     "de nacht, de avond",
-    "Buenas noches."
+    "Buenas noches. (Goedenavond. / Goedenacht.)"
    ],
    [
     "**la calle**",
     "de straat",
-    "Vivo en esta calle."
+    "Vivo en esta calle. (Ik woon in deze straat.)"
    ],
    [
     "**la leche**",
     "de melk",
-    "un vaso de leche"
+    "un vaso de leche (een glas melk)"
    ],
    [
     "**el pan**",
     "het brood",
-    "Quiero pan con aceite."
+    "Quiero pan con aceite. (Ik wil brood met olie.)"
    ],
    [
     "**el / la turista**",
     "de toerist(e)",
-    "Hay muchos turistas en verano."
+    "Hay muchos turistas en verano. (Er zijn in de zomer veel toeristen.)"
    ]
   ]
  },
@@ -3147,107 +3270,107 @@
    [
     "**hablar**",
     "praten, spreken",
-    "Hablo español."
+    "Hablo español. (Ik spreek Spaans.)"
    ],
    [
     "**trabajar**",
     "werken",
-    "Trabajo en una tienda."
+    "Trabajo en una tienda. (Ik werk in een winkel.)"
    ],
    [
     "**estudiar**",
     "studeren, leren",
-    "Estudio español cada día."
+    "Estudio español cada día. (Ik leer elke dag Spaans.)"
    ],
    [
     "**comprar**",
     "kopen",
-    "Compro pan en la panadería."
+    "Compro pan en la panadería. (Ik koop brood bij de bakker.)"
    ],
    [
     "**cocinar**",
     "koken (eten klaarmaken)",
-    "Cocino pasta para cenar."
+    "Cocino pasta para cenar. (Ik kook pasta als avondeten.)"
    ],
    [
     "**tomar**",
     "nemen, drinken",
-    "Tomo un café por la mañana."
+    "Tomo un café por la mañana. (Ik drink 's ochtends een koffie.)"
    ],
    [
     "**llegar**",
     "aankomen",
-    "Llegamos a las ocho. · llegar a + plaats"
+    "Llegamos a las ocho. (We komen om acht uur aan.) · llegar a + plaats"
    ],
    [
     "**visitar**",
     "bezoeken",
-    "Visitamos un museo."
+    "Visitamos un museo. (We bezoeken een museum.)"
    ],
    [
     "**pagar**",
     "betalen",
-    "Pago con tarjeta."
+    "Pago con tarjeta. (Ik betaal met pinpas.)"
    ],
    [
     "**buscar**",
     "zoeken",
-    "Busco un hotel barato."
+    "Busco un hotel barato. (Ik zoek een goedkoop hotel.)"
    ],
    [
     "**caminar**",
     "lopen, wandelen",
-    "Camino al trabajo."
+    "Camino al trabajo. (Ik loop naar mijn werk.)"
    ],
    [
     "**correr**",
     "rennen, hardlopen",
-    "Corro cinco kilómetros."
+    "Corro cinco kilómetros. (Ik ren vijf kilometer.)"
    ],
    [
     "**beber**",
     "drinken",
-    "Bebo mucha agua."
+    "Bebo mucha agua. (Ik drink veel water.)"
    ],
    [
     "**comer**",
     "eten",
-    "Comemos a las dos."
+    "Comemos a las dos. (We eten om twee uur.)"
    ],
    [
     "**leer**",
     "lezen",
-    "Leo el periódico."
+    "Leo el periódico. (Ik lees de krant.)"
    ],
    [
     "**aprender**",
     "leren",
-    "Aprendo vocabulario nuevo."
+    "Aprendo vocabulario nuevo. (Ik leer nieuwe woorden.)"
    ],
    [
     "**vender**",
     "verkopen",
-    "Vendemos pan fresco."
+    "Vendemos pan fresco. (Wij verkopen vers brood.)"
    ],
    [
     "**vivir**",
     "wonen, leven",
-    "Vivo en Utrecht."
+    "Vivo en Utrecht. (Ik woon in Utrecht.)"
    ],
    [
     "**escribir**",
     "schrijven",
-    "Escribo un correo."
+    "Escribo un correo. (Ik schrijf een e-mail.)"
    ],
    [
     "**abrir**",
     "openen",
-    "La tienda abre a las diez."
+    "La tienda abre a las diez. (De winkel gaat om tien uur open.)"
    ],
    [
     "**subir**",
     "omhoog gaan, instappen",
-    "Subimos al tren."
+    "Subimos al tren. (We stappen in de trein.)"
    ]
   ]
  },
@@ -4932,107 +5055,107 @@
    [
     "**alto/a**",
     "lang (persoon); hoog",
-    "Mi hermano es muy alto."
+    "Mi hermano es muy alto. (Mijn broer is erg lang.)"
    ],
    [
     "**bajo/a**",
     "klein (van gestalte); laag",
-    "Mi madre es bastante baja."
+    "Mi madre es bastante baja. (Mijn moeder is vrij klein.)"
    ],
    [
     "**guapo/a**",
     "knap, mooi (van mensen)",
-    "Tu hermana es muy guapa."
+    "Tu hermana es muy guapa. (Je zus is erg mooi.)"
    ],
    [
     "**simpático/a**",
     "aardig, sympathiek",
-    "Los vecinos son muy simpáticos."
+    "Los vecinos son muy simpáticos. (De buren zijn erg aardig.)"
    ],
    [
     "**antipático/a**",
     "onaardig, onsympathiek",
-    "El camarero es antipático."
+    "El camarero es antipático. (De ober is onaardig.)"
    ],
    [
     "**trabajador(a)**",
     "hardwerkend",
-    "Mi padre es muy trabajador."
+    "Mi padre es muy trabajador. (Mijn vader is erg hardwerkend.)"
    ],
    [
     "**joven / viejo/a**",
     "jong / oud",
-    "Es una ciudad joven y moderna."
+    "Es una ciudad joven y moderna. (Het is een jonge, moderne stad.)"
    ],
    [
     "**nuevo/a**",
     "nieuw",
-    "Tengo un móvil nuevo."
+    "Tengo un móvil nuevo. (Ik heb een nieuwe telefoon.)"
    ],
    [
     "**barato/a / caro/a**",
     "goedkoop / duur",
-    "Este hotel es barato."
+    "Este hotel es barato. (Dit hotel is goedkoop.)"
    ],
    [
     "**cómodo/a**",
     "comfortabel",
-    "Estos zapatos son muy cómodos."
+    "Estos zapatos son muy cómodos. (Deze schoenen zijn erg comfortabel.)"
    ],
    [
     "**limpio/a / sucio/a**",
     "schoon / vies",
-    "La habitación está limpia."
+    "La habitación está limpia. (De kamer is schoon.)"
    ],
    [
     "**fácil / difícil**",
     "makkelijk / moeilijk",
-    "El examen es fácil."
+    "El examen es fácil. (Het examen is makkelijk.)"
    ],
    [
     "**rico/a**",
     "lekker (eten); rijk",
-    "La tarta está muy rica."
+    "La tarta está muy rica. (De taart is erg lekker.)"
    ],
    [
     "**caliente / frío/a**",
     "heet, warm / koud",
-    "El café está caliente."
+    "El café está caliente. (De koffie is heet.)"
    ],
    [
     "**cansado/a**",
     "moe",
-    "Hoy estoy muy cansada."
+    "Hoy estoy muy cansada. (Vandaag ben ik erg moe.)"
    ],
    [
     "**contento/a**",
     "blij, tevreden",
-    "Estamos muy contentos."
+    "Estamos muy contentos. (We zijn erg blij.)"
    ],
    [
     "**lleno/a / vacío/a**",
     "vol / leeg",
-    "El tren está lleno."
+    "El tren está lleno. (De trein is vol.)"
    ],
    [
     "**ruidoso/a**",
     "lawaaierig",
-    "El bar es muy ruidoso."
+    "El bar es muy ruidoso. (De bar is erg lawaaierig.)"
    ],
    [
     "**tranquilo/a**",
     "rustig",
-    "Es un barrio muy tranquilo."
+    "Es un barrio muy tranquilo. (Het is een erg rustige wijk.)"
    ],
    [
     "**alemán / alemana**",
     "Duits; Duitser",
-    "Mi jefe es alemán."
+    "Mi jefe es alemán. (Mijn baas is Duits.)"
    ],
    [
     "**holandés / holandesa**",
     "Nederlands; Nederlander",
-    "Soy holandés y vivo en Utrecht."
+    "Soy holandés y vivo en Utrecht. (Ik ben Nederlander en woon in Utrecht.)"
    ]
   ]
  },
@@ -5766,82 +5889,82 @@
    [
     "**la hora**",
     "het uur; de tijd",
-    "¿Qué hora es?"
+    "¿Qué hora es? (Hoe laat is het?)"
    ],
    [
     "**el minuto / el segundo**",
     "de minuut / de seconde",
-    "Espera un minuto."
+    "Espera un minuto. (Wacht even, een minuutje.)"
    ],
    [
     "**la mañana**",
     "de ochtend, de morgen",
-    "Por la mañana corro."
+    "Por la mañana corro. ('s Ochtends ga ik hardlopen.)"
    ],
    [
     "**la tarde**",
     "de middag, de avond (vroeg)",
-    "Por la tarde trabajo en casa."
+    "Por la tarde trabajo en casa. ('s Middags werk ik thuis.)"
    ],
    [
     "**la noche**",
     "de nacht, de avond (laat)",
-    "Cenamos a las nueve de la noche."
+    "Cenamos a las nueve de la noche. (We eten om negen uur 's avonds.)"
    ],
    [
     "**el mediodía**",
     "het middaguur (12–14 uur)",
-    "Comemos al mediodía."
+    "Comemos al mediodía. (We eten tussen de middag.)"
    ],
    [
     "**el día / la semana**",
     "de dag / de week",
-    "Una semana tiene siete días."
+    "Una semana tiene siete días. (Een week heeft zeven dagen.)"
    ],
    [
     "**el mes / el año**",
     "de maand / het jaar",
-    "El año tiene doce meses."
+    "El año tiene doce meses. (Het jaar heeft twaalf maanden.)"
    ],
    [
     "**el fin de semana**",
     "het weekend",
-    "Este fin de semana voy a Madrid."
+    "Este fin de semana voy a Madrid. (Dit weekend ga ik naar Madrid.)"
    ],
    [
     "**la fecha**",
     "de datum",
-    "¿Cuál es la fecha de hoy?"
+    "¿Cuál es la fecha de hoy? (Welke datum is het vandaag?)"
    ],
    [
     "**hoy / mañana / ayer**",
     "vandaag / morgen / gisteren",
-    "Mañana es sábado."
+    "Mañana es sábado. (Morgen is het zaterdag.)"
    ],
    [
     "**pasado mañana**",
     "overmorgen",
-    "Pasado mañana tengo examen."
+    "Pasado mañana tengo examen. (Overmorgen heb ik een examen.)"
    ],
    [
     "**la primavera / el verano**",
     "de lente / de zomer",
-    "En verano hace mucho calor."
+    "En verano hace mucho calor. (In de zomer is het erg warm.)"
    ],
    [
     "**el otoño / el invierno**",
     "de herfst / de winter",
-    "En invierno oscurece pronto."
+    "En invierno oscurece pronto. (In de winter wordt het vroeg donker.)"
    ],
    [
     "**el calendario**",
     "de kalender",
-    "Tengo el calendario en el móvil."
+    "Tengo el calendario en el móvil. (Ik heb de kalender op mijn telefoon.)"
    ],
    [
     "**el cumpleaños**",
     "de verjaardag",
-    "Mi cumpleaños es en agosto."
+    "Mi cumpleaños es en agosto. (Mijn verjaardag is in augustus.)"
    ]
   ]
  },
@@ -6469,67 +6592,67 @@
    [
     "**la maleta**",
     "de koffer",
-    "Nuestras maletas son azules."
+    "Nuestras maletas son azules. (Onze koffers zijn blauw.)"
    ],
    [
     "**la llave**",
     "de sleutel",
-    "¿Dónde está tu llave?"
+    "¿Dónde está tu llave? (Waar is je sleutel?)"
    ],
    [
     "**el móvil**",
     "de mobiele telefoon",
-    "Mi móvil no tiene batería."
+    "Mi móvil no tiene batería. (Mijn telefoon heeft geen batterij meer.)"
    ],
    [
     "**el bolso**",
     "de handtas",
-    "Este bolso es mío."
+    "Este bolso es mío. (Deze handtas is van mij.)"
    ],
    [
     "**la mochila**",
     "de rugzak",
-    "Su mochila es muy pesada."
+    "Su mochila es muy pesada. (Zijn rugzak is erg zwaar.)"
    ],
    [
     "**el paraguas**",
     "de paraplu",
-    "¿Es vuestro este paraguas?"
+    "¿Es vuestro este paraguas? (Is deze paraplu van jullie?)"
    ],
    [
     "**el piso**",
     "het appartement, de flat",
-    "Nuestro piso está en el centro."
+    "Nuestro piso está en el centro. (Ons appartement ligt in het centrum.)"
    ],
    [
     "**los padres**",
     "de ouders",
-    "Mis padres viven en Utrecht."
+    "Mis padres viven en Utrecht. (Mijn ouders wonen in Utrecht.)"
    ],
    [
     "**el hermano / la hermana**",
     "de broer / de zus",
-    "Mi hermana trabaja en un banco."
+    "Mi hermana trabaja en un banco. (Mijn zus werkt bij een bank.)"
    ],
    [
     "**el marido / la mujer**",
     "de echtgenoot / de echtgenote",
-    "Su marido es médico."
+    "Su marido es médico. (Haar man is arts.)"
    ],
    [
     "**el vecino / la vecina**",
     "de buurman / de buurvrouw",
-    "Nuestra vecina es muy amable."
+    "Nuestra vecina es muy amable. (Onze buurvrouw is erg vriendelijk.)"
    ],
    [
     "**el perro / el gato**",
     "de hond / de kat",
-    "Nuestro perro se llama Luna."
+    "Nuestro perro se llama Luna. (Onze hond heet Luna.)"
    ],
    [
     "**ser de**",
     "van iemand zijn",
-    "¿De quién es este libro? — Es de Pablo."
+    "¿De quién es este libro? — Es de Pablo. (Van wie is dit boek? Het is van Pablo.)"
    ]
   ]
  },
@@ -7296,72 +7419,72 @@
    [
     "**algo**",
     "iets",
-    "¿Quieres algo de beber?"
+    "¿Quieres algo de beber? (Wil je iets te drinken?)"
    ],
    [
     "**alguien**",
     "iemand",
-    "¿Hay alguien en casa?"
+    "¿Hay alguien en casa? (Is er iemand thuis?)"
    ],
    [
     "**alguno/a/os/as**",
     "een of ander; enkele",
-    "Algunos amigos vienen a cenar."
+    "Algunos amigos vienen a cenar. (Een paar vrienden komen eten.)"
    ],
    [
     "**ninguno/a**",
     "geen enkele (zelfstandig)",
-    "¿Tienes hermanos? — No, ninguno."
+    "¿Tienes hermanos? — No, ninguno. (Heb je broers of zussen? Nee, geen een.)"
    ],
    [
     "**varios/as**",
     "verscheidene",
-    "Hay varios restaurantes cerca."
+    "Hay varios restaurantes cerca. (Er zijn verschillende restaurants in de buurt.)"
    ],
    [
     "**todo el mundo**",
     "iedereen",
-    "Todo el mundo está contento."
+    "Todo el mundo está contento. (Iedereen is blij.)"
    ],
    [
     "**cada uno / cada una**",
     "ieder(een)",
-    "Cada uno paga su café."
+    "Cada uno paga su café. (Ieder betaalt zijn eigen koffie.)"
    ],
    [
     "**ni … ni**",
     "noch … noch; geen … en geen",
-    "No tengo ni tiempo ni dinero."
+    "No tengo ni tiempo ni dinero. (Ik heb geen tijd en geen geld.)"
    ],
    [
     "**ya no**",
     "niet meer",
-    "Ya no fumo."
+    "Ya no fumo. (Ik rook niet meer.)"
    ],
    [
     "**todavía no / aún no**",
     "nog niet",
-    "Todavía no he terminado."
+    "Todavía no he terminado. (Ik ben nog niet klaar.)"
    ],
    [
     "**jamás**",
     "nooit (nadrukkelijk)",
-    "Jamás voy a olvidar este viaje."
+    "Jamás voy a olvidar este viaje. (Deze reis vergeet ik nooit.)"
    ],
    [
     "**en ninguna parte**",
     "nergens",
-    "No encuentro las llaves en ninguna parte."
+    "No encuentro las llaves en ninguna parte. (Ik kan mijn sleutels nergens vinden.)"
    ],
    [
     "**alguna vez**",
     "ooit; wel eens",
-    "¿Vas alguna vez al teatro?"
+    "¿Vas alguna vez al teatro? (Ga je wel eens naar het theater?)"
    ],
    [
     "**en algún sitio**",
     "ergens",
-    "Tengo que apuntarlo en algún sitio."
+    "Tengo que apuntarlo en algún sitio. (Ik moet het ergens opschrijven.)"
    ]
   ]
  },
@@ -8104,57 +8227,57 @@
    [
     "**la pregunta**",
     "de vraag",
-    "Tengo una pregunta."
+    "Tengo una pregunta. (Ik heb een vraag.)"
    ],
    [
     "**la respuesta**",
     "het antwoord",
-    "No sé la respuesta."
+    "No sé la respuesta. (Ik weet het antwoord niet.)"
    ],
    [
     "**preguntar**",
     "vragen (een vraag stellen)",
-    "Voy a preguntar el precio."
+    "Voy a preguntar el precio. (Ik ga naar de prijs vragen.)"
    ],
    [
     "**contestar / responder**",
     "antwoorden",
-    "Nadie contesta al teléfono."
+    "Nadie contesta al teléfono. (Niemand neemt de telefoon op.)"
    ],
    [
     "**la duda**",
     "de twijfel; de vraag",
-    "Si tienes dudas, pregunta."
+    "Si tienes dudas, pregunta. (Als je vragen hebt, vraag maar.)"
    ],
    [
     "**repetir**",
     "herhalen",
-    "¿Puedes repetir, por favor?"
+    "¿Puedes repetir, por favor? (Kun je dat herhalen, alsjeblieft?)"
    ],
    [
     "**entender**",
     "begrijpen",
-    "No entiendo esta palabra."
+    "No entiendo esta palabra. (Ik begrijp dit woord niet.)"
    ],
    [
     "**¿Cómo se dice … en español?**",
     "Hoe zeg je … in het Spaans?",
-    "¿Cómo se dice «taart» en español?"
+    "¿Cómo se dice «taart» en español? (Hoe zeg je 'taart' in het Spaans?)"
    ],
    [
     "**¿verdad? / ¿no?**",
     "niet? toch? (aan het eind van een zin)",
-    "Hoy es viernes, ¿verdad?"
+    "Hoy es viernes, ¿verdad? (Vandaag is het vrijdag, toch?)"
    ],
    [
     "**¿Qué tal?**",
     "Hoe gaat het? / Hoe was het?",
-    "¿Qué tal el viaje?"
+    "¿Qué tal el viaje? (Hoe was de reis?)"
    ],
    [
     "**¿Cómo?**",
     "Wat zei je? / Pardon?",
-    "¿Cómo? No te oigo."
+    "¿Cómo? No te oigo. (Wat zei je? Ik kan je niet horen.)"
    ]
   ]
  },
@@ -8784,72 +8907,72 @@
    [
     "**aquí**",
     "hier",
-    "Aquí hace mucho calor."
+    "Aquí hace mucho calor. (Hier is het erg warm.)"
    ],
    [
     "**ahí**",
     "daar (bij jou, dichtbij)",
-    "Deja las llaves ahí."
+    "Deja las llaves ahí. (Leg de sleutels daar maar neer.)"
    ],
    [
     "**allí**",
     "daarginds, daar (ver weg)",
-    "Allí está la estación."
+    "Allí está la estación. (Daarginds is het station.)"
    ],
    [
     "**cerca / lejos**",
     "dichtbij / ver",
-    "El hotel está cerca de aquí."
+    "El hotel está cerca de aquí. (Het hotel is hier dichtbij.)"
    ],
    [
     "**la camisa**",
     "het overhemd, de blouse",
-    "Esta camisa es de algodón."
+    "Esta camisa es de algodón. (Dit overhemd is van katoen.)"
    ],
    [
     "**los pantalones**",
     "de broek",
-    "Estos pantalones me quedan grandes."
+    "Estos pantalones me quedan grandes. (Deze broek is me te groot.)"
    ],
    [
     "**los zapatos**",
     "de schoenen",
-    "Prefiero esos zapatos negros."
+    "Prefiero esos zapatos negros. (Ik heb liever die zwarte schoenen.)"
    ],
    [
     "**la chaqueta**",
     "het jasje, de jas",
-    "Aquella chaqueta es muy cara."
+    "Aquella chaqueta es muy cara. (Dat jasje daarginds is erg duur.)"
    ],
    [
     "**el bolso**",
     "de handtas",
-    "Este bolso es de Ana."
+    "Este bolso es de Ana. (Deze handtas is van Ana.)"
    ],
    [
     "**el pastel**",
     "de taart, het gebakje",
-    "Este pastel tiene muy buena pinta."
+    "Este pastel tiene muy buena pinta. (Dit gebakje ziet er heel lekker uit.)"
    ],
    [
     "**la montaña**",
     "de berg",
-    "Aquella montaña tiene nieve."
+    "Aquella montaña tiene nieve. (Die berg daarginds heeft sneeuw.)"
    ],
    [
     "**el edificio**",
     "het gebouw",
-    "Ese edificio es muy antiguo."
+    "Ese edificio es muy antiguo. (Dat gebouw is erg oud.)"
    ],
    [
     "**la calle**",
     "de straat",
-    "Esta calle es muy tranquila."
+    "Esta calle es muy tranquila. (Deze straat is erg rustig.)"
    ],
    [
     "**el mercado**",
     "de markt",
-    "Aquel mercado abre los sábados."
+    "Aquel mercado abre los sábados. (Die markt daarginds is op zaterdag open.)"
    ]
   ]
  },
@@ -9343,72 +9466,72 @@
    [
     "**muy**",
     "erg, heel (voor bijv. nw. of bijwoord)",
-    "Esta calle es muy tranquila."
+    "Esta calle es muy tranquila. (Deze straat is erg rustig.)"
    ],
    [
     "**mucho**",
     "veel; erg, heel (na werkwoord)",
-    "Me gusta mucho correr."
+    "Me gusta mucho correr. (Ik hou erg van hardlopen.)"
    ],
    [
     "**muchísimo**",
     "heel erg veel",
-    "Esta canción me gusta muchísimo."
+    "Esta canción me gusta muchísimo. (Dit nummer vind ik prachtig.)"
    ],
    [
     "**poco / un poco**",
     "weinig / een beetje",
-    "Hablo un poco de español."
+    "Hablo un poco de español. (Ik spreek een beetje Spaans.)"
    ],
    [
     "**bastante**",
     "vrij, nogal; genoeg",
-    "Es bastante caro."
+    "Es bastante caro. (Het is vrij duur.)"
    ],
    [
     "**demasiado**",
     "te, te veel",
-    "Hace demasiado calor."
+    "Hace demasiado calor. (Het is te warm.)"
    ],
    [
     "**casi**",
     "bijna",
-    "Casi siempre voy en bici."
+    "Casi siempre voy en bici. (Ik ga bijna altijd met de fiets.)"
    ],
    [
     "**solo**",
     "alleen, maar",
-    "Solo tengo cinco minutos."
+    "Solo tengo cinco minutos. (Ik heb maar vijf minuten.)"
    ],
    [
     "**despacio / deprisa**",
     "langzaam / snel",
-    "Habla más despacio, por favor."
+    "Habla más despacio, por favor. (Praat langzamer, alsjeblieft.)"
    ],
    [
     "**normalmente**",
     "normaal gesproken, meestal",
-    "Normalmente ceno a las nueve."
+    "Normalmente ceno a las nueve. (Meestal eet ik om negen uur.)"
    ],
    [
     "**luego / después**",
     "later; daarna",
-    "Luego te llamo."
+    "Luego te llamo. (Ik bel je straks.)"
    ],
    [
     "**antes**",
     "eerder, vroeger",
-    "Llego antes que tú."
+    "Llego antes que tú. (Ik kom eerder aan dan jij.)"
    ],
    [
     "**ahora**",
     "nu",
-    "Ahora no puedo hablar."
+    "Ahora no puedo hablar. (Nu kan ik niet praten.)"
    ],
    [
     "**aquí / allí**",
     "hier / daar",
-    "Allí hay un banco."
+    "Allí hay un banco. (Daar is een bank.)"
    ]
   ]
  },
@@ -10129,62 +10252,62 @@
    [
     "la calle",
     "de straat",
-    "Vivo en una calle muy tranquila."
+    "Vivo en una calle muy tranquila. (Ik woon in een erg rustige straat.)"
    ],
    [
     "la plaza",
     "het plein",
-    "Quedamos en la plaza a las seis."
+    "Quedamos en la plaza a las seis. (We spreken om zes uur af op het plein.)"
    ],
    [
     "la esquina",
     "de hoek",
-    "Giras a la derecha en la esquina."
+    "Giras a la derecha en la esquina. (Op de hoek ga je rechtsaf.)"
    ],
    [
     "el cruce",
     "het kruispunt",
-    "En el cruce hay un semáforo."
+    "En el cruce hay un semáforo. (Op het kruispunt staat een stoplicht.)"
    ],
    [
     "el semáforo",
     "het stoplicht",
-    "Gira a la izquierda en el semáforo."
+    "Gira a la izquierda en el semáforo. (Ga bij het stoplicht linksaf.)"
    ],
    [
     "la acera",
     "het trottoir",
-    "No se puede aparcar en la acera."
+    "No se puede aparcar en la acera. (Je mag niet op het trottoir parkeren.)"
    ],
    [
     "el puente",
     "de brug",
-    "Cruzamos el puente a pie."
+    "Cruzamos el puente a pie. (We steken de brug te voet over.)"
    ],
    [
     "la parada de autobús",
     "de bushalte",
-    "La parada de autobús está enfrente."
+    "La parada de autobús está enfrente. (De bushalte is aan de overkant.)"
    ],
    [
     "la estación",
     "het station",
-    "La estación está a diez minutos de aquí."
+    "La estación está a diez minutos de aquí. (Het station is tien minuten hiervandaan.)"
    ],
    [
     "el ayuntamiento",
     "het gemeentehuis",
-    "El ayuntamiento está en la plaza mayor."
+    "El ayuntamiento está en la plaza mayor. (Het gemeentehuis staat op het hoofdplein.)"
    ],
    [
     "el banco",
     "de bank",
-    "El banco abre a las ocho y media."
+    "El banco abre a las ocho y media. (De bank gaat om half negen open.)"
    ],
    [
     "el centro",
     "het centrum",
-    "Vamos al centro en bici."
+    "Vamos al centro en bici. (We gaan met de fiets naar het centrum.)"
    ]
   ]
  },
@@ -13900,47 +14023,47 @@
    [
     "conducir (yo conduzco)",
     "rijden, besturen",
-    "Conduzco con mucho cuidado."
+    "Conduzco con mucho cuidado. (Ik rijd heel voorzichtig.)"
    ],
    [
     "traducir (yo traduzco)",
     "vertalen",
-    "Traduzco este texto al inglés."
+    "Traduzco este texto al inglés. (Ik vertaal deze tekst naar het Engels.)"
    ],
    [
     "parecer (yo parezco)",
     "lijken, vinden",
-    "Me parece una buena idea."
+    "Me parece una buena idea. (Dat lijkt me een goed idee.)"
    ],
    [
     "ofrecer (yo ofrezco)",
     "aanbieden",
-    "Te ofrezco un café."
+    "Te ofrezco un café. (Ik bied je een koffie aan.)"
    ],
    [
     "agradecer (yo agradezco)",
     "bedanken, dankbaar zijn",
-    "Te agradezco tu ayuda."
+    "Te agradezco tu ayuda. (Ik ben je dankbaar voor je hulp.)"
    ],
    [
     "caer (yo caigo)",
     "vallen",
-    "Si corro por el hielo, me caigo."
+    "Si corro por el hielo, me caigo. (Als ik over het ijs ren, val ik.)"
    ],
    [
     "coger (yo cojo)",
     "pakken, nemen",
-    "Cojo el autobús a las ocho."
+    "Cojo el autobús a las ocho. (Ik neem om acht uur de bus.)"
    ],
    [
     "escoger (yo escojo)",
     "kiezen",
-    "Escojo el pastel de chocolate."
+    "Escojo el pastel de chocolate. (Ik kies de chocoladetaart.)"
    ],
    [
     "dirigir (yo dirijo)",
     "leiden, richten",
-    "Dirijo un equipo de cinco personas."
+    "Dirijo un equipo de cinco personas. (Ik leid een team van vijf mensen.)"
    ]
   ]
  },
@@ -14812,82 +14935,82 @@
    [
     "querer (ie)",
     "willen, houden van",
-    "Quiero ir contigo."
+    "Quiero ir contigo. (Ik wil met jou mee.)"
    ],
    [
     "poder (ue)",
     "kunnen, mogen",
-    "¿Puedo pasar?"
+    "¿Puedo pasar? (Mag ik binnenkomen?)"
    ],
    [
     "pedir (i)",
     "vragen om, bestellen",
-    "Pido una cerveza."
+    "Pido una cerveza. (Ik bestel een biertje.)"
    ],
    [
     "pensar (ie)",
     "denken, van plan zijn",
-    "Pienso en mis vacaciones."
+    "Pienso en mis vacaciones. (Ik denk aan mijn vakantie.)"
    ],
    [
     "empezar (ie)",
     "beginnen",
-    "La clase empieza a las nueve."
+    "La clase empieza a las nueve. (De les begint om negen uur.)"
    ],
    [
     "entender (ie)",
     "begrijpen",
-    "No entiendo la pregunta."
+    "No entiendo la pregunta. (Ik begrijp de vraag niet.)"
    ],
    [
     "cerrar (ie)",
     "sluiten",
-    "La tienda cierra a las ocho."
+    "La tienda cierra a las ocho. (De winkel sluit om acht uur.)"
    ],
    [
     "preferir (ie)",
     "liever willen",
-    "Prefiero el tren al avión."
+    "Prefiero el tren al avión. (Ik reis liever met de trein dan met het vliegtuig.)"
    ],
    [
     "dormir (ue)",
     "slapen",
-    "Los niños duermen ya."
+    "Los niños duermen ya. (De kinderen slapen al.)"
    ],
    [
     "volver (ue)",
     "terugkomen",
-    "Vuelvo a casa a las seis."
+    "Vuelvo a casa a las seis. (Ik kom om zes uur thuis.)"
    ],
    [
     "encontrar (ue)",
     "vinden, ontmoeten",
-    "No encuentro mis llaves."
+    "No encuentro mis llaves. (Ik kan mijn sleutels niet vinden.)"
    ],
    [
     "costar (ue)",
     "kosten",
-    "¿Cuánto cuestan las entradas?"
+    "¿Cuánto cuestan las entradas? (Hoeveel kosten de kaartjes?)"
    ],
    [
     "jugar (ue)",
     "spelen",
-    "Jugamos al tenis los domingos."
+    "Jugamos al tenis los domingos. (We tennissen op zondag.)"
    ],
    [
     "servir (i)",
     "serveren, dienen",
-    "Aquí sirven un café muy bueno."
+    "Aquí sirven un café muy bueno. (Hier serveren ze erg goede koffie.)"
    ],
    [
     "repetir (i)",
     "herhalen",
-    "¿Puedes repetir, por favor?"
+    "¿Puedes repetir, por favor? (Kun je dat herhalen, alsjeblieft?)"
    ],
    [
     "seguir (i)",
     "doorgaan, volgen",
-    "Sigo corriendo tres veces por semana."
+    "Sigo corriendo tres veces por semana. (Ik ga nog steeds drie keer per week hardlopen.)"
    ]
   ]
  },
@@ -48064,117 +48187,117 @@
    [
     "**la familia**",
     "het gezin, de familie",
-    "Mi familia es pequeña."
+    "Mi familia es pequeña. (Mijn gezin is klein.)"
    ],
    [
     "**los padres**",
     "de ouders",
-    "Mis padres viven en Utrecht."
+    "Mis padres viven en Utrecht. (Mijn ouders wonen in Utrecht.)"
    ],
    [
     "**los abuelos**",
     "opa en oma, grootouders",
-    "Mis abuelos viven en un pueblo."
+    "Mis abuelos viven en un pueblo. (Mijn opa en oma wonen in een dorp.)"
    ],
    [
     "**el padre / la madre**",
     "de vader / de moeder",
-    "Mi padre trabaja mucho y mi madre es profesora."
+    "Mi padre trabaja mucho y mi madre es profesora. (Mijn vader werkt veel en mijn moeder is lerares.)"
    ],
    [
     "**el hijo / la hija**",
     "de zoon / de dochter",
-    "Tengo un hijo y una hija."
+    "Tengo un hijo y una hija. (Ik heb een zoon en een dochter.)"
    ],
    [
     "**los hijos**",
     "de kinderen (van iemand)",
-    "¿Tienes hijos?"
+    "¿Tienes hijos? (Heb je kinderen?)"
    ],
    [
     "**el hermano / la hermana**",
     "de broer / de zus",
-    "Tengo dos hermanos."
+    "Tengo dos hermanos. (Ik heb twee broers.)"
    ],
    [
     "**el abuelo / la abuela**",
     "de opa / de oma",
-    "Mi abuela vive en Sevilla."
+    "Mi abuela vive en Sevilla. (Mijn oma woont in Sevilla.)"
    ],
    [
     "**el nieto / la nieta**",
     "de kleinzoon / de kleindochter",
-    "Mis abuelos tienen cuatro nietos."
+    "Mis abuelos tienen cuatro nietos. (Mijn opa en oma hebben vier kleinkinderen.)"
    ],
    [
     "**el tío / la tía**",
     "de oom / de tante",
-    "Mi tía Carmen vive en Bilbao."
+    "Mi tía Carmen vive en Bilbao. (Mijn tante Carmen woont in Bilbao.)"
    ],
    [
     "**el primo / la prima**",
     "de neef / de nicht (kind van oom of tante)",
-    "Mis primos vienen a comer los domingos."
+    "Mis primos vienen a comer los domingos. (Mijn neven en nichten komen op zondag eten.)"
    ],
    [
     "**el sobrino / la sobrina**",
     "de neef / de nicht (kind van broer of zus)",
-    "Mi sobrina tiene cinco años."
+    "Mi sobrina tiene cinco años. (Mijn nichtje is vijf jaar.)"
    ],
    [
     "**el marido / la mujer**",
     "de man / de vrouw",
-    "als echtgenoot. Mi marido es médico."
+    "als echtgenoot. Mi marido es médico. (Mijn man is arts.)"
    ],
    [
     "**la pareja**",
     "de partner, het stel",
-    "Vivo con mi pareja."
+    "Vivo con mi pareja. (Ik woon samen met mijn partner.)"
    ],
    [
     "**el novio / la novia**",
     "de (vaste) vriend / vriendin (relatie)",
-    "Tiene novio desde hace un año. (ook: bruidegom / bruid)"
+    "Tiene novio desde hace un año. (Ze heeft sinds een jaar een vriend.) · ook: bruidegom / bruid"
    ],
    [
     "**el amigo / la amiga**",
     "de vriend / de vriendin",
-    "vriendschap, geen relatie (≠ novio/a). Somos buenos amigos."
+    "Somos buenos amigos. (We zijn goede vrienden.) · vriendschap, geen relatie (≠ novio/a)"
    ],
    [
     "**el suegro / la suegra**",
     "de schoonvader / de schoonmoeder",
-    "Mis suegros viven cerca de nosotros."
+    "Mis suegros viven cerca de nosotros. (Mijn schoonouders wonen bij ons in de buurt.)"
    ],
    [
     "**el cuñado / la cuñada**",
     "de zwager / de schoonzus",
-    "Mi cuñado juega al fútbol."
+    "Mi cuñado juega al fútbol. (Mijn zwager voetbalt.)"
    ],
    [
     "**el vecino / la vecina**",
     "de buurman / de buurvrouw",
-    "Mi vecina del tercero es muy simpática."
+    "Mi vecina del tercero es muy simpática. (Mijn buurvrouw van de derde verdieping is erg aardig.)"
    ],
    [
     "**casado/a · soltero/a · divorciado/a**",
     "getrouwd · vrijgezel · gescheiden",
-    "Estoy casado."
+    "Estoy casado. (Ik ben getrouwd.)"
    ],
    [
     "**el hijo único / la hija única**",
     "enig kind",
-    "Soy hijo único."
+    "Soy hijo único. (Ik ben enig kind.)"
    ],
    [
     "**mayor · menor**",
     "ouder · jonger (broer of zus)",
-    "Mi hermana mayor tiene treinta años."
+    "Mi hermana mayor tiene treinta años. (Mijn oudere zus is dertig jaar.)"
    ],
    [
     "**el gemelo / la gemela**",
     "de tweelingbroer / tweelingzus",
-    "Mis sobrinos son gemelos."
+    "Mis sobrinos son gemelos. (Mijn neefjes zijn een tweeling.)"
    ]
   ]
  },
@@ -48198,7 +48321,7 @@
    [
     "**alto/a · bajo/a**",
     "lang · klein",
-    "Mi hermano es alto."
+    "Mi hermano es alto. (Mijn broer is lang.)"
    ],
    [
     "**delgado/a · gordito/a**",
@@ -48208,62 +48331,62 @@
    [
     "**tener el pelo largo / corto**",
     "lang / kort haar hebben",
-    "Mi madre tiene el pelo largo."
+    "Mi madre tiene el pelo largo. (Mijn moeder heeft lang haar.)"
    ],
    [
     "**tener el pelo rizado / liso**",
     "krullend / steil haar hebben",
-    "Mi hija tiene el pelo rizado."
+    "Mi hija tiene el pelo rizado. (Mijn dochter heeft krullend haar.)"
    ],
    [
     "**rubio/a · moreno/a · pelirrojo/a**",
     "blond · donkerharig, getint · roodharig",
-    "Mi cuñada es pelirroja."
+    "Mi cuñada es pelirroja. (Mijn schoonzus is roodharig.)"
    ],
    [
     "**tener los ojos azules / marrones / verdes**",
     "blauwe / bruine / groene ogen hebben",
-    "Mi hijo tiene los ojos verdes."
+    "Mi hijo tiene los ojos verdes. (Mijn zoon heeft groene ogen.)"
    ],
    [
     "**llevar gafas / barba / bigote**",
     "een bril / baard / snor hebben",
-    "Lleva gafas."
+    "Lleva gafas. (Hij draagt een bril.)"
    ],
    [
     "**ser calvo/a**",
     "kaal zijn",
-    "Se está quedando calvo."
+    "Se está quedando calvo. (Hij wordt kaal.)"
    ],
    [
     "**tener unos 40 años**",
     "ongeveer 40 jaar zijn",
-    "Mi vecino tiene unos cuarenta años."
+    "Mi vecino tiene unos cuarenta años. (Mijn buurman is ongeveer veertig jaar.)"
    ],
    [
     "**guapo/a**",
     "knap, mooi",
-    "Tu hermana es muy guapa."
+    "Tu hermana es muy guapa. (Je zus is erg mooi.)"
    ],
    [
     "**parecerse a**",
     "lijken op",
-    "Me parezco a mi madre."
+    "Me parezco a mi madre. (Ik lijk op mijn moeder.)"
    ],
    [
     "**joven · mayor**",
     "jong · oud (ouder)",
-    "Mi abuela es mayor, pero muy activa."
+    "Mi abuela es mayor, pero muy activa. (Mijn oma is oud, maar erg actief.)"
    ],
    [
     "**fuerte**",
     "sterk",
-    "Mi hermano es muy fuerte."
+    "Mi hermano es muy fuerte. (Mijn broer is erg sterk.)"
    ],
    [
     "**bajito/a**",
     "klein van postuur",
-    "Mi tía es bajita."
+    "Mi tía es bajita. (Mijn tante is klein.)"
    ]
   ]
  },
@@ -48287,92 +48410,92 @@
    [
     "**contento/a · feliz**",
     "blij",
-    "Estoy muy contento hoy. Somos muy felices."
+    "Estoy muy contento hoy. Somos muy felices. (Ik ben vandaag erg blij. We zijn erg gelukkig.)"
    ],
    [
     "**triste**",
     "verdrietig",
-    "Mi abuela está triste hoy."
+    "Mi abuela está triste hoy. (Mijn oma is vandaag verdrietig.)"
    ],
    [
     "**enfadado/a**",
     "boos",
-    "Está enfadado conmigo. Latijns-Amerika: enojado/a"
+    "Está enfadado conmigo. Latijns-Amerika: enojado/a (Hij is boos op mij.)"
    ],
    [
     "**nervioso/a**",
     "zenuwachtig",
-    "Siempre estoy nervioso antes de una carrera."
+    "Siempre estoy nervioso antes de una carrera. (Voor een wedstrijd ben ik altijd zenuwachtig.)"
    ],
    [
     "**preocupado/a**",
     "bezorgd",
-    "Estoy preocupado por mi hermano."
+    "Estoy preocupado por mi hermano. (Ik maak me zorgen om mijn broer.)"
    ],
    [
     "**tranquilo/a**",
     "rustig",
-    "¡Tranquilo!"
+    "¡Tranquilo! (Rustig maar!)"
    ],
    [
     "**sorprendido/a**",
     "verrast",
-    "Estoy sorprendido: no lo sabía."
+    "Estoy sorprendido: no lo sabía. (Ik ben verrast: ik wist het niet.)"
    ],
    [
     "**harto/a (de)**",
     "het zat (zijn)",
-    "Estoy harto del frío."
+    "Estoy harto del frío. (Ik heb genoeg van de kou.)"
    ],
    [
     "**estar de buen / mal humor**",
     "in een goede / slechte bui zijn",
-    "Hoy mi padre está de mal humor."
+    "Hoy mi padre está de mal humor. (Mijn vader heeft vandaag een slecht humeur.)"
    ],
    [
     "**simpático/a · antipático/a**",
     "aardig · onaardig",
-    "Mi vecino es muy simpático."
+    "Mi vecino es muy simpático. (Mijn buurman is erg aardig.)"
    ],
    [
     "**amable**",
     "vriendelijk",
-    "La profesora es muy amable."
+    "La profesora es muy amable. (De lerares is erg vriendelijk.)"
    ],
    [
     "**divertido/a**",
     "leuk, gezellig",
-    "Mis amigos son muy divertidos."
+    "Mis amigos son muy divertidos. (Mijn vrienden zijn erg gezellig.)"
    ],
    [
     "**gracioso/a**",
     "grappig (om te lachen)",
-    "Mi tío es muy gracioso."
+    "Mi tío es muy gracioso. (Mijn oom is erg grappig.)"
    ],
    [
     "**serio/a**",
     "serieus",
-    "Mi jefe es serio, pero justo."
+    "Mi jefe es serio, pero justo. (Mijn baas is serieus, maar rechtvaardig.)"
    ],
    [
     "**trabajador/a**",
     "hardwerkend",
-    "Mi madre es muy trabajadora."
+    "Mi madre es muy trabajadora. (Mijn moeder is erg hardwerkend.)"
    ],
    [
     "**perezoso/a**",
     "lui",
-    "No soy perezoso: me levanto a las seis."
+    "No soy perezoso: me levanto a las seis. (Ik ben niet lui: ik sta om zes uur op.)"
    ],
    [
     "**tímido/a**",
     "verlegen",
-    "Mi hijo es tímido con la gente nueva."
+    "Mi hijo es tímido con la gente nueva. (Mijn zoon is verlegen met nieuwe mensen.)"
    ],
    [
     "**abierto/a**",
     "open, extravert",
-    "Mi hermana es muy abierta."
+    "Mi hermana es muy abierta. (Mijn zus is erg extravert.)"
    ],
    [
     "**educado/a**",
@@ -48382,27 +48505,27 @@
    [
     "**orgulloso/a (de)**",
     "trots (op)",
-    "Estoy orgulloso de mi hija."
+    "Estoy orgulloso de mi hija. (Ik ben trots op mijn dochter.)"
    ],
    [
     "**decepcionado/a**",
     "teleurgesteld",
-    "Estoy decepcionado con el resultado."
+    "Estoy decepcionado con el resultado. (Ik ben teleurgesteld over het resultaat.)"
    ],
    [
     "**avergonzado/a**",
     "beschaamd",
-    "Estoy avergonzada por mi error."
+    "Estoy avergonzada por mi error. (Ik schaam me voor mijn fout.)"
    ],
    [
     "**agobiado/a · estresado/a**",
     "overweldigd · gestrest",
-    "Estoy agobiada con tanto trabajo."
+    "Estoy agobiada con tanto trabajo. (Ik word overspoeld door zoveel werk.)"
    ],
    [
     "**tener miedo (de)**",
     "bang zijn (voor)",
-    "Tengo miedo de los perros."
+    "Tengo miedo de los perros. (Ik ben bang voor honden.)"
    ],
    [
     "**llorar · reír**",
@@ -48412,27 +48535,27 @@
    [
     "**majo/a**",
     "aardig, sympathiek (spreektaal Spanje)",
-    "Tu hermano es muy majo."
+    "Tu hermano es muy majo. (Je broer is erg aardig.)"
    ],
    [
     "**cariñoso/a**",
     "liefdevol",
-    "Mi abuela es muy cariñosa."
+    "Mi abuela es muy cariñosa. (Mijn oma is erg lief.)"
    ],
    [
     "**generoso/a**",
     "gul",
-    "Mi tío es muy generoso."
+    "Mi tío es muy generoso. (Mijn oom is erg gul.)"
    ],
    [
     "**inteligente**",
     "slim",
-    "Mi hija es muy inteligente."
+    "Mi hija es muy inteligente. (Mijn dochter is erg slim.)"
    ],
    [
     "**callado/a**",
     "stil, weinig pratend",
-    "Mi marido es callado, pero muy amable."
+    "Mi marido es callado, pero muy amable. (Mijn man is stil, maar erg vriendelijk.)"
    ]
   ]
  },
@@ -49069,72 +49192,72 @@
    [
     "el color",
     "de kleur",
-    "¿Cuál es tu color favorito?"
+    "¿Cuál es tu color favorito? (Wat is je lievelingskleur?)"
    ],
    [
     "rojo / roja",
     "rood",
-    "Tengo un coche rojo."
+    "Tengo un coche rojo. (Ik heb een rode auto.)"
    ],
    [
     "blanco / blanca",
     "wit",
-    "La pared de mi habitación es blanca."
+    "La pared de mi habitación es blanca. (De muur van mijn kamer is wit.)"
    ],
    [
     "negro / negra",
     "zwart",
-    "Lleva una chaqueta negra."
+    "Lleva una chaqueta negra. (Hij draagt een zwart jasje.)"
    ],
    [
     "amarillo / amarilla",
     "geel",
-    "El limón es amarillo."
+    "El limón es amarillo. (De citroen is geel.)"
    ],
    [
     "azul",
     "blauw",
-    "El mar es azul."
+    "El mar es azul. (De zee is blauw.)"
    ],
    [
     "verde",
     "groen",
-    "Las manzanas verdes están en la mesa."
+    "Las manzanas verdes están en la mesa. (De groene appels liggen op tafel.)"
    ],
    [
     "gris",
     "grijs",
-    "Hoy el cielo está gris."
+    "Hoy el cielo está gris. (Vandaag is de lucht grijs.)"
    ],
    [
     "marrón",
     "bruin",
-    "Mis zapatos son marrones."
+    "Mis zapatos son marrones. (Mijn schoenen zijn bruin.)"
    ],
    [
     "naranja",
     "oranje",
-    "La mochila naranja es de Anouk."
+    "La mochila naranja es de Anouk. (De oranje rugzak is van Anouk.)"
    ],
    [
     "rosa",
     "roze",
-    "Lucía tiene una bici rosa."
+    "Lucía tiene una bici rosa. (Lucía heeft een roze fiets.)"
    ],
    [
     "morado / morada",
     "paars",
-    "Las uvas moradas son muy dulces."
+    "Las uvas moradas son muy dulces. (De paarse druiven zijn erg zoet.)"
    ],
    [
     "claro / oscuro",
     "licht / donker",
-    "Prefiero el verde claro."
+    "Prefiero el verde claro. (Ik heb liever lichtgroen.)"
    ],
    [
     "¿De qué color es?",
     "welke kleur is het?",
-    "¿De qué color es tu casa?"
+    "¿De qué color es tu casa? (Welke kleur is je huis?)"
    ]
   ]
  },
@@ -49216,137 +49339,137 @@
    [
     "el cuerpo",
     "het lichaam",
-    "Correr es bueno para el cuerpo."
+    "Correr es bueno para el cuerpo. (Hardlopen is goed voor het lichaam.)"
    ],
    [
     "la cabeza",
     "het hoofd",
-    "Me duele la cabeza."
+    "Me duele la cabeza. (Ik heb hoofdpijn.)"
    ],
    [
     "el pelo",
     "het haar",
-    "Tiene el pelo corto."
+    "Tiene el pelo corto. (Hij heeft kort haar.)"
    ],
    [
     "la cara",
     "het gezicht",
-    "Tienes la cara roja."
+    "Tienes la cara roja. (Je hebt een rood gezicht.)"
    ],
    [
     "la frente",
     "het voorhoofd",
-    "Mi hermano tiene la frente grande."
+    "Mi hermano tiene la frente grande. (Mijn broer heeft een groot voorhoofd.)"
    ],
    [
     "los ojos",
     "de ogen",
-    "Tengo los ojos verdes."
+    "Tengo los ojos verdes. (Ik heb groene ogen.)"
    ],
    [
     "la nariz",
     "de neus",
-    "Mi padre tiene la nariz grande."
+    "Mi padre tiene la nariz grande. (Mijn vader heeft een grote neus.)"
    ],
    [
     "la boca",
     "de mond",
-    "Abro la boca para comer."
+    "Abro la boca para comer. (Ik doe mijn mond open om te eten.)"
    ],
    [
     "los dientes",
     "de tanden",
-    "Me lavo los dientes dos veces al día."
+    "Me lavo los dientes dos veces al día. (Ik poets mijn tanden twee keer per dag.)"
    ],
    [
     "la oreja",
     "het oor",
-    "Mi hijo tiene las orejas pequeñas."
+    "Mi hijo tiene las orejas pequeñas. (Mijn zoon heeft kleine oren.)"
    ],
    [
     "el cuello",
     "de hals, de nek",
-    "Me duele el cuello."
+    "Me duele el cuello. (Mijn nek doet pijn.)"
    ],
    [
     "la garganta",
     "de keel",
-    "Tengo dolor de garganta."
+    "Tengo dolor de garganta. (Ik heb keelpijn.)"
    ],
    [
     "el hombro",
     "de schouder",
-    "Me duele el hombro derecho."
+    "Me duele el hombro derecho. (Mijn rechterschouder doet pijn.)"
    ],
    [
     "el brazo",
     "de arm",
-    "Mi padre tiene los brazos fuertes."
+    "Mi padre tiene los brazos fuertes. (Mijn vader heeft sterke armen.)"
    ],
    [
     "la mano",
     "de hand",
-    "Tengo las manos frías."
+    "Tengo las manos frías. (Ik heb koude handen.)"
    ],
    [
     "el dedo",
     "de vinger, de teen",
-    "Me duele un dedo."
+    "Me duele un dedo. (Een van mijn vingers doet pijn.)"
    ],
    [
     "la espalda",
     "de rug",
-    "Me duele la espalda."
+    "Me duele la espalda. (Mijn rug doet pijn.)"
    ],
    [
     "el pecho",
     "de borst",
-    "Me duele un poco el pecho cuando corro."
+    "Me duele un poco el pecho cuando corro. (Mijn borst doet een beetje pijn als ik ren.)"
    ],
    [
     "la barriga",
     "de buik",
-    "Me duele la barriga."
+    "Me duele la barriga. (Mijn buik doet pijn.)"
    ],
    [
     "el estómago",
     "de maag",
-    "Tengo dolor de estómago."
+    "Tengo dolor de estómago. (Ik heb maagpijn.)"
    ],
    [
     "la pierna",
     "het been",
-    "Corro mucho y me duelen las piernas."
+    "Corro mucho y me duelen las piernas. (Ik ren veel en mijn benen doen pijn.)"
    ],
    [
     "la rodilla",
     "de knie",
-    "Me duele la rodilla izquierda."
+    "Me duele la rodilla izquierda. (Mijn linkerknie doet pijn.)"
    ],
    [
     "el pie",
     "de voet",
-    "Tengo los pies cansados."
+    "Tengo los pies cansados. (Ik heb moeie voeten.)"
    ],
    [
     "el corazón",
     "het hart",
-    "El corazón es un músculo."
+    "El corazón es un músculo. (Het hart is een spier.)"
    ],
    [
     "la piel",
     "de huid",
-    "Sofía tiene la piel clara."
+    "Sofía tiene la piel clara. (Sofía heeft een lichte huid.)"
    ],
    [
     "derecho / derecha",
     "rechts, rechter",
-    "Escribo con la mano derecha."
+    "Escribo con la mano derecha. (Ik schrijf met mijn rechterhand.)"
    ],
    [
     "izquierdo / izquierda",
     "links, linker",
-    "Me duele el pie izquierdo."
+    "Me duele el pie izquierdo. (Mijn linkervoet doet pijn.)"
    ]
   ]
  },
@@ -49427,117 +49550,117 @@
    [
     "alto / alta",
     "lang",
-    "Mi hermano es muy alto."
+    "Mi hermano es muy alto. (Mijn broer is erg lang.)"
    ],
    [
     "bajo / baja",
     "klein (van gestalte)",
-    "Mi abuela es baja."
+    "Mi abuela es baja. (Mijn oma is klein.)"
    ],
    [
     "de estatura media",
     "van gemiddelde lengte",
-    "Lucía es de estatura media."
+    "Lucía es de estatura media. (Lucía is van gemiddelde lengte.)"
    ],
    [
     "delgado / delgada",
     "slank, mager",
-    "Daan es alto y delgado."
+    "Daan es alto y delgado. (Daan is lang en slank.)"
    ],
    [
     "fuerte",
     "sterk",
-    "Mi padre es fuerte."
+    "Mi padre es fuerte. (Mijn vader is sterk.)"
    ],
    [
     "joven",
     "jong",
-    "Mi tía es joven."
+    "Mi tía es joven. (Mijn tante is jong.)"
    ],
    [
     "mayor",
     "oud, ouder",
-    "Mi abuelo ya es mayor."
+    "Mi abuelo ya es mayor. (Mijn opa is al oud.)"
    ],
    [
     "guapo / guapa",
     "knap, mooi",
-    "Tu hermana es muy guapa."
+    "Tu hermana es muy guapa. (Je zus is erg mooi.)"
    ],
    [
     "rubio / rubia",
     "blond",
-    "Anouk es rubia."
+    "Anouk es rubia. (Anouk is blond.)"
    ],
    [
     "moreno / morena",
     "donker (haar of huid)",
-    "Javier es moreno."
+    "Javier es moreno. (Javier is donkerharig.)"
    ],
    [
     "castaño / castaña",
     "kastanjebruin",
-    "Tiene el pelo castaño."
+    "Tiene el pelo castaño. (Ze heeft kastanjebruin haar.)"
    ],
    [
     "pelirrojo / pelirroja",
     "roodharig",
-    "Mi primo es pelirrojo."
+    "Mi primo es pelirrojo. (Mijn neef is roodharig.)"
    ],
    [
     "calvo / calva",
     "kaal",
-    "Mi tío es calvo."
+    "Mi tío es calvo. (Mijn oom is kaal.)"
    ],
    [
     "largo / larga",
     "lang",
-    "Sofía tiene el pelo largo."
+    "Sofía tiene el pelo largo. (Sofía heeft lang haar.)"
    ],
    [
     "corto / corta",
     "kort",
-    "Tengo el pelo corto."
+    "Tengo el pelo corto. (Ik heb kort haar.)"
    ],
    [
     "liso / lisa",
     "steil",
-    "Mi madre tiene el pelo liso."
+    "Mi madre tiene el pelo liso. (Mijn moeder heeft steil haar.)"
    ],
    [
     "rizado / rizada",
     "krullend",
-    "Mi hermana tiene el pelo rizado."
+    "Mi hermana tiene el pelo rizado. (Mijn zus heeft krullend haar.)"
    ],
    [
     "las gafas",
     "de bril",
-    "Mi padre lleva gafas."
+    "Mi padre lleva gafas. (Mijn vader draagt een bril.)"
    ],
    [
     "la barba",
     "de baard",
-    "Javier lleva barba."
+    "Javier lleva barba. (Javier heeft een baard.)"
    ],
    [
     "el bigote",
     "de snor",
-    "Mi abuelo lleva bigote."
+    "Mi abuelo lleva bigote. (Mijn opa heeft een snor.)"
    ],
    [
     "el aspecto",
     "het uiterlijk",
-    "Tienes buen aspecto."
+    "Tienes buen aspecto. (Je ziet er goed uit.)"
    ],
    [
     "llevar",
     "dragen; hebben (bril, baard)",
-    "Llevo gafas para leer."
+    "Llevo gafas para leer. (Ik draag een bril om te lezen.)"
    ],
    [
     "tener",
     "hebben",
-    "Mi hijo tiene los ojos marrones."
+    "Mi hijo tiene los ojos marrones. (Mijn zoon heeft bruine ogen.)"
    ]
   ]
  },
@@ -50155,27 +50278,27 @@
    [
     "**el pan / la barra de pan**",
     "het brood / het stokbrood",
-    "Compro pan fresco cada mañana."
+    "Compro pan fresco cada mañana. (Ik koop elke ochtend vers brood.)"
    ],
    [
     "**el arroz / la pasta**",
     "de rijst / de pasta",
-    "Hoy hay arroz con pollo."
+    "Hoy hay arroz con pollo. (Vandaag is er rijst met kip.)"
    ],
    [
     "**la carne**",
     "het vlees",
-    "No como mucha carne."
+    "No como mucha carne. (Ik eet niet veel vlees.)"
    ],
    [
     "**el pollo**",
     "de kip (als eten)",
-    "El pollo con patatas está muy rico."
+    "El pollo con patatas está muy rico. (De kip met aardappels is erg lekker.)"
    ],
    [
     "**el cerdo / la ternera**",
     "het varkensvlees / het kalfs- of rundvlees",
-    "La ternera es más cara que el cerdo."
+    "La ternera es más cara que el cerdo. (Kalfsvlees is duurder dan varkensvlees.)"
    ],
    [
     "**el jamón**",
@@ -50190,142 +50313,142 @@
    [
     "**el atún**",
     "de tonijn",
-    "Una ensalada con atún, por favor."
+    "Una ensalada con atún, por favor. (Een salade met tonijn, alsjeblieft.)"
    ],
    [
     "**el marisco / las gambas**",
     "de zeevruchten / de garnalen",
-    "Las gambas al ajillo son mi tapa favorita."
+    "Las gambas al ajillo son mi tapa favorita. (De garnalen met knoflook zijn mijn favoriete tapa.)"
    ],
    [
     "**el huevo**",
     "het ei",
-    "Para desayunar, dos huevos fritos."
+    "Para desayunar, dos huevos fritos. (Als ontbijt twee gebakken eieren.)"
    ],
    [
     "**la leche / el queso**",
     "de melk / de kaas",
-    "Me gusta el queso con membrillo."
+    "Me gusta el queso con membrillo. (Ik hou van kaas met kweepeergelei.)"
    ],
    [
     "**el yogur**",
     "de yoghurt",
-    "De postre, un yogur natural."
+    "De postre, un yogur natural. (Als toetje een naturel yoghurt.)"
    ],
    [
     "**el aceite (de oliva)**",
     "de (olijf)olie",
-    "Frío las patatas en aceite de oliva."
+    "Frío las patatas en aceite de oliva. (Ik bak de aardappels in olijfolie.)"
    ],
    [
     "**la sal / la pimienta**",
     "het zout / de peper",
-    "≠ el pimiento = de paprika · ¿Me pasas la sal?"
+    "¿Me pasas la sal? (Geef je me het zout?) · ≠ el pimiento = de paprika"
    ],
    [
     "**la verdura**",
     "de groente",
-    "Como verdura todos los días."
+    "Como verdura todos los días. (Ik eet elke dag groente.)"
    ],
    [
     "**la patata**",
     "de aardappel",
-    "Latijns-Amerika: la papa · Hago puré de patatas."
+    "Hago puré de patatas. (Ik maak aardappelpuree.) · Latijns-Amerika: la papa"
    ],
    [
     "**la cebolla / el ajo**",
     "de ui / de knoflook",
-    "Corto la cebolla y el ajo."
+    "Corto la cebolla y el ajo. (Ik snijd de ui en de knoflook.)"
    ],
    [
     "**el tomate / la lechuga**",
     "de tomaat / de sla",
-    "Una ensalada de lechuga y tomate."
+    "Una ensalada de lechuga y tomate. (Een salade van sla en tomaat.)"
    ],
    [
     "**la zanahoria**",
     "de wortel",
-    "La sopa lleva una zanahoria."
+    "La sopa lleva una zanahoria. (In de soep zit een wortel.)"
    ],
    [
     "**el pimiento**",
     "de paprika",
-    "Hay pimientos rellenos de carne."
+    "Hay pimientos rellenos de carne. (Er zijn gevulde paprika's met vlees.)"
    ],
    [
     "**el champiñón / la seta**",
     "de champignon / de paddenstoel",
-    "Los champiñones con ajo están ricos."
+    "Los champiñones con ajo están ricos. (De champignons met knoflook zijn lekker.)"
    ],
    [
     "**las legumbres**",
     "de peulvruchten",
-    "los garbanzos, las lentejas · Los lunes comemos lentejas."
+    "Los lunes comemos lentejas. (Op maandag eten we linzen.) · los garbanzos = de kikkererwten"
    ],
    [
     "**la fruta**",
     "het fruit",
-    "De postre tomo una pieza de fruta."
+    "De postre tomo una pieza de fruta. (Als toetje neem ik een stuk fruit.)"
    ],
    [
     "**la manzana / la naranja**",
     "de appel / de sinaasappel",
-    "A media mañana me como una manzana."
+    "A media mañana me como una manzana. (Halverwege de ochtend eet ik een appel.)"
    ],
    [
     "**el plátano / la fresa**",
     "de banaan / de aardbei",
-    "Un batido de plátano y fresa, por favor."
+    "Un batido de plátano y fresa, por favor. (Een smoothie van banaan en aardbei, alsjeblieft.)"
    ],
    [
     "**el limón**",
     "de citroen",
-    "Exprimo un limón sobre el pescado."
+    "Exprimo un limón sobre el pescado. (Ik knijp een citroen uit over de vis.)"
    ],
    [
     "**frito · a la plancha · asado**",
     "gefrituurd · gegrild (op de plaat) · geroosterd",
-    "Pescado a la plancha y patatas fritas."
+    "Pescado a la plancha y patatas fritas. (Gegrilde vis en patat.)"
    ],
    [
     "**el agua / el zumo**",
     "het water / het sap",
-    "Quiero un zumo de naranja."
+    "Quiero un zumo de naranja. (Ik wil een sinaasappelsap.)"
    ],
    [
     "**el café / el té**",
     "de koffie / de thee",
-    "Tomo un café con leche."
+    "Tomo un café con leche. (Ik drink een koffie met melk.)"
    ],
    [
     "**la sopa / la ensalada**",
     "de soep / de salade",
-    "De primero, una sopa de verduras."
+    "De primero, una sopa de verduras. (Als voorgerecht een groentesoep.)"
    ],
    [
     "**el helado / el chocolate**",
     "het ijs / de chocolade",
-    "Me encanta el helado de fresa."
+    "Me encanta el helado de fresa. (Ik ben dol op aardbeienijs.)"
    ],
    [
     "**la tostada**",
     "de geroosterde boterham",
-    "Desayuno una tostada con tomate."
+    "Desayuno una tostada con tomate. (Ik ontbijt met een geroosterde boterham met tomaat.)"
    ],
    [
     "**la mantequilla / el azúcar**",
     "de boter / de suiker",
-    "No tomo azúcar en el café."
+    "No tomo azúcar en el café. (Ik gebruik geen suiker in mijn koffie.)"
    ],
    [
     "**el postre**",
     "het toetje, het dessert",
-    "De postre, fruta o yogur."
+    "De postre, fruta o yogur. (Als toetje fruit of yoghurt.)"
    ],
    [
     "**tener hambre / tener sed**",
     "honger / dorst hebben",
-    "Tengo hambre y mucha sed."
+    "Tengo hambre y mucha sed. (Ik heb honger en veel dorst.)"
    ]
   ]
  },
@@ -50972,42 +51095,42 @@
    [
     "**el desayuno**",
     "het ontbijt",
-    "El desayuno es de siete a diez."
+    "El desayuno es de siete a diez. (Het ontbijt is van zeven tot tien uur.)"
    ],
    [
     "**la comida**",
     "de lunch (warme maaltijd rond 14–15 uur); ook: het eten",
-    "La comida es a las dos."
+    "La comida es a las dos. (De lunch is om twee uur.)"
    ],
    [
     "**la cena**",
     "het avondeten (vaak pas na 21 uur)",
-    "Cenamos tarde: la cena es a las nueve."
+    "Cenamos tarde: la cena es a las nueve. (We eten laat: het avondeten is om negen uur.)"
    ],
    [
     "**la merienda**",
     "het tussendoortje (’s middags)",
-    "Los niños toman la merienda a las cinco."
+    "Los niños toman la merienda a las cinco. (De kinderen eten om vijf uur hun tussendoortje.)"
    ],
    [
     "**el menú del día**",
     "het dagmenu (lunch)",
-    "El menú del día cuesta catorce euros."
+    "El menú del día cuesta catorce euros. (Het dagmenu kost veertien euro.)"
    ],
    [
     "**de primero / de segundo / de postre**",
     "als voorgerecht / als hoofdgerecht / als dessert",
-    "De primero, sopa."
+    "De primero, sopa. (Als voorgerecht soep.)"
    ],
    [
     "**la tapa / la ración**",
     "het hapje / de grotere portie (om te delen)",
-    "Pedimos una ración de croquetas para compartir."
+    "Pedimos una ración de croquetas para compartir. (We bestellen een portie kroketten om te delen.)"
    ],
    [
     "**el bocadillo**",
     "het belegde stokbroodje",
-    "Un bocadillo de jamón y un café, por favor."
+    "Un bocadillo de jamón y un café, por favor. (Een broodje ham en een koffie, alsjeblieft.)"
    ],
    [
     "**la tortilla (española)**",
@@ -51017,137 +51140,137 @@
    [
     "**el agua con gas / sin gas**",
     "bruisend / plat water",
-    "Un agua sin gas, por favor."
+    "Un agua sin gas, por favor. (Een plat water, alsjeblieft.)"
    ],
    [
     "**el café solo / con leche / cortado**",
     "espresso / koffie verkeerd / espresso met een scheutje melk",
-    "Un café cortado, por favor."
+    "Un café cortado, por favor. (Een koffie met een scheutje melk, alsjeblieft.)"
    ],
    [
     "**la cerveza / la caña**",
     "het bier / een glas tapbier",
-    "Dos cañas y una ración de patatas bravas."
+    "Dos cañas y una ración de patatas bravas. (Twee tapbiertjes en een portie patatas bravas.)"
    ],
    [
     "**el vino tinto / blanco**",
     "de rode / witte wijn",
-    "Una copa de vino tinto de la casa."
+    "Una copa de vino tinto de la casa. (Een glas rode huiswijn.)"
    ],
    [
     "**el plato**",
     "het bord; ook: het gerecht",
-    "El plato del día es pescado."
+    "El plato del día es pescado. (Het gerecht van de dag is vis.)"
    ],
    [
     "**el vaso / la copa / la taza**",
     "het glas / het wijnglas / het kopje",
-    "Un vaso de agua y una taza de té."
+    "Un vaso de agua y una taza de té. (Een glas water en een kopje thee.)"
    ],
    [
     "**el cuchillo / el tenedor / la cuchara**",
     "het mes / de vork / de lepel",
-    "¿Me trae otro tenedor, por favor?"
+    "¿Me trae otro tenedor, por favor? (Kunt u me nog een vork brengen, alstublieft?)"
    ],
    [
     "**la servilleta**",
     "het servet",
-    "No hay servilletas en la mesa."
+    "No hay servilletas en la mesa. (Er liggen geen servetten op tafel.)"
    ],
    [
     "**la cuenta / la propina**",
     "de rekening / de fooi",
-    "La cuenta, por favor. · la propina no es obligatoria"
+    "La cuenta, por favor. (De rekening, alstublieft.) · la propina no es obligatoria (fooi is niet verplicht)"
    ],
    [
     "**¡Que aproveche! / ¡Buen provecho!**",
     "Eet smakelijk!",
-    "¡Buen provecho! – Igualmente."
+    "¡Buen provecho! – Igualmente. (Eet smakelijk! – Insgelijks.)"
    ],
    [
     "**el almuerzo**",
     "in Spanje: de hap halverwege de ochtend, in sommige streken ook de lunch; in Latijns-Amerika: de lunch",
-    "A las once tomo un almuerzo ligero."
+    "A las once tomo un almuerzo ligero. (Om elf uur eet ik een lichte hap.)"
    ],
    [
     "**la carta**",
     "de menukaart",
-    "¿Nos trae la carta?"
+    "¿Nos trae la carta? (Kunt u ons de menukaart brengen?)"
    ],
    [
     "**el camarero / la camarera**",
     "de ober / de serveerster",
-    "¡Camarero, por favor!"
+    "¡Camarero, por favor! (Ober, alstublieft!)"
    ],
    [
     "**la botella**",
     "de fles",
-    "Una botella de agua, por favor."
+    "Una botella de agua, por favor. (Een fles water, alstublieft.)"
    ],
    [
     "**el hielo**",
     "het ijs (blokjes)",
-    "Un refresco con mucho hielo."
+    "Un refresco con mucho hielo. (Een frisdrank met veel ijs.)"
    ],
    [
     "**reservar mesa**",
     "een tafel reserveren",
-    "Quiero reservar mesa para el sábado."
+    "Quiero reservar mesa para el sábado. (Ik wil voor zaterdag een tafel reserveren.)"
    ],
    [
     "**sin gluten · vegetariano/a**",
     "glutenvrij · vegetarisch",
-    "Soy vegetariano: ¿tienen algo sin carne?"
+    "Soy vegetariano: ¿tienen algo sin carne? (Ik ben vegetariër: hebben jullie iets zonder vlees?)"
    ],
    [
     "**la mesa para dos**",
     "de tafel voor twee",
-    "Una mesa para dos personas, por favor."
+    "Una mesa para dos personas, por favor. (Een tafel voor twee personen, alstublieft.)"
    ],
    [
     "**la terraza**",
     "het terras",
-    "¿Tienen mesa en la terraza?"
+    "¿Tienen mesa en la terraza? (Hebben jullie een tafel op het terras?)"
    ],
    [
     "**el plato del día**",
     "het daggerecht",
-    "El plato del día es el bacalao."
+    "El plato del día es el bacalao. (Het gerecht van de dag is de kabeljauw.)"
    ],
    [
     "**el vino de la casa**",
     "de huiswijn",
-    "Una copa del vino de la casa."
+    "Una copa del vino de la casa. (Een glas huiswijn.)"
    ],
    [
     "**pedir (e → i)**",
     "bestellen",
-    "Pido el menú del día."
+    "Pido el menú del día. (Ik bestel het dagmenu.)"
    ],
    [
     "**recomendar (e → ie)**",
     "aanraden",
-    "¿Qué nos recomienda?"
+    "¿Qué nos recomienda? (Wat raadt u ons aan?)"
    ],
    [
     "**traer**",
     "brengen",
-    "¿Me trae agua, por favor?"
+    "¿Me trae agua, por favor? (Kunt u me water brengen, alstublieft?)"
    ],
    [
     "**los frutos secos**",
     "de noten",
-    "Soy alérgico a los frutos secos."
+    "Soy alérgico a los frutos secos. (Ik ben allergisch voor noten.)"
    ],
    [
     "**poco hecho / al punto / muy hecho**",
     "rood / medium / doorbakken",
-    "La carne, al punto, por favor."
+    "La carne, al punto, por favor. (Het vlees medium, alstublieft.)"
    ],
    [
     "**para llevar**",
     "om mee te nemen",
-    "Un café para llevar, por favor."
+    "Un café para llevar, por favor. (Een koffie to go, alstublieft.)"
    ]
   ]
  },
@@ -52942,7 +53065,7 @@
    [
     "**el viaje**",
     "de reis",
-    "¡Buen viaje!"
+    "¡Buen viaje! (Goede reis!)"
    ],
    [
     "**el billete (de ida y vuelta)**",
@@ -52952,57 +53075,57 @@
    [
     "**la estación (de tren)**",
     "het (trein)station",
-    "La estación de tren está en el centro."
+    "La estación de tren está en el centro. (Het treinstation ligt in het centrum.)"
    ],
    [
     "**el andén / la vía**",
     "het perron / het spoor",
-    "El tren sale del andén 3."
+    "El tren sale del andén 3. (De trein vertrekt van perron 3.)"
    ],
    [
     "**el aeropuerto / el vuelo**",
     "het vliegveld / de vlucht",
-    "El vuelo a Madrid sale a las ocho."
+    "El vuelo a Madrid sale a las ocho. (De vlucht naar Madrid vertrekt om acht uur.)"
    ],
    [
     "**la puerta de embarque**",
     "de gate",
-    "La puerta de embarque es la 12."
+    "La puerta de embarque es la 12. (De gate is nummer 12.)"
    ],
    [
     "**la tarjeta de embarque**",
     "de instapkaart",
-    "Aquí tiene mi tarjeta de embarque."
+    "Aquí tiene mi tarjeta de embarque. (Hier is mijn instapkaart.)"
    ],
    [
     "**la maleta / el equipaje**",
     "de koffer / de bagage",
-    "Mi maleta es azul y muy grande."
+    "Mi maleta es azul y muy grande. (Mijn koffer is blauw en erg groot.)"
    ],
    [
     "**facturar la maleta**",
     "de koffer inchecken",
-    "¿Dónde puedo facturar la maleta?"
+    "¿Dónde puedo facturar la maleta? (Waar kan ik mijn koffer inchecken?)"
    ],
    [
     "**el pasaporte / el DNI**",
     "het paspoort / de identiteitskaart",
-    "Necesito el pasaporte para viajar."
+    "Necesito el pasaporte para viajar. (Ik heb mijn paspoort nodig om te reizen.)"
    ],
    [
     "**el retraso**",
     "de vertraging",
-    "El tren tiene retraso."
+    "El tren tiene retraso. (De trein heeft vertraging.)"
    ],
    [
     "**la salida / la llegada**",
     "het vertrek, de uitgang / de aankomst",
-    "La llegada es a las diez y media."
+    "La llegada es a las diez y media. (De aankomst is om half elf.)"
    ],
    [
     "**perder el tren**",
     "de trein missen",
-    "Voy a perder el tren si no corro."
+    "Voy a perder el tren si no corro. (Ik ga de trein missen als ik niet ren.)"
    ],
    [
     "**el coche**",
@@ -53012,127 +53135,127 @@
    [
     "**la gasolinera**",
     "het tankstation",
-    "Hay una gasolinera a la salida del pueblo."
+    "Hay una gasolinera a la salida del pueblo. (Aan de rand van het dorp is een tankstation.)"
    ],
    [
     "**la autopista / la carretera**",
     "de snelweg / de (gewone) weg",
-    "La autopista es de pago; la carretera, no."
+    "La autopista es de pago; la carretera, no. (De snelweg is een tolweg; de gewone weg niet.)"
    ],
    [
     "**el alquiler de coches**",
     "de autoverhuur",
-    "Quiero información sobre el alquiler de coches."
+    "Quiero información sobre el alquiler de coches. (Ik wil informatie over autoverhuur.)"
    ],
    [
     "**la oficina de turismo**",
     "het toeristenbureau",
-    "¿Dónde está la oficina de turismo?"
+    "¿Dónde está la oficina de turismo? (Waar is het toeristenbureau?)"
    ],
    [
     "**el tren · el autobús · el metro**",
     "de trein · de bus · de metro",
-    "El metro es la forma más rápida."
+    "El metro es la forma más rápida. (De metro is de snelste manier.)"
    ],
    [
     "**el avión · el barco · el taxi**",
     "het vliegtuig · de boot · de taxi",
-    "Voy en avión a Sevilla."
+    "Voy en avión a Sevilla. (Ik ga met het vliegtuig naar Sevilla.)"
    ],
    [
     "**la parada**",
     "de halte",
-    "la parada de autobús"
+    "la parada de autobús (de bushalte)"
    ],
    [
     "**el horario**",
     "de dienstregeling; ook: de openingstijden",
-    "¿Dónde veo el horario de trenes?"
+    "¿Dónde veo el horario de trenes? (Waar kan ik de treindienstregeling zien?)"
    ],
    [
     "**coger / tomar**",
     "nemen (vervoermiddel)",
-    "Cojo el metro. (in Latijns-Amerika alleen tomar)"
+    "Cojo el metro. (Ik neem de metro.) · in Latijns-Amerika alleen tomar"
    ],
    [
     "**el billete de ida / sencillo**",
     "het enkele reisje",
-    "Un billete de ida a Toledo."
+    "Un billete de ida a Toledo. (Een enkele reis naar Toledo.)"
    ],
    [
     "**la estación de autobuses**",
     "het busstation",
-    "La estación de autobuses está al lado."
+    "La estación de autobuses está al lado. (Het busstation is hiernaast.)"
    ],
    [
     "**el tranvía / la bicicleta**",
     "de tram / de fiets",
-    "Voy en bicicleta al trabajo."
+    "Voy en bicicleta al trabajo. (Ik ga met de fiets naar mijn werk.)"
    ],
    [
     "**el transbordo**",
     "de overstap",
-    "Hay que hacer transbordo en Madrid."
+    "Hay que hacer transbordo en Madrid. (Je moet in Madrid overstappen.)"
    ],
    [
     "**el asiento (de ventanilla / de pasillo)**",
     "de stoel (raam / gang)",
-    "Quiero un asiento de ventanilla."
+    "Quiero un asiento de ventanilla. (Ik wil een stoel aan het raam.)"
    ],
    [
     "**el control de seguridad**",
     "de veiligheidscontrole",
-    "Hay cola en el control de seguridad."
+    "Hay cola en el control de seguridad. (Er staat een rij bij de veiligheidscontrole.)"
    ],
    [
     "**el aparcamiento**",
     "de parkeerplaats, de parkeergarage",
-    "¿Hay aparcamiento cerca?"
+    "¿Hay aparcamiento cerca? (Is er een parkeerplaats in de buurt?)"
    ],
    [
     "**aparcar**",
     "parkeren",
-    "No puedes aparcar aquí."
+    "No puedes aparcar aquí. (Je kunt hier niet parkeren.)"
    ],
    [
     "**la calle / la plaza**",
     "de straat / het plein",
-    "La plaza está al final de la calle."
+    "La plaza está al final de la calle. (Het plein ligt aan het eind van de straat.)"
    ],
    [
     "**la esquina / el semáforo**",
     "de hoek / het stoplicht",
-    "Gira a la derecha en el semáforo."
+    "Gira a la derecha en el semáforo. (Ga bij het stoplicht rechtsaf.)"
    ],
    [
     "**a la derecha / a la izquierda**",
     "rechts / links",
-    "El banco está a la izquierda."
+    "El banco está a la izquierda. (De bank is aan de linkerkant.)"
    ],
    [
     "**(todo) recto**",
     "rechtdoor",
-    "Siga todo recto."
+    "Siga todo recto. (Ga rechtdoor.)"
    ],
    [
     "**cerca / lejos**",
     "dichtbij / ver",
-    "¿Está lejos de aquí?"
+    "¿Está lejos de aquí? (Is het ver hiervandaan?)"
    ],
    [
     "**a pie · en bici · en coche · en tren**",
     "te voet · met de fiets · met de auto · met de trein",
-    "Voy a pie al centro."
+    "Voy a pie al centro. (Ik ga te voet naar het centrum.)"
    ],
    [
     "**el mapa**",
     "de kaart, de plattegrond",
-    "¿Tiene un mapa de la ciudad?"
+    "¿Tiene un mapa de la ciudad? (Heeft u een plattegrond van de stad?)"
    ],
    [
     "**viajar**",
     "reizen",
-    "Me gusta viajar en tren."
+    "Me gusta viajar en tren. (Ik reis graag met de trein.)"
    ]
   ]
  },
@@ -53995,127 +54118,127 @@
    [
     "**la reserva**",
     "de reservering",
-    "Tengo una reserva para esta noche."
+    "Tengo una reserva para esta noche. (Ik heb een reservering voor vanavond.)"
    ],
    [
     "**la habitación doble / individual**",
     "de tweepersoonskamer / de eenpersoonskamer",
-    "Quiero una habitación doble para dos noches."
+    "Quiero una habitación doble para dos noches. (Ik wil een tweepersoonskamer voor twee nachten.)"
    ],
    [
     "**con desayuno incluido**",
     "met ontbijt inbegrepen",
-    "¿La habitación es con desayuno incluido?"
+    "¿La habitación es con desayuno incluido? (Is de kamer inclusief ontbijt?)"
    ],
    [
     "**la recepción**",
     "de receptie",
-    "La recepción está abierta las 24 horas."
+    "La recepción está abierta las 24 horas. (De receptie is 24 uur per dag open.)"
    ],
    [
     "**la llave / la tarjeta**",
     "de sleutel / de sleutelkaart",
-    "¿Me da la llave de la habitación 305?"
+    "¿Me da la llave de la habitación 305? (Kunt u me de sleutel van kamer 305 geven?)"
    ],
    [
     "**la planta**",
     "de verdieping (in een gebouw)",
-    "La habitación está en la tercera planta."
+    "La habitación está en la tercera planta. (De kamer ligt op de derde verdieping.)"
    ],
    [
     "**la toalla**",
     "de handdoek",
-    "¿Puede traerme otra toalla?"
+    "¿Puede traerme otra toalla? (Kunt u me nog een handdoek brengen?)"
    ],
    [
     "**el aire acondicionado**",
     "de airco",
-    "El aire acondicionado no funciona."
+    "El aire acondicionado no funciona. (De airco werkt niet.)"
    ],
    [
     "**la media pensión / la pensión completa**",
     "halfpension / volpension",
-    "Con media pensión cenamos en el hotel."
+    "Con media pensión cenamos en el hotel. (Met halfpension eten we in het hotel.)"
    ],
    [
     "**dejar la habitación**",
     "uitchecken",
-    "¿A qué hora hay que dejar la habitación?"
+    "¿A qué hora hay que dejar la habitación? (Hoe laat moeten we uitchecken?)"
    ],
    [
     "**el ruido**",
     "het lawaai",
-    "Hay mucho ruido en la calle."
+    "Hay mucho ruido en la calle. (Er is veel lawaai op straat.)"
    ],
    [
     "**la noche**",
     "de nacht",
-    "Me quedo tres noches."
+    "Me quedo tres noches. (Ik blijf drie nachten.)"
    ],
    [
     "**el baño / la ducha**",
     "de badkamer, het toilet / de douche",
-    "La ducha no tiene agua caliente."
+    "La ducha no tiene agua caliente. (De douche heeft geen warm water.)"
    ],
    [
     "**la cama de matrimonio**",
     "het tweepersoonsbed",
-    "Prefiero una cama de matrimonio."
+    "Prefiero una cama de matrimonio. (Ik heb liever een tweepersoonsbed.)"
    ],
    [
     "**la almohada / la manta**",
     "het kussen / de deken",
-    "Necesito una almohada más."
+    "Necesito una almohada más. (Ik heb nog een kussen nodig.)"
    ],
    [
     "**el wifi / la contraseña**",
     "het wifi / het wachtwoord",
-    "¿Cuál es la contraseña del wifi?"
+    "¿Cuál es la contraseña del wifi? (Wat is het wifi-wachtwoord?)"
    ],
    [
     "**el ascensor**",
     "de lift",
-    "El ascensor está al fondo del pasillo."
+    "El ascensor está al fondo del pasillo. (De lift is aan het eind van de gang.)"
    ],
    [
     "**la piscina**",
     "het zwembad",
-    "La piscina abre a las diez."
+    "La piscina abre a las diez. (Het zwembad gaat om tien uur open.)"
    ],
    [
     "**la planta baja**",
     "de begane grond",
-    "El restaurante está en la planta baja."
+    "El restaurante está en la planta baja. (Het restaurant is op de begane grond.)"
    ],
    [
     "**la caja fuerte**",
     "de kluis",
-    "La caja fuerte está en el armario."
+    "La caja fuerte está en el armario. (De kluis staat in de kast.)"
    ],
    [
     "**las vistas**",
     "het uitzicht",
-    "Quisiera una habitación con vistas al mar."
+    "Quisiera una habitación con vistas al mar. (Ik wil graag een kamer met uitzicht op zee.)"
    ],
    [
     "**la factura**",
     "de rekening (met btw), de factuur",
-    "Necesito una factura, por favor."
+    "Necesito una factura, por favor. (Ik heb een factuur nodig, alstublieft.)"
    ],
    [
     "**quedarse**",
     "blijven (overnachten)",
-    "Me quedo dos noches."
+    "Me quedo dos noches. (Ik blijf twee nachten.)"
    ],
    [
     "**funcionar**",
     "werken (van apparaten)",
-    "La tele no funciona."
+    "La tele no funciona. (De tv werkt niet.)"
    ],
    [
     "**hacer el check-in / el check-out**",
     "inchecken / uitchecken",
-    "Quiero hacer el check-in."
+    "Quiero hacer el check-in. (Ik wil inchecken.)"
    ]
   ]
  },
@@ -54893,22 +55016,22 @@
    [
     "**la ropa**",
     "de kleding",
-    "enkelvoud: La ropa está limpia."
+    "enkelvoud: La ropa está limpia. (De kleding is schoon.)"
    ],
    [
     "**la camisa / la camiseta**",
     "het overhemd / het T-shirt",
-    "Necesito una camisa blanca para la boda."
+    "Necesito una camisa blanca para la boda. (Ik heb een wit overhemd nodig voor de bruiloft.)"
    ],
    [
     "**el jersey**",
     "de trui",
-    "Hace frío: ponte el jersey."
+    "Hace frío: ponte el jersey. (Het is koud: trek je trui aan.)"
    ],
    [
     "**la chaqueta / el abrigo**",
     "het jasje, de (korte) jas / de winterjas",
-    "En invierno llevo un abrigo largo."
+    "En invierno llevo un abrigo largo. (In de winter draag ik een lange jas.)"
    ],
    [
     "**los pantalones / los vaqueros**",
@@ -54918,7 +55041,7 @@
    [
     "**la falda / el vestido**",
     "de rok / de jurk",
-    "Ella lleva un vestido azul muy bonito."
+    "Ella lleva un vestido azul muy bonito. (Ze draagt een erg mooie blauwe jurk.)"
    ],
    [
     "**los zapatos / las zapatillas**",
@@ -54928,27 +55051,27 @@
    [
     "**los calcetines**",
     "de sokken",
-    "Tengo calcetines nuevos para correr."
+    "Tengo calcetines nuevos para correr. (Ik heb nieuwe sokken om in te hardlopen.)"
    ],
    [
     "**el bañador**",
     "de zwembroek, het badpak",
-    "No olvides el bañador para la piscina."
+    "No olvides el bañador para la piscina. (Vergeet je zwembroek niet voor het zwembad.)"
    ],
    [
     "**el gorro / la gorra**",
     "de muts / de pet",
-    "En invierno llevo gorro y en verano, gorra."
+    "En invierno llevo gorro y en verano, gorra. (In de winter draag ik een muts en in de zomer een pet.)"
    ],
    [
     "**la bufanda / los guantes**",
     "de sjaal / de handschoenen",
-    "Con este frío necesito bufanda y guantes."
+    "Con este frío necesito bufanda y guantes. (Met deze kou heb ik een sjaal en handschoenen nodig.)"
    ],
    [
     "**el bolso / la mochila**",
     "de handtas / de rugzak",
-    "Mi mochila es negra y muy ligera."
+    "Mi mochila es negra y muy ligera. (Mijn rugzak is zwart en erg licht.)"
    ],
    [
     "**las gafas (de sol)**",
@@ -54958,27 +55081,27 @@
    [
     "**la talla / el número**",
     "de maat (kleding) / de maat (schoenen)",
-    "¿Qué número calzas?"
+    "¿Qué número calzas? (Welke schoenmaat heb je?)"
    ],
    [
     "**ponerse / quitarse**",
     "aantrekken / uittrekken",
-    "Me pongo el abrigo."
+    "Me pongo el abrigo. (Ik trek mijn jas aan.)"
    ],
    [
     "**llevar**",
     "dragen (kleding)",
-    "Llevo vaqueros."
+    "Llevo vaqueros. (Ik draag een spijkerbroek.)"
    ],
    [
     "**rojo · azul · amarillo · verde**",
     "rood · blauw · geel · groen",
-    "una falda roja, unos zapatos azules"
+    "una falda roja, unos zapatos azules (een rode rok, een paar blauwe schoenen)"
    ],
    [
     "**negro · blanco · gris · marrón**",
     "zwart · wit · grijs · bruin",
-    "unos zapatos negros, unas botas marrones"
+    "unos zapatos negros, unas botas marrones (een paar zwarte schoenen, een paar bruine laarzen)"
    ],
    [
     "**naranja · rosa · morado**",
@@ -54988,97 +55111,97 @@
    [
     "**claro / oscuro**",
     "licht / donker",
-    "azul claro, verde oscuro"
+    "azul claro, verde oscuro (lichtblauw, donkergroen)"
    ],
    [
     "**de algodón · de lana · de cuero**",
     "van katoen · van wol · van leer",
-    "Este jersey es de lana."
+    "Este jersey es de lana. (Deze trui is van wol.)"
    ],
    [
     "**de madera · de metal · de cristal**",
     "van hout · van metaal · van glas",
-    "La mesa es de madera."
+    "La mesa es de madera. (De tafel is van hout.)"
    ],
    [
     "**las botas**",
     "de laarzen",
-    "Llevo botas cuando llueve."
+    "Llevo botas cuando llueve. (Als het regent, draag ik laarzen.)"
    ],
    [
     "**el cinturón**",
     "de riem",
-    "Necesito un cinturón negro."
+    "Necesito un cinturón negro. (Ik heb een zwarte riem nodig.)"
    ],
    [
     "**el pijama**",
     "de pyjama",
-    "En invierno duermo con pijama largo."
+    "En invierno duermo con pijama largo. (In de winter slaap ik in een lange pyjama.)"
    ],
    [
     "**la ropa interior**",
     "het ondergoed",
-    "Quiero comprar ropa interior de algodón."
+    "Quiero comprar ropa interior de algodón. (Ik wil katoenen ondergoed kopen.)"
    ],
    [
     "**probarse (o → ue)**",
     "passen",
-    "¿Me lo puedo probar?"
+    "¿Me lo puedo probar? (Mag ik dit passen?)"
    ],
    [
     "**el probador**",
     "de paskamer",
-    "El probador está al fondo, a la derecha."
+    "El probador está al fondo, a la derecha. (De paskamer is achterin, aan de rechterkant.)"
    ],
    [
     "**quedar bien / mal**",
     "goed / slecht staan",
-    "Te queda muy bien."
+    "Te queda muy bien. (Het staat je erg goed.)"
    ],
    [
     "**ancho / estrecho**",
     "wijd / nauw",
-    "Los pantalones me quedan anchos."
+    "Los pantalones me quedan anchos. (De broek zit me te wijd.)"
    ],
    [
     "**largo / corto**",
     "lang / kort",
-    "una falda larga, mangas cortas"
+    "una falda larga, mangas cortas (een lange rok, korte mouwen)"
    ],
    [
     "**el dependiente / la dependienta**",
     "de verkoper / de verkoopster",
-    "La dependienta me ayuda."
+    "La dependienta me ayuda. (De verkoopster helpt me.)"
    ],
    [
     "**el cliente / la clienta**",
     "de klant(e)",
-    "Los clientes esperan en la cola."
+    "Los clientes esperan en la cola. (De klanten wachten in de rij.)"
    ],
    [
     "**el escaparate**",
     "de etalage",
-    "Me gusta ese abrigo del escaparate."
+    "Me gusta ese abrigo del escaparate. (Ik vind die jas in de etalage mooi.)"
    ],
    [
     "**la oferta**",
     "de aanbieding",
-    "Este jersey está en oferta."
+    "Este jersey está en oferta. (Deze trui is in de aanbieding.)"
    ],
    [
     "**la bolsa**",
     "de tas (plastic, papier)",
-    "¿Quiere una bolsa?"
+    "¿Quiere una bolsa? (Wilt u een tas?)"
    ],
    [
     "**la caja**",
     "de kassa",
-    "Se paga en la caja."
+    "Se paga en la caja. (Je betaalt bij de kassa.)"
    ],
    [
     "**hacer cola**",
     "in de rij staan",
-    "Hay que hacer cola en la caja."
+    "Hay que hacer cola en la caja. (Je moet bij de kassa in de rij staan.)"
    ]
   ]
  },
@@ -55102,77 +55225,77 @@
    [
     "**la ciudad / el pueblo**",
     "de stad / het dorp",
-    "Vivo en una ciudad, pero mi abuela vive en un pueblo."
+    "Vivo en una ciudad, pero mi abuela vive en un pueblo. (Ik woon in een stad, maar mijn oma woont in een dorp.)"
    ],
    [
     "**el centro / el barrio**",
     "het centrum / de wijk",
-    "Mi barrio está cerca del centro."
+    "Mi barrio está cerca del centro. (Mijn wijk ligt dicht bij het centrum.)"
    ],
    [
     "**la calle / la avenida / la plaza**",
     "de straat / de laan / het plein",
-    "La tienda está en la Plaza Mayor."
+    "La tienda está en la Plaza Mayor. (De winkel ligt aan de Plaza Mayor.)"
    ],
    [
     "**el ayuntamiento**",
     "het gemeentehuis",
-    "El ayuntamiento abre a las nueve."
+    "El ayuntamiento abre a las nueve. (Het gemeentehuis gaat om negen uur open.)"
    ],
    [
     "**la iglesia / la catedral**",
     "de kerk / de kathedraal",
-    "La catedral está en el centro."
+    "La catedral está en el centro. (De kathedraal staat in het centrum.)"
    ],
    [
     "**el mercado / el supermercado**",
     "de markt / de supermarkt",
-    "Compro fruta fresca en el mercado."
+    "Compro fruta fresca en el mercado. (Ik koop vers fruit op de markt.)"
    ],
    [
     "**la tienda**",
     "de winkel",
-    "Esta tienda cierra a las ocho."
+    "Esta tienda cierra a las ocho. (Deze winkel sluit om acht uur.)"
    ],
    [
     "**la farmacia**",
     "de apotheek",
-    "Hay una farmacia de guardia en la plaza."
+    "Hay una farmacia de guardia en la plaza. (Op het plein is een apotheek met nachtdienst.)"
    ],
    [
     "**el banco / el cajero (automático)**",
     "de bank / de geldautomaat",
-    "Voy al cajero a sacar dinero."
+    "Voy al cajero a sacar dinero. (Ik ga naar de geldautomaat om geld op te nemen.)"
    ],
    [
     "**Correos / la oficina de Correos**",
     "het postkantoor",
-    "Voy a Correos a enviar un paquete."
+    "Voy a Correos a enviar un paquete. (Ik ga naar het postkantoor om een pakket te versturen.)"
    ],
    [
     "**la comisaría**",
     "het politiebureau",
-    "Voy a la comisaría a denunciar un robo."
+    "Voy a la comisaría a denunciar un robo. (Ik ga naar het politiebureau om aangifte te doen van een diefstal.)"
    ],
    [
     "**el hospital / el centro de salud**",
     "het ziekenhuis / het gezondheidscentrum (huisarts)",
-    "Mi médico está en el centro de salud."
+    "Mi médico está en el centro de salud. (Mijn huisarts zit in het gezondheidscentrum.)"
    ],
    [
     "**el semáforo**",
     "het stoplicht",
-    "El semáforo está en rojo."
+    "El semáforo está en rojo. (Het stoplicht staat op rood.)"
    ],
    [
     "**el cruce / la esquina**",
     "het kruispunt / de hoek",
-    "en la esquina"
+    "en la esquina (op de hoek)"
    ],
    [
     "**el paso de peatones**",
     "het zebrapad",
-    "Cruza por el paso de peatones."
+    "Cruza por el paso de peatones. (Steek over bij het zebrapad.)"
    ],
    [
     "**el aparcamiento**",
@@ -55182,17 +55305,17 @@
    [
     "**abierto / cerrado**",
     "open / dicht",
-    "El banco está cerrado los sábados."
+    "El banco está cerrado los sábados. (De bank is op zaterdag gesloten.)"
    ],
    [
     "**las rebajas**",
     "de uitverkoop",
-    "En enero hay rebajas en todas las tiendas."
+    "En enero hay rebajas en todas las tiendas. (In januari is er uitverkoop in alle winkels.)"
    ],
    [
     "**el precio**",
     "de prijs",
-    "¿Cuál es el precio de estas zapatillas?"
+    "¿Cuál es el precio de estas zapatillas? (Wat is de prijs van deze sportschoenen?)"
    ]
   ]
  },
@@ -55216,87 +55339,87 @@
    [
     "**el dinero**",
     "het geld",
-    "No llevo mucho dinero encima."
+    "No llevo mucho dinero encima. (Ik heb niet veel geld bij me.)"
    ],
    [
     "**en efectivo**",
     "contant",
-    "¿Puedo pagar en efectivo?"
+    "¿Puedo pagar en efectivo? (Mag ik contant betalen?)"
    ],
    [
     "**la tarjeta (de crédito)**",
     "de (credit)card",
-    "¿Aceptan tarjeta de crédito?"
+    "¿Aceptan tarjeta de crédito? (Accepteren jullie creditcards?)"
    ],
    [
     "**ahorrar / gastar**",
     "sparen / uitgeven",
-    "Quiero ahorrar para el viaje."
+    "Quiero ahorrar para el viaje. (Ik wil sparen voor de reis.)"
    ],
    [
     "**devolver (o → ue)**",
     "terugbrengen, terugbetalen",
-    "¿Me lo puede devolver?"
+    "¿Me lo puede devolver? (Kunt u dat terugbrengen?)"
    ],
    [
     "**el recibo / el tique**",
     "de kassabon",
-    "¿Me da el tique, por favor?"
+    "¿Me da el tique, por favor? (Mag ik de bon, alstublieft?)"
    ],
    [
     "**el cambio**",
     "het wisselgeld",
-    "Quédese con el cambio."
+    "Quédese con el cambio. (Houd het wisselgeld maar.)"
    ],
    [
     "**la cuenta (bancaria)**",
     "de (bank)rekening",
-    "Tengo una cuenta en este banco."
+    "Tengo una cuenta en este banco. (Ik heb een rekening bij deze bank.)"
    ],
    [
     "**el descuento**",
     "de korting",
-    "¿Hay descuento para estudiantes?"
+    "¿Hay descuento para estudiantes? (Is er korting voor studenten?)"
    ],
    [
     "**barato / caro**",
     "goedkoop / duur",
-    "Este abrigo es demasiado caro."
+    "Este abrigo es demasiado caro. (Deze jas is te duur.)"
    ],
    [
     "**¿Cuánto es?**",
     "Hoeveel is het?",
-    "¿Cuánto es todo? — Son doce euros."
+    "¿Cuánto es todo? — Son doce euros. (Hoeveel is het allemaal? — Twaalf euro.)"
    ],
    [
     "**¿Cuánto cuesta? / ¿Cuánto cuestan?**",
     "Hoeveel kost het? / Hoeveel kosten ze?",
-    "¿Cuánto cuestan estos zapatos?"
+    "¿Cuánto cuestan estos zapatos? (Hoeveel kosten deze schoenen?)"
    ],
    [
     "**el billete / la moneda**",
     "het bankbiljet / de munt",
-    "Solo tengo billetes de veinte."
+    "Solo tengo billetes de veinte. (Ik heb alleen briefjes van twintig.)"
    ],
    [
     "**sacar dinero**",
     "geld opnemen",
-    "Saco dinero del cajero."
+    "Saco dinero del cajero. (Ik neem geld op bij de geldautomaat.)"
    ],
    [
     "**cambiar**",
     "ruilen, wisselen",
-    "¿Puedo cambiarlo por otra talla?"
+    "¿Puedo cambiarlo por otra talla? (Kan ik dit omruilen voor een andere maat?)"
    ],
    [
     "**la factura**",
     "de factuur",
-    "¿Me puede dar la factura?"
+    "¿Me puede dar la factura? (Kunt u me de factuur geven?)"
    ],
    [
     "**¿Aceptan tarjeta?**",
     "Accepteren jullie kaart?",
-    "Sí, aceptamos todas las tarjetas."
+    "Sí, aceptamos todas las tarjetas. (Ja, we accepteren alle kaarten.)"
    ]
   ]
  },
@@ -58595,192 +58718,192 @@
    [
     "**el campo**",
     "het platteland; ook: het veld",
-    "Los fines de semana vamos al campo."
+    "Los fines de semana vamos al campo. (In het weekend gaan we naar het platteland.)"
    ],
    [
     "**la montaña**",
     "de berg; ook: de bergen (als gebied)",
-    "En invierno esquiamos en la montaña."
+    "En invierno esquiamos en la montaña. (In de winter skiën we in de bergen.)"
    ],
    [
     "**el río / el lago**",
     "de rivier / het meer",
-    "Nos bañamos en el lago."
+    "Nos bañamos en el lago. (We zwemmen in het meer.)"
    ],
    [
     "**el mar**",
     "de zee",
-    "Me encanta nadar en el mar."
+    "Me encanta nadar en el mar. (Ik zwem dolgraag in de zee.)"
    ],
    [
     "**la isla**",
     "het eiland",
-    "Mallorca es una isla muy bonita."
+    "Mallorca es una isla muy bonita. (Mallorca is een erg mooi eiland.)"
    ],
    [
     "**el bosque**",
     "het bos",
-    "Corro por el bosque los domingos."
+    "Corro por el bosque los domingos. (Op zondag hardloop ik door het bos.)"
    ],
    [
     "**el cielo**",
     "de lucht, de hemel",
-    "Hoy el cielo está muy azul."
+    "Hoy el cielo está muy azul. (Vandaag is de lucht erg blauw.)"
    ],
    [
     "**el sol / la luna / la estrella**",
     "de zon / de maan / de ster",
-    "Esta noche se ven muchas estrellas."
+    "Esta noche se ven muchas estrellas. (Vanavond zie je veel sterren.)"
    ],
    [
     "**el árbol / la flor**",
     "de boom / de bloem",
-    "En primavera los árboles tienen flores."
+    "En primavera los árboles tienen flores. (In de lente staan de bomen in bloei.)"
    ],
    [
     "**el animal**",
     "het dier",
-    "¿Qué animales tienes en casa?"
+    "¿Qué animales tienes en casa? (Welke dieren heb je thuis?)"
    ],
    [
     "**el perro / el gato / el pájaro**",
     "de hond / de kat / de vogel",
-    "Mi vecino tiene un perro y dos gatos."
+    "Mi vecino tiene un perro y dos gatos. (Mijn buurman heeft een hond en twee katten.)"
    ],
    [
     "**el paisaje**",
     "het landschap",
-    "El paisaje de la sierra es precioso."
+    "El paisaje de la sierra es precioso. (Het landschap van het gebergte is prachtig.)"
    ],
    [
     "**la primavera / el verano**",
     "de lente / de zomer",
-    "En verano hace mucho calor en Sevilla."
+    "En verano hace mucho calor en Sevilla. (In de zomer is het erg warm in Sevilla.)"
    ],
    [
     "**el otoño / el invierno**",
     "de herfst / de winter",
-    "En otoño llueve mucho en el norte."
+    "En otoño llueve mucho en el norte. (In de herfst regent het veel in het noorden.)"
    ],
    [
     "**la playa / la costa**",
     "het strand / de kust",
-    "Pasamos el día en la playa."
+    "Pasamos el día en la playa. (We brengen de dag door op het strand.)"
    ],
    [
     "**el medio ambiente**",
     "het milieu",
-    "Es importante cuidar el medio ambiente."
+    "Es importante cuidar el medio ambiente. (Het is belangrijk om voor het milieu te zorgen.)"
    ],
    [
     "**reciclar / la basura**",
     "recyclen / het afval",
-    "En casa reciclamos el papel y el vidrio."
+    "En casa reciclamos el papel y el vidrio. (Thuis recyclen we papier en glas.)"
    ],
    [
     "**la contaminación**",
     "de vervuiling",
-    "En las ciudades grandes hay mucha contaminación."
+    "En las ciudades grandes hay mucha contaminación. (In grote steden is veel vervuiling.)"
    ],
    [
     "**el cambio climático**",
     "de klimaatverandering",
-    "El cambio climático preocupa a mucha gente."
+    "El cambio climático preocupa a mucha gente. (De klimaatverandering baart veel mensen zorgen.)"
    ],
    [
     "**¿Qué tiempo hace?**",
     "Wat voor weer is het?",
-    "¿Qué tiempo hace hoy en Madrid? — Hace sol."
+    "¿Qué tiempo hace hoy en Madrid? — Hace sol. (Wat voor weer is het vandaag in Madrid? — Het is zonnig.)"
    ],
    [
     "**Estamos a 30 grados.**",
     "Het is 30 graden.",
-    "Estamos a 5 grados y llueve."
+    "Estamos a 5 grados y llueve. (Het is 5 graden en het regent.)"
    ],
    [
     "**la lluvia / llover (o → ue)**",
     "de regen / regenen",
-    "La lluvia empieza por la tarde."
+    "La lluvia empieza por la tarde. (De regen begint 's middags.)"
    ],
    [
     "**la nieve / nevar (e → ie)**",
     "de sneeuw / sneeuwen",
-    "Hay mucha nieve en la sierra."
+    "Hay mucha nieve en la sierra. (Er ligt veel sneeuw in het gebergte.)"
    ],
    [
     "**el viento**",
     "de wind",
-    "Hoy hay mucho viento."
+    "Hoy hay mucho viento. (Vandaag waait het hard.)"
    ],
    [
     "**la nube / nublado**",
     "de wolk / bewolkt",
-    "Hay muchas nubes grises."
+    "Hay muchas nubes grises. (Er zijn veel grijze wolken.)"
    ],
    [
     "**la niebla**",
     "de mist",
-    "Con tanta niebla no se ve nada."
+    "Con tanta niebla no se ve nada. (Met zoveel mist zie je niets.)"
    ],
    [
     "**la tormenta**",
     "het onweer, de storm",
-    "Esta noche habrá tormenta."
+    "Esta noche habrá tormenta. (Vanavond komt er onweer.)"
    ],
    [
     "**el hielo / la helada**",
     "het ijs / de vorst",
-    "Esta mañana había hielo en la calle."
+    "Esta mañana había hielo en la calle. (Vanochtend lag er ijs op straat.)"
    ],
    [
     "**la temperatura**",
     "de temperatuur",
-    "La temperatura máxima es de 28 grados."
+    "La temperatura máxima es de 28 grados. (De maximumtemperatuur is 28 graden.)"
    ],
    [
     "**el grado**",
     "de graad",
-    "Estamos a veinte grados."
+    "Estamos a veinte grados. (Het is twintig graden.)"
    ],
    [
     "**la previsión del tiempo**",
     "de weersverwachting",
-    "Según la previsión del tiempo, mañana llueve."
+    "Según la previsión del tiempo, mañana llueve. (Volgens de weersverwachting regent het morgen.)"
    ],
    [
     "**el paraguas**",
     "de paraplu",
-    "Llévate el paraguas, por favor."
+    "Llévate el paraguas, por favor. (Neem alsjeblieft je paraplu mee.)"
    ],
    [
     "**soleado / despejado**",
     "zonnig / onbewolkt",
-    "Hoy el día está despejado."
+    "Hoy el día está despejado. (Vandaag is het onbewolkt.)"
    ],
    [
     "**mojado / seco**",
     "nat / droog",
-    "El suelo está mojado."
+    "El suelo está mojado. (De grond is nat.)"
    ],
    [
     "**hace fresco**",
     "het is fris",
-    "Por la noche hace fresco."
+    "Por la noche hace fresco. ('s Avonds is het fris.)"
    ],
    [
     "**la ola de calor**",
     "de hittegolf",
-    "Esta semana hay una ola de calor."
+    "Esta semana hay una ola de calor. (Deze week is er een hittegolf.)"
    ],
    [
     "**el clima**",
     "het klimaat",
-    "El clima del sur es muy seco."
+    "El clima del sur es muy seco. (Het klimaat in het zuiden is erg droog.)"
    ],
    [
     "**mojarse**",
     "nat worden",
-    "Me he mojado sin paraguas."
+    "Me he mojado sin paraguas. (Ik ben zonder paraplu nat geworden.)"
    ]
   ]
  },
@@ -71561,62 +71684,62 @@
    [
     "hoy",
     "vandaag",
-    "Hoy es sábado."
+    "Hoy es sábado. (Vandaag is het zaterdag.)"
    ],
    [
     "la casa",
     "het huis",
-    "Mi casa es pequeña."
+    "Mi casa es pequeña. (Mijn huis is klein.)"
    ],
    [
     "pequeño/pequeña",
     "klein",
-    "El balcón es pequeño."
+    "El balcón es pequeño. (Het balkon is klein.)"
    ],
    [
     "el balcón",
     "het balkon",
-    "El balcón es muy bonito."
+    "El balcón es muy bonito. (Het balkon is erg mooi.)"
    ],
    [
     "bonito/bonita",
     "mooi",
-    "Es una casa muy bonita."
+    "Es una casa muy bonita. (Het is een erg mooi huis.)"
    ],
    [
     "esta tarde",
     "vanavond / vanmiddag",
-    "Esta tarde estudio español."
+    "Esta tarde estudio español. (Vanmiddag leer ik Spaans.)"
    ],
    [
     "el parque",
     "het park",
-    "Vamos al parque."
+    "Vamos al parque. (We gaan naar het park.)"
    ],
    [
     "la pelota",
     "de bal",
-    "El niño tiene una pelota."
+    "El niño tiene una pelota. (Het jongetje heeft een bal.)"
    ],
    [
     "quedar",
     "afspreken",
-    "Quedamos en la plaza."
+    "Quedamos en la plaza. (We spreken af op het plein.)"
    ],
    [
     "la puerta",
     "de ingang / de deur",
-    "Estoy en la puerta."
+    "Estoy en la puerta. (Ik sta bij de ingang.)"
    ],
    [
     "después",
     "daarna",
-    "Después tomamos un café."
+    "Después tomamos un café. (Daarna drinken we een koffie.)"
    ],
    [
     "un beso",
     "een kus (als groet aan het eind)",
-    "Un beso y hasta pronto."
+    "Un beso y hasta pronto. (Een kus en tot snel.)"
    ]
   ]
  },
@@ -71766,62 +71889,62 @@
    [
     "el menú del día",
     "het dagmenu",
-    "El menú del día cuesta doce euros."
+    "El menú del día cuesta doce euros. (Het dagmenu kost twaalf euro.)"
    ],
    [
     "los primeros",
     "de voorgerechten (op de menukaart)",
-    "De primero quiero ensalada."
+    "De primero quiero ensalada. (Als voorgerecht wil ik een salade.)"
    ],
    [
     "los segundos",
     "de hoofdgerechten (op de menukaart)",
-    "De segundo quiero pollo."
+    "De segundo quiero pollo. (Als hoofdgerecht wil ik kip.)"
    ],
    [
     "el postre",
     "het toetje",
-    "El postre es un flan."
+    "El postre es un flan. (Het toetje is een flan.)"
    ],
    [
     "la sopa",
     "de soep",
-    "La sopa está caliente."
+    "La sopa está caliente. (De soep is heet.)"
    ],
    [
     "la ensalada",
     "de salade",
-    "Quiero una ensalada mixta."
+    "Quiero una ensalada mixta. (Ik wil een gemengde salade.)"
    ],
    [
     "el pollo",
     "de kip",
-    "El pollo con patatas es muy rico."
+    "El pollo con patatas es muy rico. (De kip met aardappels is erg lekker.)"
    ],
    [
     "el pescado",
     "de vis",
-    "Hoy hay pescado a la plancha."
+    "Hoy hay pescado a la plancha. (Vandaag is er gegrilde vis.)"
    ],
    [
     "beber",
     "drinken",
-    "¿Qué quieres beber?"
+    "¿Qué quieres beber? (Wat wil je drinken?)"
    ],
    [
     "el camarero",
     "de ober",
-    "El camarero es muy simpático."
+    "El camarero es muy simpático. (De ober is erg aardig.)"
    ],
    [
     "para mí",
     "voor mij",
-    "Para mí, un café."
+    "Para mí, un café. (Voor mij een koffie.)"
    ],
    [
     "enseguida",
     "meteen, zo dadelijk",
-    "Enseguida lo traigo."
+    "Enseguida lo traigo. (Ik breng het zo.)"
    ]
   ]
  },
@@ -71969,62 +72092,62 @@
    [
     "tener ... años",
     "... jaar zijn",
-    "Tengo treinta y dos años."
+    "Tengo treinta y dos años. (Ik ben tweeëndertig jaar.)"
    ],
    [
     "vivir",
     "wonen",
-    "Vivo en Madrid."
+    "Vivo en Madrid. (Ik woon in Madrid.)"
    ],
    [
     "la oficina",
     "het kantoor",
-    "Trabajo en una oficina."
+    "Trabajo en una oficina. (Ik werk op een kantoor.)"
    ],
    [
     "el centro",
     "het centrum",
-    "La oficina está en el centro."
+    "La oficina está en el centro. (Het kantoor ligt in het centrum.)"
    ],
    [
     "llegar",
     "aankomen",
-    "Llego a casa a las seis."
+    "Llego a casa a las seis. (Ik kom om zes uur thuis.)"
    ],
    [
     "el novio",
     "de vriend (partner)",
-    "Vivo con mi novio."
+    "Vivo con mi novio. (Ik woon samen met mijn vriend.)"
    ],
    [
     "el gato",
     "de kat",
-    "El gato se llama Tigre."
+    "El gato se llama Tigre. (De kat heet Tigre.)"
    ],
    [
     "el fin de semana",
     "het weekend",
-    "El fin de semana descanso."
+    "El fin de semana descanso. (In het weekend rust ik.)"
    ],
    [
     "caminar",
     "lopen, wandelen",
-    "Me gusta caminar por el parque."
+    "Me gusta caminar por el parque. (Ik wandel graag door het park.)"
    ],
    [
     "cocinar",
     "koken",
-    "Los sábados me gusta cocinar."
+    "Los sábados me gusta cocinar. (Op zaterdag kook ik graag.)"
    ],
    [
     "todos los días",
     "elke dag",
-    "Estudio todos los días."
+    "Estudio todos los días. (Ik leer elke dag.)"
    ],
    [
     "favorito/favorita",
     "favoriet",
-    "Mi color favorito es el azul."
+    "Mi color favorito es el azul. (Mijn lievelingskleur is blauw.)"
    ]
   ]
  },
@@ -72186,62 +72309,62 @@
    [
     "buscar",
     "zoeken",
-    "Busco un piso en el centro."
+    "Busco un piso en el centro. (Ik zoek een appartement in het centrum.)"
    ],
    [
     "la habitación",
     "de kamer",
-    "La habitación es pequeña."
+    "La habitación es pequeña. (De kamer is klein.)"
    ],
    [
     "libre",
     "vrij",
-    "Hay una habitación libre."
+    "Hay una habitación libre. (Er is een kamer vrij.)"
    ],
    [
     "el piso",
     "de flat, het appartement",
-    "El piso es grande."
+    "El piso es grande. (Het appartement is groot.)"
    ],
    [
     "luminoso/luminosa",
     "licht (veel daglicht)",
-    "El salón es muy luminoso."
+    "El salón es muy luminoso. (De woonkamer is erg licht.)"
    ],
    [
     "la cocina",
     "de keuken",
-    "La cocina tiene una mesa."
+    "La cocina tiene una mesa. (In de keuken staat een tafel.)"
    ],
    [
     "el baño",
     "de badkamer",
-    "Hay un baño para tres personas."
+    "Hay un baño para tres personas. (Er is één badkamer voor drie personen.)"
    ],
    [
     "el salón",
     "de woonkamer",
-    "El salón tiene televisión."
+    "El salón tiene televisión. (In de woonkamer staat een televisie.)"
    ],
    [
     "la terraza",
     "het terras",
-    "Hay una terraza pequeña."
+    "Hay una terraza pequeña. (Er is een klein terras.)"
    ],
    [
     "el ascensor",
     "de lift",
-    "No hay ascensor."
+    "No hay ascensor. (Er is geen lift.)"
    ],
    [
     "al mes",
     "per maand",
-    "Son 280 euros al mes."
+    "Son 280 euros al mes. (Het is 280 euro per maand.)"
    ],
    [
     "los gastos",
     "de vaste kosten (gas, water, licht)",
-    "Los gastos no están incluidos."
+    "Los gastos no están incluidos. (De vaste kosten zijn niet inbegrepen.)"
    ]
   ]
  },
@@ -72444,62 +72567,62 @@
    [
     "la lista de la compra",
     "het boodschappenlijstje",
-    "Escribo la lista de la compra."
+    "Escribo la lista de la compra. (Ik schrijf het boodschappenlijstje.)"
    ],
    [
     "la leche",
     "de melk",
-    "Bebo leche por la mañana."
+    "Bebo leche por la mañana. (Ik drink 's ochtends melk.)"
    ],
    [
     "los huevos",
     "de eieren",
-    "Compro seis huevos."
+    "Compro seis huevos. (Ik koop zes eieren.)"
    ],
    [
     "la manzana",
     "de appel",
-    "Me gusta la manzana verde."
+    "Me gusta la manzana verde. (Ik hou van de groene appel.)"
    ],
    [
     "el supermercado",
     "de supermarkt",
-    "El supermercado abre a las nueve."
+    "El supermercado abre a las nueve. (De supermarkt gaat om negen uur open.)"
    ],
    [
     "comprar",
     "kopen",
-    "Compro pan todos los días."
+    "Compro pan todos los días. (Ik koop elke dag brood.)"
    ],
    [
     "cerca de",
     "dicht bij",
-    "Mi casa está cerca de la estación."
+    "Mi casa está cerca de la estación. (Mijn huis ligt dicht bij het station.)"
    ],
    [
     "cerrar",
     "sluiten",
-    "La tienda cierra a las ocho."
+    "La tienda cierra a las ocho. (De winkel sluit om acht uur.)"
    ],
    [
     "la estación",
     "het station",
-    "El tren sale de la estación a las ocho."
+    "El tren sale de la estación a las ocho. (De trein vertrekt om acht uur van het station.)"
    ],
    [
     "la cena",
     "het avondeten",
-    "La cena es a las nueve."
+    "La cena es a las nueve. (Het avondeten is om negen uur.)"
    ],
    [
     "hasta",
     "tot",
-    "Trabajo hasta las cinco."
+    "Trabajo hasta las cinco. (Ik werk tot vijf uur.)"
    ],
    [
     "poder",
     "kunnen",
-    "¿Puedes venir esta tarde?"
+    "¿Puedes venir esta tarde? (Kun je vanmiddag komen?)"
    ]
   ]
  },
@@ -72649,62 +72772,62 @@
    [
     "el horario",
     "het rooster",
-    "Mi horario cambia cada semana."
+    "Mi horario cambia cada semana. (Mijn rooster verandert elke week.)"
    ],
    [
     "la piscina",
     "het zwembad",
-    "Voy a la piscina los sábados."
+    "Voy a la piscina los sábados. (Ik ga op zaterdag naar het zwembad.)"
    ],
    [
     "la biblioteca",
     "de bibliotheek",
-    "Estudio en la biblioteca."
+    "Estudio en la biblioteca. (Ik studeer in de bibliotheek.)"
    ],
    [
     "de … a …",
     "van … tot …",
-    "Trabajo de nueve a cinco."
+    "Trabajo de nueve a cinco. (Ik werk van negen tot vijf.)"
    ],
    [
     "por la mañana",
     "'s ochtends",
-    "Por la mañana tomo café."
+    "Por la mañana tomo café. ('s Ochtends drink ik koffie.)"
    ],
    [
     "por la tarde",
     "'s middags",
-    "Por la tarde voy al mercado."
+    "Por la tarde voy al mercado. ('s Middags ga ik naar de markt.)"
    ],
    [
     "por la noche",
     "'s avonds / 's nachts",
-    "Por la noche veo la tele."
+    "Por la noche veo la tele. ('s Avonds kijk ik tv.)"
    ],
    [
     "el cine",
     "de bioscoop",
-    "El cine está en el centro."
+    "El cine está en el centro. (De bioscoop is in het centrum.)"
    ],
    [
     "el dibujo",
     "het tekenen",
-    "Me gusta el dibujo."
+    "Me gusta el dibujo. (Ik hou van tekenen.)"
    ],
    [
     "la abuela",
     "de oma",
-    "Mi abuela vive en Sevilla."
+    "Mi abuela vive en Sevilla. (Mijn oma woont in Sevilla.)"
    ],
    [
     "dormir",
     "slapen",
-    "Duermo ocho horas."
+    "Duermo ocho horas. (Ik slaap acht uur.)"
    ],
    [
     "estudiar",
     "studeren",
-    "Estudio español todos los días."
+    "Estudio español todos los días. (Ik leer elke dag Spaans.)"
    ]
   ]
  },
@@ -72854,62 +72977,62 @@
    [
     "la postal",
     "de ansichtkaart",
-    "Escribo una postal a mi tío."
+    "Escribo una postal a mi tío. (Ik schrijf een ansichtkaart aan mijn oom.)"
    ],
    [
     "querido/querida",
     "lieve (aanhef van een brief)",
-    "Querido Pedro:"
+    "Querido Pedro: (Lieve Pedro,)"
    ],
    [
     "el norte",
     "het noorden",
-    "Bilbao está en el norte."
+    "Bilbao está en el norte. (Bilbao ligt in het noorden.)"
    ],
    [
     "la ciudad",
     "de stad",
-    "Mi ciudad es pequeña."
+    "Mi ciudad es pequeña. (Mijn stad is klein.)"
    ],
    [
     "precioso/preciosa",
     "prachtig",
-    "La plaza es preciosa."
+    "La plaza es preciosa. (Het plein is prachtig.)"
    ],
    [
     "hacer sol",
     "zonnig zijn",
-    "Hoy hace sol."
+    "Hoy hace sol. (Vandaag is het zonnig.)"
    ],
    [
     "hacer frío",
     "koud zijn",
-    "En invierno hace frío."
+    "En invierno hace frío. (In de winter is het koud.)"
    ],
    [
     "los pintxos",
     "pintxos (kleine hapjes uit het noorden)",
-    "Los pintxos están muy buenos."
+    "Los pintxos están muy buenos. (De pintxos zijn erg lekker.)"
    ],
    [
     "el mar",
     "de zee",
-    "El hotel está cerca del mar."
+    "El hotel está cerca del mar. (Het hotel ligt dicht bij de zee.)"
    ],
    [
     "el museo",
     "het museum",
-    "El museo cierra a las seis."
+    "El museo cierra a las seis. (Het museum sluit om zes uur.)"
    ],
    [
     "mañana",
     "morgen",
-    "Mañana trabajo hasta las tres."
+    "Mañana trabajo hasta las tres. (Morgen werk ik tot drie uur.)"
    ],
    [
     "el mercado",
     "de markt",
-    "Compro fruta en el mercado."
+    "Compro fruta en el mercado. (Ik koop fruit op de markt.)"
    ]
   ]
  },
@@ -73059,62 +73182,62 @@
    [
     "la panadería",
     "de bakkerij",
-    "La panadería abre a las siete."
+    "La panadería abre a las siete. (De bakkerij gaat om zeven uur open.)"
    ],
    [
     "la barra de pan",
     "het (stok)brood",
-    "Compro una barra de pan."
+    "Compro una barra de pan. (Ik koop een stokbrood.)"
    ],
    [
     "la tarta",
     "de taart",
-    "Quiero una tarta de manzana."
+    "Quiero una tarta de manzana. (Ik wil een appeltaart.)"
    ],
    [
     "¿Qué desea?",
     "Wat wilt u?",
-    "¿Qué desea, señora?"
+    "¿Qué desea, señora? (Wat wilt u, mevrouw?)"
    ],
    [
     "¿Algo más?",
     "Nog iets anders?",
-    "¿Algo más? No, gracias."
+    "¿Algo más? No, gracias. (Nog iets anders? Nee, dank u.)"
    ],
    [
     "costar",
     "kosten",
-    "¿Cuánto cuesta el pan?"
+    "¿Cuánto cuesta el pan? (Hoeveel kost het brood?)"
    ],
    [
     "estar bueno",
     "lekker zijn",
-    "La tarta está muy buena."
+    "La tarta está muy buena. (De taart is erg lekker.)"
    ],
    [
     "el cumpleaños",
     "de verjaardag",
-    "Mi cumpleaños es en mayo."
+    "Mi cumpleaños es en mayo. (Mijn verjaardag is in mei.)"
    ],
    [
     "Aquí tiene",
     "Alstublieft (als je iets geeft)",
-    "Aquí tiene el dinero."
+    "Aquí tiene el dinero. (Alstublieft, hier is het geld.)"
    ],
    [
     "el cambio",
     "het wisselgeld",
-    "Aquí tiene su cambio."
+    "Aquí tiene su cambio. (Alstublieft, hier is uw wisselgeld.)"
    ],
    [
     "la dependienta",
     "de verkoopster",
-    "La dependienta es muy simpática."
+    "La dependienta es muy simpática. (De verkoopster is erg aardig.)"
    ],
    [
     "Son … euros",
     "Dat is … euro",
-    "Son dos euros."
+    "Son dos euros. (Dat is twee euro.)"
    ]
   ]
  },
