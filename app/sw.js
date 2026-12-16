@@ -1,11 +1,24 @@
 // Offline-ondersteuning: de app en het lesmateriaal worden bewaard op het toestel.
 // Verhoog VERSIE bij elke nieuwe publicatie, dan halen toestellen de nieuwe inhoud op.
-const VERSIE='spaans-2026-12-16b';
+const VERSIE='spaans-2026-12-16c';
 const BESTANDEN = ['./', './index.html', './blocks.json', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-180.png'];
+
+// Italiaans pas bewaren als iemand het gebruikt; wie het al had, houdt het ook na een update.
+const ITALIAANS = ['./blocks-it.json', './manifest-it.webmanifest', './icon-it-192.png', './icon-it-180.png'];
+const italiaans = async () => {
+  try {
+    const oud = (await caches.keys()).filter(k => k.startsWith('spaans-') && k !== VERSIE);
+    for (const k of oud) if (await (await caches.open(k)).match('./blocks-it.json', { ignoreSearch: true })) {
+      const c = await caches.open(VERSIE);
+      await c.addAll(ITALIAANS.map(b => new Request(b, { cache: 'reload' })));
+      return;
+    }
+  } catch (e) {}
+};
 
 self.addEventListener('install', e => {
   // cache:'reload' slaat de browsercache over, zodat app en lesmateriaal altijd bij elkaar horen
-  e.waitUntil(caches.open(VERSIE).then(c => c.addAll(BESTANDEN.map(b => new Request(b, { cache: 'reload' })))).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSIE).then(c => c.addAll(BESTANDEN.map(b => new Request(b, { cache: 'reload' })))).then(italiaans).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   // alleen eigen oude versies opruimen: op hetzelfde adres kunnen andere apps staan
