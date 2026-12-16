@@ -68,6 +68,7 @@ main{max-width:1240px;margin:auto;padding:24px max(4vw,16px) 64px}
 .card input[type=text]{background:#fff;color:#1d1414;border-color:#fff}
 .grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:100%}
 .grade button{display:flex;flex-direction:column;align-items:center;line-height:1.2}
+.vraag{font-weight:600;font-size:17px;color:var(--sun)}.uitl{margin:0;font-size:15px;opacity:.88}
 .grade small{font-size:13px;opacity:.85}
 .say{border-radius:50%;width:44px;padding:0;font-size:18px}
 .bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
@@ -174,11 +175,13 @@ button:active,.nb:active,nav a:active{transform:scale(.98)}
  .ex li{padding:10px 0;gap:12px}.ex .say{width:44px;height:44px;min-height:44px}
  .opt,.oef .row>button{min-height:48px}.hintb{min-height:40px}.lees .acts2 button{min-height:46px}.seg{width:100%}.seg button{flex:1;min-height:46px;padding:6px 4px}
  .chip{min-height:40px}.oef{padding:16px 14px}.qcard{padding:18px 16px}
- #acc.on{padding-bottom:6px}
+ #acc.on{padding-bottom:6px;flex-wrap:nowrap}.acc button{flex:1;min-width:0;padding:0}
  #qdeel{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px}#qdeel::-webkit-scrollbar{display:none}#qdeel .chip{flex:none}#qmodeinfo{margin:8px 0}#v-oefenen h2{display:none}.qz>.row{margin:4px 0 14px!important;display:block}
  .plan ol{list-style:none;padding:0!important}.plan li{padding:9px 0;border-bottom:1px solid var(--line)}.plan li:last-child{border:0}
  #inst,#toast{bottom:calc(74px + env(safe-area-inset-bottom,0px))}
 }
+/* iOS legt op het beginscherm een waas over de bovenrand; de titel staat er net onder */
+@media(max-width:820px) and (display-mode:standalone){@supports(-webkit-touch-callout:none){header{padding-top:calc(20px + env(safe-area-inset-top,0px));padding-bottom:6px}}}
 @keyframes op{from{opacity:0;transform:translateY(6px)}}
 @media(max-width:900px){
  .toc.open{display:block;position:fixed;inset:0;z-index:25;background:var(--bg);max-height:none;padding:calc(10px + env(safe-area-inset-top,0px)) 16px calc(24px + env(safe-area-inset-bottom,0px));font-size:16px;overscroll-behavior:contain}
@@ -216,9 +219,11 @@ button:active,.nb:active,nav a:active{transform:scale(.98)}
    </div>
    <div class="box">
     <h3>Richting</h3>
-    <div class="seg" id="dir"><button data-d="es">Spaans → NL</button><button data-d="nl">NL → Spaans</button><button data-d="mix">Door elkaar</button></div>
+    <div class="seg" id="dir"><button data-d="auto">Slim</button><button data-d="es">Spaans → NL</button><button data-d="nl">NL → Spaans</button></div>
+    <p class="mut" id="dirinfo" style="margin:8px 0 0;font-size:14px"></p>
     <h3 style="margin-top:16px">Antwoorden</h3>
-    <div class="seg" id="mode"><button data-m="flip">Omdraaien</button><button data-m="type">Typen</button></div>
+    <div class="seg" id="mode"><button data-m="auto">Slim</button><button data-m="flip">Omdraaien</button><button data-m="type">Typen</button></div>
+    <p class="mut" id="modeinfo" style="margin:8px 0 0;font-size:14px"></p>
     <label class="row" style="margin-top:14px;font-size:14px"><input type="checkbox" id="auto"> <span id="autot">Spaans automatisch uitspreken</span></label>
     <div class="row" style="margin-top:8px;font-size:14px;flex-wrap:nowrap">Stem <select id="vsel" aria-label="Spaanse stem" style="flex:1;min-width:0;min-height:36px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:4px"></select><button id="vtest" style="min-height:36px">Test</button></div>
     <div id="vwarn" class="call let" style="display:none;font-size:14px"></div>
@@ -322,8 +327,8 @@ function taalScherm(terug){const d=$('#intro .dlgc');$('#intro').classList.add('
 
 /* ---------- opslag ---------- */
 const KEY=TL.key;
-let P={v:1,t:0,cards:{},daily:{},les:{},ex:{},set:{dir:'es',mode:'flip',auto:false,newper:15,th:[],lvl:null}};
-try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===1)P=Object.assign(P,s,{set:Object.assign(P.set,s.set)})}catch(e){}
+let P={v:1,t:0,cards:{},daily:{},les:{},ex:{},set:{dir:'auto',mode:'auto',auto:false,newper:15,th:[],lvl:null}};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===1)P=Object.assign(P,s,{set:Object.assign(P.set,{sv:0},s.set)})}catch(e){}
 let db=null,dref=null,saveT=null;
 /* iOS-app (Capacitor): blijvende opslag, trillen, herinnering. In de browser is NAT null. */
 const NAT=(()=>{try{return window.Capacitor&&Capacitor.isNativePlatform()?Capacitor.Plugins:null}catch(e){return null}})();
@@ -381,11 +386,12 @@ function prep(){
  buildRoute();dubbel();
 }
 /* Hetzelfde woord met dezelfde betekenis staat soms in meer lessen. Zulke kaarten delen `tw`: je leert het woord één keer. Voortgang op een van de twee blijft gewoon tellen. */
-function dubbel(){const g={},deel=s=>s.toLowerCase().replace(/\([^)]*\)/g,' ').split(/[,;·\/]/).map(x=>x.trim().replace(/^(de|het|een) /,'')).filter(Boolean),rix={};ROUTE.forEach((c,i)=>rix[c.key]=i);
+const nlDeel=s=>s.toLowerCase().replace(/\([^)]*\)/g,' ').split(/[,;·\/]/).map(x=>x.trim().replace(/^(de|het|een) /,'')).filter(Boolean);
+function dubbel(){const g={},deel=nlDeel,rix={};ROUTE.forEach((c,i)=>rix[c.key]=i);
  CARDS.forEach((c,i)=>{c.ri=(rix[c.ck]??999)*1e4+i});
  for(const c of [...CARDS].sort((a,b)=>a.ri-b.ri)){const k=c.es.toLowerCase(),d=deel(c.nl),z=(g[k]=g[k]||[]).find(o=>o.d.some(x=>d.includes(x)));if(z){c.tw=z.tw;z.d.push(...d)}else{c.tw=c.id;g[k].push({tw:c.id,d})}}}
 const twSt=()=>{const m={};for(const c of CARDS)for(const d of ['es','nl']){const s=cst(c.id+'|'+d),k=c.tw+'|'+d;if(s&&(!m[k]||s.b>m[k].b))m[k]=s}return m};
-function nieuwe(){const m=twSt(),st=P.set.start||0,out=[];for(const c of selCards().sort((a,b)=>(a.ln<st)-(b.ln<st)||a.ri-b.ri))for(const d of dirsFor()){const k=c.tw+'|'+d;if(m[k])continue;m[k]={b:0};out.push({c,d,id:c.id+'|'+d})}return out}
+function nieuwe(){const m=twSt(),slim=P.set.dir==='auto',kent={};if(slim)for(const k in m)if(m[k].b>=2)kent[k]=1;const st=P.set.start||0,out=[];for(const c of selCards().sort((a,b)=>(a.ln<st)-(b.ln<st)||a.ri-b.ri))for(const d of dirsFor()){const k=c.tw+'|'+d;if(m[k]||(slim&&d==='nl'&&!kent[c.tw+'|es']))continue;m[k]={b:0};out.push({c,d,id:c.id+'|'+d})}return out}
 const seen=new Set();
 function vocab(x,h2,h3,lv,ck){
  const ln=Math.max(0,lvlN(lv)),head=x.head.map(clean),add=(es,nl,ex,th)=>{es=clean(es);if(!es||!clean(nl))return;const id=th+'|'+es;if(seen.has(id))return;seen.add(id);CARDS.push({id,es,nl:clean(nl),ex:clean(ex),th,ln,ck})};
@@ -495,23 +501,36 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(
 
 /* ---------- woorden trainen ---------- */
 const IV=[0,1,2,4,8,16,35,70];
+/* op een aanraakscherm niet zelf focussen: iOS opent het toetsenbord dan toch niet */
+const TOUCH=matchMedia('(pointer:coarse)').matches,foc=el=>{if(!TOUCH)setTimeout(()=>el.focus({preventScroll:true}),0)};
 let Q=[],cur=null,flipped=false,typed=null,sess={n:0,ok:0};
 const cst=id=>P.cards[id];
 function selCards(){const th=P.set.th;return th.length?CARDS.filter(c=>th.includes(c.th)):CARDS.filter(c=>c.ln<=myL())}
-function dirsFor(){return P.set.dir==='mix'?['es','nl']:[P.set.dir]}
+function dirsFor(){return P.set.dir==='auto'?['es','nl']:[P.set.dir]}
+const GEZIEN=new Set();/* deze sessie al voorgesteld */
 function buildQ(){
  const t=today(),due=[],nw=[];let left=Math.max(0,P.set.newper-(dayLog().nw||0));
  for(const c of selCards())for(const d of dirsFor()){const id=c.id+'|'+d,s=cst(id);
   if(s&&s.d<=t)due.push({c,d,id,due:s.d})}
- nw.push(...nieuwe());
+ const nn=nieuwe(),om=P.set.dir==='auto'?nn.filter(x=>x.d==='nl'&&!due.some(y=>y.c.tw===x.c.tw)):[];nw.push(...(P.set.dir==='auto'?nn.filter(x=>x.d==='es'):nn));
  due.sort((a,b)=>a.due-b.due||Math.random()-.5);
- // nieuw: thema-volgorde houden, per richting eerst es
- Q=due.concat(nw.slice(0,left).map(x=>Object.assign(x,{nw:1})));
- for(let i=Q.length-1;i>0;i--){if(Q[i].nw)break;} // laat volgorde
+ // daarna bekende woorden voor het eerst andersom (hooguit 10 per dag), dan nieuwe woorden in de volgorde van de route
+ Q=due.concat(om.slice(0,Math.max(0,10-(dayLog().om||0))).map(x=>Object.assign(x,{nw:1,om:1})),nw.slice(0,left).map(x=>Object.assign(x,{nw:1})));
  next();
 }
-function next(){cur=Q.shift()||null;flipped=false;typed=null;renderCard();if(cur&&P.set.auto&&cur.d==='es')say(cur.c.es)}
-function counts(){const t=today();let due=0,nw=0;const sel=selCards();for(const c of sel)for(const d of dirsFor()){const s=cst(c.id+'|'+d);if(s&&s.d<=t)due++}nw=nieuwe().length;return{due,nw}}
+function next(){cur=Q.shift()||null;flipped=false;typed=null;if(cur)cur.intro=!!cur.nw&&!cur.om&&!GEZIEN.has(cur.c.tw)&&!CARDS.some(c=>c.tw===cur.c.tw&&(cst(c.id+'|es')||cst(c.id+'|nl')));renderCard();if(cur&&P.set.auto&&(cur.d==='es'||cur.intro))say(cur.c.es)}
+function gezien(){GEZIEN.add(cur.c.tw);Q.splice(Math.min(3,Q.length),0,Object.assign({},cur));next()}
+const typK=d=>P.set.mode==='type'||(P.set.mode!=='flip'&&d==='nl');
+const nlKort=s=>s.split(' · ').filter((x,i)=>!i||!/ = /.test(x)).join(' · ');
+const zLid=s=>norm(s).replace(/^(el|la|los|las|un|una|il|lo|i|gli|le|l)\s+/,'');
+/* woordkaart nakijken: Nederlands mag zonder lidwoord en met één van de betekenissen */
+function checkW(v,c,d){if(!norm(v))return{r:0};
+ if(d==='es'){const g=nlDeel(nlKort(c.nl)).map(norm);return{r:check(v,nlKort(c.nl),1)===2||nlDeel(v).some(x=>g.includes(norm(x)))?2:0}}
+ const r=check(v,c.es,1);if(r)return{r};
+ if(c.es.split(/\s*\/\s*/).some(x=>noacc(zLid(x))===noacc(zLid(v))))return{r:1,m:'Bijna: let op het lidwoord.'};
+ const g=nlDeel(nlKort(c.nl));if(CARDS.some(o=>o.tw!==c.tw&&check(v,o.es,1)===2&&nlDeel(nlKort(o.nl)).some(x=>g.includes(x))))return{r:1,m:'Dat kan ook, maar hier oefen je een ander woord.'};
+ return{r:0}}
+function counts(){const t=today();let due=0,nw=0;const sel=selCards();for(const c of sel)for(const d of dirsFor()){const s=cst(c.id+'|'+d);if(s&&s.d<=t)due++}nw=nieuwe().filter(x=>P.set.dir!=='auto'||x.d==='es').length;return{due,nw}}
 let ROUTE=[];
 function lvlScore(l){const m=String(l||'').match(/A1|A2|B1|B2/g);if(!m)return null;const a=m.map(x=>LV.indexOf(x));return (Math.min(...a)+Math.max(...a))/2}
 const isPrak=c=>/praktijk|Woordenschat/i.test(c.deel)||/^lezen-en-luisteren/.test(c.key);
@@ -530,36 +549,39 @@ function nextLes(){const st=P.set.start!=null?P.set.start:(P.set.lvl||0),open=c=
  return ROUTE.find(c=>open(c)&&lvlN(c.lvl)>=st)||ROUTE.find(open)}
 function renderToday(){
  const L=dayLog(),k=counts(),left=Math.max(0,P.set.newper-(L.nw||0)),nl=nextLes(),todo=Q.length+(cur?1:0);
- $('#plan').innerHTML=`<ol style="margin:0;padding-left:20px"><li>${todo?`Woorden herhalen: nog ${todo}`:'Woorden: klaar voor vandaag ✓'}</li><li>${nl?`Les: <a href="#les-${nl.key}">${esc(nl.title)}</a>`:(myL()<TL.levels-1?`Alle lessen van ${LV[myL()]} af ✓ <button id="lvlup" class="pri" style="margin:4px 0">Door naar ${LV[myL()+1]}</button>`:'Alle lessen beheerst ✓')}</li><li>${(L.q||0)>=10?`Oefenen: ${L.q} vragen gedaan ✓`:`Oefenen: <a href="#oefenen">10 vragen</a> (${L.q||0} gedaan)`}</li>${(n=>n?`<li>Herhalen: <a href="#oefenen" id="planrep">${n} oefenvragen</a> zijn weer aan de beurt</li>`:'')(dueQ())}</ol>`;
+ $('#plan').innerHTML=`<ol style="margin:0;padding-left:20px"><li>${todo?`Woorden: nog ${todo} ${todo===1?'kaart':'kaarten'}`:'Woorden: klaar voor vandaag ✓'}</li><li>${nl?`Les: <a href="#les-${nl.key}">${esc(nl.title)}</a>`:(myL()<TL.levels-1?`Alle lessen van ${LV[myL()]} af ✓ <button id="lvlup" class="pri" style="margin:4px 0">Door naar ${LV[myL()+1]}</button>`:'Alle lessen beheerst ✓')}</li><li>${(L.q||0)>=10?`Oefenen: ${L.q} vragen gedaan ✓`:`Oefenen: <a href="#oefenen">10 vragen</a> (${L.q||0} gedaan)`}</li>${(n=>n?`<li>Herhalen: <a href="#oefenen" id="planrep">${n} oefenvragen</a> zijn weer aan de beurt</li>`:'')(dueQ())}</ol>`;
  {const lu=$('#lvlup');if(lu)lu.onclick=niveauOp}
  {const pr=$('#planrep');if(pr)pr.onclick=()=>{P.set.qmode='vragen';qDeel='Mijn niveau';qc=null;qres=null;save()}}
- $('#today').innerHTML=[[Q.length+(cur?1:0),'nog te doen'],[L.r,'herhaald vandaag'],[streak(),'dagen op rij']].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('')+
- `<p class="mut" style="grid-column:1/-1;margin:6px 0 0">${k.due} kaarten aan de beurt, nog ${left} nieuwe woorden vandaag (van ${k.nw} ongeziene).</p>`;
+ $('#today').innerHTML=[[Q.length+(cur?1:0),'nog te doen'],[L.r,'herhaald vandaag'],[streak(),streak()===1?'dag op rij':'dagen op rij']].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('')+
+ `<p class="mut" style="grid-column:1/-1;margin:6px 0 0">Vandaag ${k.due?`${k.due} ${k.due===1?'woord':'woorden'} om te herhalen en `:''}nog ${Math.min(left,k.nw)} nieuwe. Op jouw niveau wachten er nog ${k.nw}.</p>`;
 }
 function streak(){let d=today(),n=0;if(!(P.daily[d]&&P.daily[d].r+P.daily[d].q))d--;while(P.daily[d]&&(P.daily[d].r+(P.daily[d].q||0))>0){n++;d--}return n}
 function renderCard(){
  const el=$('#card');renderToday();
  if(!cur){const L=dayLog();el.innerHTML=`<div class="done"><p class="disp" style="font-size:clamp(30px,5vw,46px);font-weight:700;margin:0 0 10px">${TL.prima}</p><p>Je bent klaar voor nu${L.r?`: ${L.r} kaarten herhaald, ${Math.round(100*L.ok/Math.max(1,L.r))}% goed`:''}.</p><div class="acts" style="justify-content:center"><button class="sun" id="more">10 extra nieuwe woorden</button><button id="oefgo">Naar oefeningen</button></div></div>`;
   $('#more').onclick=()=>{P.set.newper+=10;$('#newper').value=P.set.newper;save();buildQ()};$('#oefgo').onclick=()=>location.hash='oefenen';return}
- const {c,d}=cur,front=d==='es'?c.es:c.nl,back=d==='es'?c.nl:c.es,s=cst(cur.id);
+ const {c,d}=cur,front=d==='es'||cur.intro?c.es:nlKort(c.nl),back=d==='es'||cur.intro?c.nl:c.es,s=cst(cur.id),ty=typK(d);
  const total=sess.n+Q.length+1;
- let h=`<div class="meta"><span>${esc(c.th)}${cur.nw?' · nieuw':''}${s?` · niveau ${s.b}`:''}</span><span>${d==='es'?TL.naam+' → Nederlands':'Nederlands → '+TL.naam}</span></div>
+ let h=`<div class="meta"><span>${esc(c.th)}</span></div>
  <div class="bar"><i style="width:${100*sess.n/total}%"></i></div>
- <div class="q" lang="${d==='es'?TL.lc:'nl'}">${esc(front)}</div>`;
- if(d==='es')h+=`<div>${sayBtn(c.es)}</div>`;
- if(!flipped){
-  if(P.set.mode==='type')h+=`<form id="tf" class="acts" style="flex-wrap:nowrap"><input type="text" id="ti" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${d==='es'?'Nederlandse vertaling':'In het '+TL.naam}" aria-label="Je antwoord"><button class="sun" type="submit">Check</button></form><div class="acts"><button id="flip">Weet ik niet</button></div>`;
-  else h+=`<div class="acts"><button class="sun" id="flip">Toon antwoord <small class="kb" style="opacity:.7">(spatie)</small></button></div>`;
+ <div class="vraag">${cur.intro?'Nieuw woord':flipped?'Het antwoord':d==='es'?'Wat betekent dit in het Nederlands?':`Hoe zeg je dit in het ${TL.naam}?`}</div>
+ <div class="q" lang="${d==='es'||cur.intro?TL.lc:'nl'}">${esc(front)}</div>`;
+ if(d==='es'||cur.intro)h+=`<div>${sayBtn(c.es)}</div>`;
+ if(cur.intro)h+=`<div class="a" lang="nl">${esc(back)}${c.ex?`<small>${esc(c.ex)}</small>`:''}</div><p class="uitl">Luister, zeg het hardop na en onthoud het. Zo meteen vraag ik het.</p><div class="acts"><button class="sun" id="onth">Volgende</button><button id="wist">Ken ik al</button></div>`;
+ else if(!flipped){
+  if(ty)h+=`<form id="tf" class="acts" style="flex-wrap:nowrap"><input type="text" id="ti" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${d==='es'?'Nederlandse vertaling':'In het '+TL.naam}" aria-label="Je antwoord"><button class="sun" type="submit">Check</button></form><div class="acts"><button id="flip">Weet ik niet</button></div>`;
+  else h+=`<p class="uitl">Bedenk het antwoord of zeg het hardop. Kijk daarna of het klopt.</p><div class="acts"><button class="sun" id="flip">Toon antwoord <small class="kb" style="opacity:.7">(spatie)</small></button></div>`;
  }else{
   h+=`<div class="a" lang="${d==='es'?'nl':TL.lc}">${esc(back)} ${d==='nl'?sayBtn(c.es):''}${c.ex?`<small>${esc(c.ex)}</small>`:''}</div>`;
-  if(typed)h+=`<div style="font-weight:600">${typed.r===2?'Goed!':typed.r===1?'Bijna: let op de '+BIJNA+'.':`Jij typte: ${esc(typed.v)}`}</div>`;
+  if(typed)h+=`<div style="font-weight:600">${typed.r===2?'Goed!':typed.m||(typed.r===1?'Bijna: let op de '+BIJNA+'.':'Nog niet.')}${typed.r===2?'':` <span style="font-weight:400">Jij typte: ${esc(typed.v)||'niets'}</span>`}</div>`;
   const sug=typed?(typed.r===2?2:typed.r===1?1:0):-1;
-  h+=`<div class="grade">${[['Opnieuw','<1 min'],['Moeilijk',iv(1)],['Goed',iv(2)],['Makkelijk',iv(3)]].map(([l,t],i)=>`<button data-g="${i}" class="${i===sug?'sun':''}">${l}<small>${t}<span class="kb"> · ${i+1}</span></small></button>`).join('')}</div>`;
+  h+=`<p class="uitl">Wist je het? Je keuze bepaalt wanneer het woord terugkomt.</p><div class="grade">${[['Nee','zo weer'],['Twijfel',iv(1)],['Ja',iv(2)],['Makkelijk',iv(3)]].map(([l,t],i)=>`<button data-g="${i}" class="${i===sug?'sun':''}">${l}<small>${t}<span class="kb"> · ${i+1}</span></small></button>`).join('')}</div>`;
  }
  el.innerHTML=h;
- el.onclick=e=>{if(!flipped&&P.set.mode!=='type'&&cur&&!e.target.closest('button,a,input')){flipped=true;renderCard()}};
+ el.onclick=e=>{if(!flipped&&!ty&&cur&&!cur.intro&&!e.target.closest('button,a,input')){flipped=true;renderCard()}};
+ if(cur.intro){$('#onth').onclick=gezien;$('#wist').onclick=()=>grade(3);return}
  const f=$('#flip');if(f)f.onclick=()=>{flipped=true;renderCard()};
- const tf=$('#tf');if(tf){const ti=$('#ti');setTimeout(()=>ti.focus({preventScroll:true}),0);tf.onsubmit=e=>{e.preventDefault();const v=ti.value;typed={v,r:check(v,back,1)};flipped=true;renderCard();if(d==='nl'&&P.set.auto)say(c.es)}}
+ const tf=$('#tf');if(tf){const ti=$('#ti');foc(ti);tf.onsubmit=e=>{e.preventDefault();const v=ti.value;typed=Object.assign({v},checkW(v,c,d));flipped=true;renderCard();if(d==='nl'&&P.set.auto)say(c.es)}}
  el.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>grade(+b.dataset.g));
  if(flipped&&d==='nl'&&P.set.auto&&!typed)say(c.es);
 }
@@ -568,19 +590,25 @@ function iv(g){const s=cst(cur.id);const b=newBox(g,s);return g===1&&s&&s.b>=2?`
 function grade(g){
  tick();const t=today(),s=cst(cur.id),L=dayLog();
  const b=newBox(g,s);let days=g===1&&s&&s.b>=2?Math.max(1,Math.round(IV[s.b]/2)):IV[b]||1;
- if(cur.nw&&!s)L.nw=(L.nw||0)+1;
+ if(cur.nw&&!s){if(cur.om)L.om=(L.om||0)+1;else L.nw=(L.nw||0)+1}
  P.cards[cur.id]={b,d:g===0?t:t+days,n:(s?s.n:0)+1,c:(s?s.c:0)+(g>0?1:0)};
  L.r++;if(g>0)L.ok++;sess.n++;
- if(g===0){const r=Object.assign({},cur,{nw:0});Q.splice(Math.min(3,Q.length),0,r)}
+ if(g===0){const r=Object.assign({},cur,{nw:0,om:0});Q.splice(Math.min(3,Q.length),0,r)}
  save();next();
 }
 document.addEventListener('keydown',e=>{
  if(!$('#v-trainen').classList.contains('on')||!cur||e.target.matches('input,select,textarea'))return;
- if(!flipped&&(e.key===' '||e.key==='Enter')){e.preventDefault();flipped=true;renderCard()}
+ if(cur.intro){if((e.key===' '||e.key==='Enter')&&!e.target.matches('button,a')){e.preventDefault();gezien()}}
+ else if(!flipped&&(e.key===' '||e.key==='Enter')){e.preventDefault();flipped=true;renderCard()}
  else if(flipped&&/^[1-4]$/.test(e.key))grade(+e.key-1);
  else if(flipped&&(e.key===' '||e.key==='Enter')){e.preventDefault();grade(2)}
 });
+/* oude standaard (alleen taal → NL, omdraaien) en 'door elkaar' gaan één keer over naar Slim; een latere eigen keuze blijft staan */
+function migSet(){const s=P.set;if(s.sv>=2)return;if(s.dir==='es'&&s.mode==='flip'){s.dir='auto';s.mode='auto'}else if(s.dir==='mix')s.dir='auto';s.sv=2}
 function renderSettings(){
+ migSet();
+ $('#dirinfo').textContent={auto:`Eerst leer je een woord herkennen (${TL.naam} → Nederlands). Ken je het, dan vraag ik het ook andersom.`,es:`Alleen herkennen: je ziet ${TL.naam} en bedenkt het Nederlands.`,nl:`Alleen zelf maken: je ziet Nederlands en bedenkt het ${TL.naam}.`}[P.set.dir]||'';
+ $('#modeinfo').textContent={auto:`Herkennen doe je in je hoofd; het ${TL.naam} typ je zelf.`,flip:'Je bedenkt het antwoord en draait de kaart om.',type:'Je typt elk antwoord.'}[P.set.mode]||'';
  $$('#dir button').forEach(b=>b.classList.toggle('on',b.dataset.d===P.set.dir));
  $$('#mode button').forEach(b=>b.classList.toggle('on',b.dataset.m===P.set.mode));
  $('#auto').checked=P.set.auto;$('#newper').value=P.set.newper;
@@ -590,7 +618,7 @@ function renderSettings(){
  $('#allth').classList.toggle('on',!P.set.th.length);
 }
 $('#dir').onclick=e=>{const b=e.target.closest('button');if(!b)return;P.set.dir=b.dataset.d;save();renderSettings();buildQ()};
-$('#mode').onclick=e=>{const b=e.target.closest('button');if(!b)return;P.set.mode=b.dataset.m;save();renderSettings();renderCard()};
+$('#mode').onclick=e=>{const b=e.target.closest('button');if(!b)return;P.set.mode=b.dataset.m;save();renderSettings();if(cur)flipped=false,typed=null;renderCard()};
 $('#auto').onchange=e=>{P.set.auto=e.target.checked;save()};
 $('#newper').onchange=e=>{P.set.newper=Math.max(0,Math.min(100,+e.target.value||0));save();buildQ()};
 $('#themes').onclick=e=>{const b=e.target.closest('[data-th]');if(!b)return;const t=b.dataset.th,a=P.set.th;const i=a.indexOf(t);i<0?a.push(t):a.splice(i,1);save();renderSettings();buildQ()};
@@ -847,7 +875,7 @@ function renderS(){
  const sc=$('#scheck');if(sc)sc.onclick=()=>{const v=qs.pick.map(k=>qs.sh[k].w).join(' ');fin(norm(v)===norm(x.es)?2:noacc(norm(v))===noacc(norm(x.es))?1:0,v)};
  const sk=$('#sskip');if(sk)sk.onclick=()=>fin(0,'');
  const pl=$('#splay');if(pl)pl.onclick=()=>say(x.es);const sl=$('#sslow');if(sl)sl.onclick=()=>say(x.es,.6);
- const sf=$('#sf');if(sf){const si=$('#si');setTimeout(()=>si.focus({preventScroll:true}),0);sf.onsubmit=e=>{e.preventDefault();fin(check(si.value,x.es,1),si.value)}}
+ const sf=$('#sf');if(sf){const si=$('#si');foc(si);sf.onsubmit=e=>{e.preventDefault();fin(check(si.value,x.es,1),si.value)}}
  const ag=$('#sagain');if(ag)ag.onclick=()=>{qs.done=null;qs.marks=null;renderS()};
  const mic=$('#smic');if(mic)mic.onclick=()=>hoor(x.es,mic,$('#smsg'),b=>{qs.marks=b.mk;qs.score=Math.round(b.sc*100);fin(b.r,b.a)});
  const ow=$('#sown');if(ow)ow.onclick=()=>{qsess.ok++;dayLog().qok++;qs.done.r=2;save();renderS()};
@@ -864,10 +892,10 @@ function renderQ(){
   if(K.opts)h+=`<div class="opts" id="qopts">${mix(K.opts,qc.q).map(o=>`<button type="button" class="opt" data-o="${esc(o)}">${md(o)}</button>`).join('')}</div><div class="row" style="margin-top:10px">${K.hint?'<button id="qhint">Hint</button>':''}<button id="qskip">Weet ik niet</button></div>`;
   else h+=`<form id="qf" class="row" style="flex-wrap:nowrap"><input type="text" id="qi" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${blanks>1?'Meerdere gaten: scheid met /':'Je antwoord'}" aria-label="Je antwoord"><button class="pri" type="submit">Check</button></form><div class="row" style="margin-top:10px">${K.hint?'<button id="qhint">Hint</button>':''}<button id="qskip">Weet ik niet</button><span class="mut">Accenten: houd een letter ingedrukt (iPhone) of typ ${TL.accT||'´'} + letter.</span></div>`;
   h+=`<div class="fb" id="qhfb"></div>`;
- }else h+=`<div class="fb ${qres.r?'ok':'bad'}" style="font-size:18px;font-weight:600">${qres.r===2?TL.goed:qres.r===1?'Bijna: let op de '+BIJNA+'.':qres.v?'Niet goed.':'Het antwoord:'}</div>${qres.v&&qres.r!==2?`<p class="mut">Jij: ${esc(qres.v)}</p>`:''}${qres.r===0?errHtml(qres.v,K,qc.ch):''}<p style="font-size:18px">${md(K.a[0])} ${sayBtn(K.a[0])}${K.a.length>1?`<br><span class="mut" style="font-size:15px">Ook goed: ${K.a.slice(1).map(md).join(' · ')}</span>`:''}</p>${K.why?`<p class="why" style="font-size:15px"><b>Uitleg:</b> ${md(K.why)}</p>`:''}
+ }else h+=`<div class="fb ${qres.r?'ok':'bad'}" style="font-size:18px;font-weight:600">${qres.r===2?TL.goed:qres.r===1?'Bijna: let op de '+BIJNA+'.':qres.v?'Niet goed.':'Het antwoord:'}</div>${qres.v&&qres.r!==2?`<p class="mut">Jij: ${esc(qres.v)}</p>`:''}${qres.r===0?errHtml(qres.v,K,qc.ch):''}<p style="font-size:18px">${md(K.a[0])} ${sayBtn(K.a[0])}${K.a.length>1?`<br><span class="mut" style="font-size:15px">Ook goed: ${K.a.slice(1,4).map(md).join(' · ')}${K.a.length>4?' en meer':''}</span>`:''}</p>${K.why?`<p class="why" style="font-size:15px"><b>Uitleg:</b> ${md(K.why)}</p>`:''}
  <div class="row">${!qres.r&&qres.v?'<button id="qown">Ik had het toch goed</button>':''}<button class="pri" id="qnext">Volgende vraag →</button></div><p><button class="meldb" data-meld="q">Klopt deze vraag niet? Meld het</button></p>`;
  el.innerHTML=h;
- const f=$('#qf');if(f){const qi=$('#qi');setTimeout(()=>qi.focus({preventScroll:true}),0);f.onsubmit=e=>{e.preventDefault();answerQ(qi.value)}}
+ const f=$('#qf');if(f){const qi=$('#qi');foc(qi);f.onsubmit=e=>{e.preventDefault();answerQ(qi.value)}}
  const qo=$('#qopts');if(qo)qo.onclick=e=>{const b=e.target.closest('.opt');if(b)answerQ(b.dataset.o)};
  const sk=$('#qskip');if(sk)sk.onclick=()=>answerQ('');
  const hi=$('#qhint');if(hi)hi.onclick=()=>{$('#qhfb').innerHTML='Hint: '+md(K.hint)};
@@ -914,7 +942,7 @@ function renderV(){
 const b64e=s=>btoa(unescape(encodeURIComponent(s))),b64d=s=>decodeURIComponent(escape(atob(s)));
 $('#bkmake').onclick=()=>{$('#bktxt').value=TL.bk+b64e(JSON.stringify(P));$('#bkcopy').hidden=false;$('#bkmsg').textContent='Bewaar deze code, bijvoorbeeld in een notitie.'};
 $('#bkcopy').onclick=async()=>{try{await navigator.clipboard.writeText($('#bktxt').value);$('#bkmsg').textContent='Gekopieerd.'}catch(e){$('#bktxt').select();$('#bkmsg').textContent='Selecteer en kopieer de code handmatig.'}};
-$('#bkload').onclick=()=>{try{const t=$('#bktxt').value.trim().replace(new RegExp('^'+TL.bk),'');const r=JSON.parse(b64d(t));if(r.v!==1||!r.cards)throw 0;P=Object.assign(P,r,{set:Object.assign(P.set,r.set)});save();renderSettings();renderToc();buildQ();renderV();$('#bkmsg').textContent='Back-up teruggezet.'}catch(e){$('#bkmsg').textContent='Deze code klopt niet.'}};
+$('#bkload').onclick=()=>{try{const t=$('#bktxt').value.trim().replace(new RegExp('^'+TL.bk),'');const r=JSON.parse(b64d(t));if(r.v!==1||!r.cards)throw 0;P=Object.assign(P,r,{set:Object.assign(P.set,{sv:0},r.set)});save();renderSettings();renderToc();buildQ();renderV();$('#bkmsg').textContent='Back-up teruggezet.'}catch(e){$('#bkmsg').textContent='Deze code klopt niet.'}};
 async function setRem(){const on=$('#remon').checked,[h,m]=($('#remt').value||'19:00').split(':').map(Number);P.set.rem={on,h,m};save();
  const LN=NAT&&NAT.LocalNotifications;if(!LN)return;try{await LN.cancel({notifications:[{id:1}]});
   if(!on){$('#remmsg').textContent='Herinnering staat uit.';return}
@@ -924,14 +952,19 @@ async function setRem(){const on=$('#remon').checked,[h,m]=($('#remt').value||'1
   $('#remmsg').textContent=`Elke dag om ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}.`}catch(e){$('#remmsg').textContent='Herinnering instellen lukte niet.'}}
 if(NAT&&NAT.LocalNotifications){$('#rembox').hidden=false;const r=P.set.rem;if(r){$('#remon').checked=!!r.on;$('#remt').value=`${String(r.h).padStart(2,'0')}:${String(r.m).padStart(2,'0')}`}$('#remon').onchange=setRem;$('#remt').onchange=()=>{if($('#remon').checked)setRem()}}
 $('#reset').onclick=()=>{const c=$('#rconf');c.innerHTML='Zeker weten? <button id="rok" class="pri">Ja, wis alles</button>';$('#rok').onclick=()=>{const oud=JSON.stringify(P);IDB.set(KEY+'-voor-wissen',oud).catch(()=>{});P.cards={};P.daily={};P.les={};P.ex={};save();c.innerHTML='Gewist. <button id="rundo">Ongedaan maken</button>';renderToc();renderV();buildQ();
-  $('#rundo').onclick=()=>{const o=JSON.parse(oud);P=Object.assign(P,o,{set:Object.assign(P.set,o.set)});save();c.textContent='Je voortgang is terug.';renderSettings();renderToc();renderV();buildQ()}}};
+  $('#rundo').onclick=()=>{const o=JSON.parse(oud);P=Object.assign(P,o,{set:Object.assign(P.set,{sv:0},o.set)});save();c.textContent='Je voortgang is terug.';renderSettings();renderToc();renderV();buildQ()}}};
 
 /* ---------- accenten ---------- */
 {const bar=$('#acc');bar.innerHTML=TL.acc.split(' ').map(c=>`<button type="button" data-c="${c}">${c}</button>`).join('');let last=null;
- document.addEventListener('focusin',e=>{if(e.target.matches('input[type=text],input[type=number],textarea'))document.body.classList.add('typt')});
- document.addEventListener('focusout',()=>setTimeout(()=>{if(!document.activeElement||!document.activeElement.matches('input[type=text],input[type=number],textarea'))document.body.classList.remove('typt')},150));
- document.addEventListener('focusin',e=>{if(e.target.matches('input[type=text],textarea')&&e.target.id!=='tsearch'&&e.target.id!=='bktxt'){last=e.target;bar.classList.add('on')}});
- document.addEventListener('focusout',()=>setTimeout(()=>{if(!document.activeElement||!document.activeElement.matches('input[type=text],textarea'))bar.classList.remove('on')},150));
+/* navigatie wijkt en accentbalk komt alleen als het toetsenbord echt open is (op aanraakschermen gemeten aan de hoogte van het beeld) */
+ const vv=window.visualViewport;let H0=innerHeight;
+ const upd=()=>{const el=document.activeElement,tx=!!el&&el.matches('input[type=text],input[type=number],textarea');H0=Math.max(H0,innerHeight);
+  const open=tx&&(!TOUCH||!vv||H0-vv.height*vv.scale>120);
+  document.body.classList.toggle('typt',open);const ac=open&&el.type!=='number'&&el.id!=='tsearch'&&el.id!=='bktxt';if(ac)last=el;bar.classList.toggle('on',ac);
+  bar.style.bottom=ac&&vv&&TOUCH?Math.max(0,innerHeight-vv.height-vv.offsetTop)+'px':''};
+ document.addEventListener('focusin',upd);document.addEventListener('focusout',()=>setTimeout(upd,150));
+ if(vv){vv.addEventListener('resize',upd);vv.addEventListener('scroll',upd)}
+ window.addEventListener('orientationchange',()=>setTimeout(()=>{H0=innerHeight;upd()},400));
  bar.addEventListener('pointerdown',e=>e.preventDefault());
  bar.onclick=e=>{const b=e.target.closest('[data-c]');if(!b||!last)return;const a=last.selectionStart??last.value.length,z=last.selectionEnd??a;last.value=last.value.slice(0,a)+b.dataset.c+last.value.slice(z);last.focus();last.setSelectionRange(a+1,a+1)}}
 
@@ -951,8 +984,8 @@ window.addEventListener('hashchange',route);
 
 async function start(){
  try{B=(window.BLOKKEN&&window.BLOKKEN[LANG])||(LANG==='es'&&window.BLOCKS)||await (await fetch(TL.blocks)).json()}catch(e){$('#load').textContent='Het lesmateriaal kon niet geladen worden.';return}
- if(NAT&&NAT.Preferences){try{const r=await NAT.Preferences.get({key:KEY});const s=r&&r.value?JSON.parse(r.value):null;if(s&&s.v===1&&(s.t||0)>=(P.t||0))P=Object.assign(P,s,{set:Object.assign(P.set,s.set)})}catch(e){}$('#sync').textContent='Voortgang: op deze telefoon'}
- try{const r=await IDB.get(KEY);const s=r?JSON.parse(r):null;if(s&&s.v===1&&(s.t||0)>(P.t||0)){P=Object.assign(P,s,{set:Object.assign(P.set,s.set)});try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}}}catch(e){}
+ if(NAT&&NAT.Preferences){try{const r=await NAT.Preferences.get({key:KEY});const s=r&&r.value?JSON.parse(r.value):null;if(s&&s.v===1&&(s.t||0)>=(P.t||0))P=Object.assign(P,s,{set:Object.assign(P.set,{sv:0},s.set)})}catch(e){}$('#sync').textContent='Voortgang: op deze telefoon'}
+ try{const r=await IDB.get(KEY);const s=r?JSON.parse(r):null;if(s&&s.v===1&&(s.t||0)>(P.t||0)){P=Object.assign(P,s,{set:Object.assign(P.set,{sv:0},s.set)});try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}}}catch(e){}
  keepLabel();
  prep();$('#load').remove();renderSettings();renderToc();buildQ();route();
  if(P.set.lvl==null){$('#intro').classList.add('on');let gekozen=null;try{gekozen=localStorage.getItem('leertaal')}catch(e){}if(VEELTAAL&&!gekozen)taalScherm(false)}
@@ -960,11 +993,11 @@ async function start(){
  // account-opslag als die er is
  try{if(window.claude&&window.claude.use){const [d,u]=await Promise.all([window.claude.use('db'),window.claude.use('user')]);
   if(d&&u){const id=await u.id();db=d;const ref=db.doc('data/users/'+id+'/progress'+(LANG==='es'?'':'-'+LANG));const snap=await ref.get();
-   if(snap.exists){const r=JSON.parse(snap.data().json||'{}');if(r.v===1&&(r.t||0)>(P.t||0)){P=Object.assign(P,r,{set:Object.assign(P.set,r.set)});try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}renderSettings();renderToc();buildQ();route()}}
+   if(snap.exists){const r=JSON.parse(snap.data().json||'{}');if(r.v===1&&(r.t||0)>(P.t||0)){P=Object.assign(P,r,{set:Object.assign(P.set,{sv:0},r.set)});try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}renderSettings();renderToc();buildQ();route()}}
    dref=ref;$('#sync').textContent='Voortgang: opgeslagen in je account';if(!snap.exists&&P.t)save()}}}catch(e){}
 }
 /* installeren: op iPhone wist Safari websitegegevens na 7 dagen zonder bezoek; een app op het beginscherm niet */
-window.addEventListener('storage',e=>{if(e.key!==KEY||!e.newValue)return;try{const s=JSON.parse(e.newValue);if(s&&s.v===1&&(s.t||0)>(P.t||0)){P=Object.assign(P,s,{set:Object.assign(P.set,s.set)});renderSettings();renderToc();buildQ();route()}}catch(x){}});
+window.addEventListener('storage',e=>{if(e.key!==KEY||!e.newValue)return;try{const s=JSON.parse(e.newValue);if(s&&s.v===1&&(s.t||0)>(P.t||0)){P=Object.assign(P,s,{set:Object.assign(P.set,{sv:0},s.set)});renderSettings();renderToc();buildQ();route()}}catch(x){}});
 let instEvt=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEvt=e;installTip()});
 function installTip(){try{
  if(NAT||dref||P.set.instHide||matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;
