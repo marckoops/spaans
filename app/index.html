@@ -459,7 +459,7 @@ function taalScherm(terug){const d=$('#intro .dlgc');$('#intro').classList.add('
  if(terug)$('#taalx').onclick=()=>{PT=null;ptRender();if(P.set.lvl!=null)$('#intro').classList.remove('on')}}
 
 /* ---------- opslag ---------- */
-const KEY=TL.key,VERSIE='spaans-2026-12-23a';/* gelijk houden met sw.js */
+const KEY=TL.key,VERSIE='spaans-2026-12-23b';/* gelijk houden met sw.js */
 let P={v:1,t:0,cards:{},daily:{},les:{},ex:{},res:{},stap:{},mp:{},fs:{},gs:{},set:{dir:'auto',mode:'auto',auto:false,newper:15,th:[],lvl:null}};
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===1)P=Object.assign(P,s,{set:Object.assign(P.set,{sv:0},s.set)})}catch(e){}
 let db=null,dref=null,saveT=null;
@@ -1247,8 +1247,8 @@ function renderGs(){
 const gsBel=l=>`<div class="bel${l.ik?' ik':''}"><b>${l.ik?'Jij':esc(l.w)}</b><div lang="${TL.lc}">${esc(l.es)} ${sayBtn(l.es)}</div><small>${esc(l.nl)}</small></div>`;
 const gsBegin=b=>{const w=b.a[0].split(' ');return w.slice(0,Math.max(1,Math.ceil(w.length/2))).join(' ')+' …'};
 function gsKaart(b,klaar){const n=GP.n;
- if(klaar){const goed=GP.r===2,K=gsK(b);return`<div class="fb ${goed?'ok':GP.r?'half':'bad'}" role="status"><b>${goed?(GP.p?'Nu goed':TL.goed):GP.r?'Je wordt begrepen':'Zo zeg je het'}</b>${goed?'':`<p>${GP.r?'Zo is het beter: ':''}<span lang="${TL.lc}"><b>${esc(b.a[0])}</b></span></p>`}${GP.r===1?errHtml(GP.v,K,null):''}${GP.vk&&GP.vk.n>=3?vkMeld(GP.vk):''}${goed&&n>1&&b.a[1]&&noacc(norm(GP.v))!==noacc(norm(b.a[0]))?`<p class="mut">Ook goed: <span lang="${TL.lc}">${esc(b.a[0])}</span></p>`:''}</div><div class="kn"><button class="pri" data-ga="verder" id="gsv">Verder</button></div>`}
- const mis=GP.p?`<div class="fb bad" role="status"><b lang="${TL.lc}">${esc(TL.gsWat)}</b><p>${esc(gsNaam(GP.g))} begrijpt je niet. Probeer het nog een keer.</p>${n>1&&GP.v?errFout(GP.v,b):''}</div>`:'';
+ if(klaar){const goed=GP.r===2,K=gsK(b);return`<div class="fb ${goed?'ok':GP.r?'half':'bad'}" role="status"><b>${goed?(GP.p?'Nu goed':TL.goed):GP.r?'Je wordt begrepen':'Zo zeg je het'}</b>${goed?'':`<p>${GP.r?'Zo is het beter: ':''}<span lang="${TL.lc}"><b>${esc(b.a[0])}</b></span></p>`}${GP.r===1?errHtml(GP.v,K,null):''}${GP.vk&&GP.vk.n>=3?vkMeld(GP.vk):''}${goed&&n>1&&b.a[1]&&noacc(norm(GP.v))!==noacc(norm(b.a[0]))?`<p class="mut">Ook goed: <span lang="${TL.lc}">${esc(b.a[0])}</span></p>`:''}</div><div class="kn"><button class="pri" data-ga="verder" id="gsv">Verder</button></div><p><button class="meldb" data-meld="gs">Klopt dit niet? Meld het</button></p>`}
+ const mis=GP.p?`<div class="fb bad" role="status"><b lang="${TL.lc}">${esc(TL.gsWat)}</b><p>${esc(gsNaam(GP.g))} begrijpt je niet. Probeer het nog een keer.</p>${n>1&&GP.v?errFout(GP.v,b):''}${n>1&&GP.v?'<p><button class="meldb" data-meld="gs">Was je antwoord toch goed? Meld het</button></p>':''}</div>`:'';
  if(n===1)return`<p class="gsd1">${esc(b.d)}</p><div class="opts gso">${GP.o.map(o=>{const f=b.f.find(x=>x[0]===o),x=GP.sl.includes(o);return`<button class="opt${x?' no':''}" data-go="${esc(o)}" lang="${TL.lc}" ${x?'disabled':''}>${esc(o)}</button>${x&&f?`<p class="gsw" role="status">${md(f[1])}</p>`:''}`}).join('')}</div>`;
  return`${mis}<p class="gsd1">${n===2?'Zeg in het '+TL.naam+':<br><b>'+esc(b.n)+'</b>':esc(b.d)}</p>${GP.h?`<p class="gsw">${n===3?`Bijvoorbeeld: ${esc(b.n)}`:`Begin zo: <span lang="${TL.lc}">${esc(gsBegin(b))}</span>`}${n===3&&GP.h>1?`<br>Begin zo: <span lang="${TL.lc}">${esc(gsBegin(b))}</span>`:''}</p>`:''}
  <form id="gsf" autocomplete="off"><input id="gsi" lang="${TL.lc}" aria-label="Jouw antwoord in het ${TL.naam}" placeholder="Jouw antwoord" autocapitalize="off" autocorrect="off" spellcheck="false"><div class="kn"><button class="pri">Zeg het</button>${SRK?'<button type="button" data-ga="mic" id="gsm">&#127908; Spreek in</button>':''}</div></form><p class="mut" id="gsmsg" role="status"></p>
@@ -1439,6 +1439,7 @@ function meldCtx(k){
  if(k==='q'&&qc)return `Les: ${qc.ch.title} (${qc.ch.key})\nOpdracht: ${plain(qc.oef)}\nVraag: ${plain(qc.q)}\nAntwoord van de app: ${qc.K.a.map(plain).join(' / ')}\nJouw antwoord: ${qres&&qres.v?qres.v:'-'}`;
  if(k==='s'&&qs)return `Zin (${qMode()}): ${qs.x.es}\nVertaling: ${qs.x.nl}\nLes: ${qs.x.ch.title} (${qs.x.ch.key})${qs.done&&qs.done.v?`\nJouw antwoord: ${qs.done.v}`:''}`;
  if(k==='pt'&&PT&&PT.qs&&PT.qs[PT.i]){const q=PT.qs[PT.i];return `Instaptoets ${q.id}: ${q.tekst?q.tekst+'\n':''}${q.q}\nOpties: ${q.opts.join(' / ')}`}
+ if(k==='gs'&&typeof GP!=='undefined'&&GP&&GP.g&&GP.g.b[GP.i]){const b=GP.g.b[GP.i];return `Gesprek: ${GP.g.t} (${GP.g.id}), beurt ${GP.i+1}, stap ${GP.n}\nDe ander zegt: ${b.z}\nOpdracht: ${b.d}\nJouw antwoord: ${GP.v||'-'}\nOordeel van de app: ${GP.r===2?'goed':GP.r===1?'je wordt begrepen':GP.r===0?'niet goed':'niet begrepen'}\nVoorbeeldantwoord: ${b.a[0]}`}
  return ''}
 function meldOpen(k){const c=meldCtx(k);if(!c)return;$('#meldctx').textContent=c;$('#meldtxt').value='';$('#meldmsg').textContent='';meldTerug=document.activeElement;$('#meld').classList.add('on');setTimeout(()=>$('#meldtxt').focus(),0)}
 const meldTekst=()=>`Foutmelding ${TL.naam}-app\n${$('#meldctx').textContent}\nOpmerking: ${$('#meldtxt').value.trim()||'-'}`;
