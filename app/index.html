@@ -276,6 +276,8 @@ h2:focus,h2:focus-visible,#kv:focus{outline:none}
 #oefb .vkk+.tegels{margin-top:14px}
 .gso .opt.no{border-color:var(--bad);color:var(--bad);opacity:1;text-decoration:line-through}.gso .gsw{border-color:var(--bad)}.bel .say{vertical-align:middle}
 .rij .gst{display:flex}
+
+.nk{background:rgba(255,255,255,.12);border-radius:14px;padding:12px 14px;margin:14px auto 0;max-width:440px;text-align:left}.nk>b{display:block;font-size:14px}.nk p{font-size:14px;margin:4px 0 10px;opacity:.92}.nk button{width:100%}
 </style>
 </head>
 <body>
@@ -434,7 +436,7 @@ const clean=s=>String(s??'').replace(/\*+/g,'').trim();
 
 /* ---------- taal ---------- */
 /* Alles wat per cursustaal verschilt staat hier. Een extra taal komt erbij via window.EXTRA_TALEN (zelfde velden). 'es' als naam in kaarten en richting betekent: de cursustaal. */
-const TALEN={es:{naam:'Spaans',bn:'Spaanse',lc:'es',code:'es-ES',key:'spaans-v1',bk:'SPAANS1:',blocks:'blocks.json',levels:4,bereik:'A1 → B2',acc:'á é í ó ú ü ñ ¿ ¡',
+const TALEN={es:{naam:'Spaans',bn:'Spaanse',nakijk:{vraag:'¡Hola! Estoy aprendiendo español con una app. ¿Me corriges mis frases (las de «Yo»)? Dime también si algo suena raro o poco natural. ¡Gracias!',yo:'Yo'},lc:'es',code:'es-ES',key:'spaans-v1',bk:'SPAANS1:',blocks:'blocks.json',levels:4,bereik:'A1 → B2',acc:'á é í ó ú ü ñ ¿ ¡',
  welkom:'¡Bienvenido!',groet:['¡Buenos días!','¡Buenas tardes!','¡Buenas noches!'],morgen:'¡Hasta mañana!',goed:'¡Correcto!',prima:'¡Muy bien!',kom:'¡Vamos!',test:'Hola, ¿qué tal? Vamos a practicar español.',
  stemRe:/^es([-_]|$)/i,stemScore:l=>/^es[-_]ES/i.test(l)?100:/^es[-_](MX|US|419)/i.test(l)?40:30,
  stemHulp:(ios,and,edge)=>ios?'Zet een stem aan via <i>Instellingen → Toegankelijkheid → Gesproken materiaal → Stemmen → Spaans (Spanje)</i> en download <b>Mónica (Verbeterd)</b> of Premium.':and?'Installeer Spaans via <i>Instellingen → Systeem → Talen → Tekst-naar-spraak → Spraakservices van Google → Spaans (Spanje)</i>.':'Beste optie op de pc: open de app in <b>Microsoft Edge</b>; die heeft natuurlijke Spaanse stemmen (Elvira, Álvaro). Of installeer in Windows: <i>Instellingen → Tijd en taal → Spraak → Stemmen toevoegen → Español (España)</i> en start de browser opnieuw.'+(edge?'':' In Chrome werkt ook de stem <i>Google español</i>.')}};
@@ -459,7 +461,7 @@ function taalScherm(terug){const d=$('#intro .dlgc');$('#intro').classList.add('
  if(terug)$('#taalx').onclick=()=>{PT=null;ptRender();if(P.set.lvl!=null)$('#intro').classList.remove('on')}}
 
 /* ---------- opslag ---------- */
-const KEY=TL.key,VERSIE='spaans-2026-12-23b';/* gelijk houden met sw.js */
+const KEY=TL.key,VERSIE='spaans-2026-12-23c';/* gelijk houden met sw.js */
 let P={v:1,t:0,cards:{},daily:{},les:{},ex:{},res:{},stap:{},mp:{},fs:{},gs:{},set:{dir:'auto',mode:'auto',auto:false,newper:15,th:[],lvl:null}};
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===1)P=Object.assign(P,s,{set:Object.assign(P.set,{sv:0},s.set)})}catch(e){}
 let db=null,dref=null,saveT=null;
@@ -1267,7 +1269,7 @@ function gsCheck(v){const b=GP.g.b[GP.i];if(GP.r!=null)return;v=String(v).trim()
  if(!r&&(GP.n===1||eerst)){GP.p++;if(GP.n===1)GP.sl.push(v);renderGs();if(GP.n>1&&$('#gsi')){$('#gsi').value=v;if(!TOUCH)gsFocus('#gsi')}return}
  GP.r=r;if(GP.p&&GP.n===1||!r)GP.fout.push(b);else if(r===2)GP.goed++;else{GP.beg++;GP.fout.push(b)}
  stopSay();renderGs();gsFocus('#gsv');const k=$('#gsv');if(k&&k.getBoundingClientRect().bottom>innerHeight-80)k.scrollIntoView({block:'center'})}
-function gsVerder(){const g=GP.g,b=g.b[GP.i];GP.log.push({w:gsNaam(g),es:b.z,nl:b.zn},{ik:1,es:GP.r===2&&GP.v?GP.v:b.a[0],nl:b.n});GP.i++;
+function gsVerder(){const g=GP.g,b=g.b[GP.i];GP.log.push({w:gsNaam(g),es:b.z,nl:b.zn},{ik:1,es:GP.r===2&&GP.v?GP.v:b.a[0],nl:b.n,mijn:GP.n>1?GP.v:''});GP.i++;
  if(GP.i>=g.b.length){const ok=GP.goed+GP.beg>=g.b.length-1&&(GP.n===3||GP.goed>=3),s=Object.assign({},gsSt(g.id));P.gs=P.gs||{};s.n++;s.d=today();if(ok)s.s=Math.max(s.s,GP.n);P.gs[g.id]=s;GP.ok=ok;save();renderGs();scrollTo(0,0);if(synth&&(voice||IOS))say(g.e[0],.9);mijl()}else gsBeurt()}
 /* vrij inspreken: het antwoord komt in het veld, zodat je het nog kunt verbeteren */
 function gsMic(b){const m=$('#gsm'),msg=$('#gsmsg');stopSay();try{if(navigator.audioSession)navigator.audioSession.type='play-and-record'}catch(e){}const rec=new SRK();rec.lang=TL.code;rec.interimResults=false;rec.maxAlternatives=4;
@@ -1275,12 +1277,17 @@ function gsMic(b){const m=$('#gsm'),msg=$('#gsmsg');stopSay();try{if(navigator.a
  rec.onresult=ev=>{const A=[...ev.results[0]].map(a=>a.transcript).sort((x,y)=>gsOordeel(y,b)-gsOordeel(x,b));if($('#gsi')&&m.isConnected){$('#gsi').value=A[0];msg.textContent='Klopt dit? Tik dan op Zeg het.'}};
  rec.onerror=ev=>{msg.textContent=/not-allowed/.test(ev.error)?'Geef de app toegang tot de microfoon en probeer opnieuw.':ev.error==='no-speech'?'Ik hoorde niets. Probeer het nog eens.':'Dat lukte niet. Probeer het nog eens of typ je antwoord.'};rec.onend=uit;
  try{rec.start()}catch(e){uit();msg.textContent='Microfoon starten lukte niet.'}}
+/* laat nakijken: je eigen zinnen uit het gesprek naar iemand die de taal spreekt */
+const gsNkTekst=()=>{const g=GP.g,N=TL.nakijk;return N.vraag+'\n\n'+GP.log.map(l=>l.ik?`${N.yo}: ${l.mijn||'…'}`:`${l.w}: ${l.es}`).join('\n')};
+const gsNkKnop=()=>TL.nakijk&&GP.log.some(l=>l.ik&&l.mijn)?`<div class="nk"><b>Laat het nakijken</b><p>Stuur je eigen zinnen naar iemand die ${TL.naam} spreekt. Die ziet meer dan de app: wat klopt en wat natuurlijker kan.</p><button data-g3="nk">Stuur mijn zinnen</button></div>`:'';
+async function gsNakijk(){const t=gsNkTekst();if(navigator.share){try{await navigator.share({text:t});return}catch(e){if(e&&e.name==='AbortError')return}}
+ try{await navigator.clipboard.writeText(t);toast('Gekopieerd. Plak het in WhatsApp of een mail.',4000)}catch(e){toast('Kopiëren lukte niet.',3000)}}
 function gsEind(el){const g=GP.g,n=g.b.length,ok=GP.ok,vs=vkSlot(),v=GP.n<3&&ok;
  el.innerHTML=`<div class="chat">${gsBel({w:gsNaam(g),es:g.e[0],nl:g.e[1]})}</div><div class="eind"><div class="vink${ok?'':' her'}">${ok?VINK:`<svg viewBox="0 0 24 24" aria-hidden="true">${ICO.her}</svg>`}</div><h2 id="eindt" tabindex="-1">${ok?(GP.n===3?'Gelukt zonder hulp':'Gesprek gelukt'):'Bijna'}</h2><p>${GP.goed} van ${n} goed${GP.beg?`, ${GP.beg} keer werd je begrepen`:''}. ${ok?TL.prima:'Nog een keer oefenen helpt.'}</p><p>${gsSterren(g.id)}</p>
- ${GP.fout.length?`<div class="lastig"><b>Kijk hier nog even naar</b>${GP.fout.map(b=>`<div><span lang="${TL.lc}">${esc(b.a[0])}</span> ${sayBtn(b.a[0])}<small>${esc(b.n)}</small></div>`).join('')}</div>`:''}${vs}
+ ${GP.fout.length?`<div class="lastig"><b>Kijk hier nog even naar</b>${GP.fout.map(b=>`<div><span lang="${TL.lc}">${esc(b.a[0])}</span> ${sayBtn(b.a[0])}<small>${esc(b.n)}</small></div>`).join('')}</div>`:''}${vs}${gsNkKnop()}
  <div class="kn"><button class="pri" data-g3="${v?GP.n+1:ok?'l':GP.n}">${v?`Nu: ${GSN[GP.n][0].toLowerCase()}`:ok?'Kies een ander gesprek':'Nog een keer'}</button>${synth&&(voice||IOS)?'<button data-g3="a">&#9654; Hele gesprek afspelen</button>':''}<button data-g3="${v?'l':ok?GP.n:'l'}">${v||!ok?'Ander gesprek':'Nog een keer'}</button></div></div>`;
  meld(`Gesprek klaar. ${GP.goed} van ${n} goed`);gsFocus('#eindt');
- el.onclick=e=>{const b=e.target.closest('[data-g3]');if(!b)return;const k=b.dataset.g3;if(k==='a')return sayAll([...GP.log.map(l=>[l.es,l.ik?'ik':'z']),[g.e[0],'z']],.9);audioAan();if(k==='l'){stopSay();GP={lijst:1};route();scrollTo(0,0)}else gsStart(g,+k)}}
+ el.onclick=e=>{const b=e.target.closest('[data-g3]');if(!b)return;const k=b.dataset.g3;if(k==='nk')return gsNakijk();if(k==='a')return sayAll([...GP.log.map(l=>[l.es,l.ik?'ik':'z']),[g.e[0],'z']],.9);audioAan();if(k==='l'){stopSay();GP={lijst:1};route();scrollTo(0,0)}else gsStart(g,+k)}}
 /* ---------- oefenen ---------- */
 /* R = de lopende ronde: {m soort, n aantal, i gedaan, ok, fout:[], lijst (vragen), ids (al gehad), o opties} */
 let qDeel='Mijn lessen',qc=null,qres=null,qs=null,R=null;
