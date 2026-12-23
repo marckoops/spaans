@@ -281,6 +281,7 @@ h2:focus,h2:focus-visible,#kv:focus{outline:none}
 .gskan{display:flex;gap:8px;align-items:baseline;font-weight:600}.gskan>i{font-style:normal;flex:none;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--sun) 35%,transparent)}.gskan.ok>i{background:none;color:var(--ok);font-size:16px;padding:0}.gskan small{display:block;font-weight:400;opacity:.8}
 .gsnw{background:rgba(255,255,255,.16);border-radius:14px;padding:12px 14px;margin:14px auto 0;max-width:440px;text-align:left}.gsnw>b{font-size:14px}.gsnw p{margin:4px 0 0;font-weight:600}
 .kok b{color:var(--ok)}
+.opw{margin:14px 0 6px}.opw label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}.opw textarea{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);resize:vertical}.opw .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.nkm:empty{display:none}.nk .row{display:flex;flex-wrap:wrap;gap:8px}.nk .row button{flex:1 1 140px;width:auto}
 </style>
 </head>
 <body>
@@ -439,7 +440,7 @@ const clean=s=>String(s??'').replace(/\*+/g,'').trim();
 
 /* ---------- taal ---------- */
 /* Alles wat per cursustaal verschilt staat hier. Een extra taal komt erbij via window.EXTRA_TALEN (zelfde velden). 'es' als naam in kaarten en richting betekent: de cursustaal. */
-const TALEN={es:{naam:'Spaans',bn:'Spaanse',nakijk:{vraag:'¡Hola! Estoy aprendiendo español con una app. ¿Me corriges mis frases (las de «Yo»)? Dime también si algo suena raro o poco natural. ¡Gracias!',yo:'Yo'},lc:'es',code:'es-ES',key:'spaans-v1',bk:'SPAANS1:',blocks:'blocks.json',levels:4,bereik:'A1 → B2',acc:'á é í ó ú ü ñ ¿ ¡',
+const TALEN={es:{naam:'Spaans',bn:'Spaanse',nakijk:{vraag:'¡Hola! Estoy aprendiendo español con una app. ¿Me corriges mis frases (las de «Yo»)? Dime también si algo suena raro o poco natural. ¡Gracias!',yo:'Yo',tekst:'¡Hola! Estoy aprendiendo español. ¿Me corriges este texto? Dime también si algo suena raro o poco natural. ¡Gracias!'},lc:'es',code:'es-ES',key:'spaans-v1',bk:'SPAANS1:',blocks:'blocks.json',levels:4,bereik:'A1 → B2',acc:'á é í ó ú ü ñ ¿ ¡',
  welkom:'¡Bienvenido!',groet:['¡Buenos días!','¡Buenas tardes!','¡Buenas noches!'],morgen:'¡Hasta mañana!',goed:'¡Correcto!',prima:'¡Muy bien!',kom:'¡Vamos!',test:'Hola, ¿qué tal? Vamos a practicar español.',
  stemRe:/^es([-_]|$)/i,stemScore:l=>/^es[-_]ES/i.test(l)?100:/^es[-_](MX|US|419)/i.test(l)?40:30,
  stemHulp:(ios,and,edge)=>ios?'Zet een stem aan via <i>Instellingen → Toegankelijkheid → Gesproken materiaal → Stemmen → Spaans (Spanje)</i> en download <b>Mónica (Verbeterd)</b> of Premium.':and?'Installeer Spaans via <i>Instellingen → Systeem → Talen → Tekst-naar-spraak → Spraakservices van Google → Spaans (Spanje)</i>.':'Beste optie op de pc: open de app in <b>Microsoft Edge</b>; die heeft natuurlijke Spaanse stemmen (Elvira, Álvaro). Of installeer in Windows: <i>Instellingen → Tijd en taal → Spraak → Stemmen toevoegen → Español (España)</i> en start de browser opnieuw.'+(edge?'':' In Chrome werkt ook de stem <i>Google español</i>.')}};
@@ -464,7 +465,7 @@ function taalScherm(terug){const d=$('#intro .dlgc');$('#intro').classList.add('
  if(terug)$('#taalx').onclick=()=>{PT=null;ptRender();if(P.set.lvl!=null)$('#intro').classList.remove('on')}}
 
 /* ---------- opslag ---------- */
-const KEY=TL.key,VERSIE='spaans-2026-12-23d';/* gelijk houden met sw.js */
+const KEY=TL.key,VERSIE='spaans-2026-12-23e';/* gelijk houden met sw.js */
 let P={v:1,t:0,cards:{},daily:{},les:{},ex:{},res:{},stap:{},mp:{},fs:{},gs:{},set:{dir:'auto',mode:'auto',auto:false,newper:15,th:[],lvl:null}};
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===1)P=Object.assign(P,s,{set:Object.assign(P.set,{sv:0},s.set)})}catch(e){}
 let db=null,dref=null,saveT=null;
@@ -970,7 +971,7 @@ function maakStappen(c){
   else if(t==='tip'||t==='let')bij(`<div class="call ${t}"><b class="lbl">${t==='tip'?'Tip':'Let op'}</b>${md(a)}</div>`,1.5+a.length/160);
   else if(t==='dialog'){if(k&&k.h&&k.w>7)nw('gesprek','Gesprek');bij(dlgHtml(a,true),9);k.s='gesprek';k.n='Gesprek'}
   else if(t==='lees'){if(k&&k.h&&k.w>7)nw('lees','Lezen');bij(leesHtml(a,b2,x[3]),9);k.s='lees';k.n='Lezen'}
-  else if(t==='opdracht'){nw('opdracht','Opdracht');k.h=`<div class="oef"><h4>Opdracht · ${esc(a)}</h4><p>${md(b2)}</p>${(x[3]||[]).length?`<ul>${x[3].map(s=>`<li>${md(s)}</li>`).join('')}</ul>`:''}${x[4]?`<details><summary>Voorbeeldantwoord</summary><p lang="${TL.lc}">${md(x[4])} ${sayBtn(x[4])}</p>${x[5]?`<p class="mut">${md(x[5])}</p>`:''}</details>`:''}</div>`;k.dicht=1}
+  else if(t==='opdracht'){nw('opdracht','Opdracht');k.h=`<div class="oef"><h4>Opdracht · ${esc(a)}</h4><p>${md(b2)}</p>${(x[3]||[]).length?`<ul>${x[3].map(s=>`<li>${md(s)}</li>`).join('')}</ul>`:''}${opdHtml(c,x,U.length)}${x[4]?`<details><summary>Voorbeeldantwoord</summary><p lang="${TL.lc}">${md(x[4])} ${sayBtn(x[4])}</p>${x[5]?`<p class="mut">${md(x[5])}</p>`:''}</details>`:''}</div>`;k.dicht=1}
   else if(t==='ans'){const d=`<details><summary>Antwoorden</summary><p>${md(a)}</p></details>`;if(k)k.h+=d;else bij(d,1)}
  }
  const O=[];for(const u of U){const v=O[O.length-1];if(v&&u.s==='uit'&&v.s==='uit'&&!v.dicht&&!u.dicht&&v.w+u.w<=17){v.h+=u.h;v.w+=u.w}else O.push(u)}
@@ -1013,6 +1014,29 @@ function lesKlaar(c){
  const k=[];if(af)k.push([`Door naar ${LV[myL()+1]}`,()=>niveauOp(),'sun']);else if(vol)k.push([vol.doe,()=>{if(vol.k==='oef')startRonde('vragen');if(location.hash===vol.href)route();else location.hash=vol.href},'sun']);
  if(!af&&nl)k.push([vol?'Volgende les':'Volgende les: '+nl.title,'#les-'+nl.key,vol?'':'sun']);k.push(['Naar Vandaag','#vandaag','']);
  vier({big:af||top?`${LV[myL()]} is af`:'Les afgerond',feest:af||!!m.length||p>=.8,p:af||top?`Je hebt alle lessen van niveau ${LV[myL()]} gedaan. Een grote stap.`:esc(c.title),html:`${doel?`<div class="nukun">${kun?'':'<b>Waar je aan werkt</b><br>'}${doel.replace(/^./,x=>x.toUpperCase())}</div>`:''}${t?`<p>${t}</p>`:''}${m.filter(y=>!y.startsWith('niv')).map(y=>`<p class="mp">★ ${esc(mpNaam(y))}</p>`).join('')}${vkSlot()||gsSlot(c)}`,k})}
+
+/* ---------- opdrachten: zelf schrijven of inspreken, en laten nakijken ---------- */
+/* de app kan een vrije tekst niet beoordelen; een AI-chat of een moedertaalspreker wel. We maken het bericht klaar. */
+const NKO=[];
+const nkKey=o=>'schrijf:'+TL.lc+':'+o.les+':'+o.n;
+const nkLees=o=>{try{return localStorage.getItem(nkKey(o))||''}catch(e){return''}};
+function opdHtml(c,x,n){const o={les:c.key,n,sp:x[1]==='Spreken',taak:clean(x[2]),hulp:(x[3]||[]).map(clean)},i=NKO.push(o)-1;
+ return`<div class="opw" data-nko="${i}"><label for="opt${i}">${o.sp?'Zeg het hardop. Laten nakijken? Spreek het in of typ het hier.':'Schrijf je tekst hier'}</label><textarea id="opt${i}" lang="${TL.lc}" rows="${o.sp?3:5}" autocapitalize="sentences">${esc(nkLees(o))}</textarea><div class="row">${o.sp&&SRK?'<button data-nk="mic">&#127908; Spreek in</button>':''}<button class="pri" data-nk="ai">Laat nakijken</button><button data-nk="mens">Stuur naar iemand</button></div><p class="mut nkm" role="status"></p></div>`}
+/* het bericht voor een AI-chat: Nederlandse uitleg, op jouw niveau */
+const nkAI=(wat,taak,tekst,mic)=>`Ik ben Nederlandstalig en leer ${TL.naam}, niveau ${LV[myL()]}. Kijk ${wat} na.${mic?' Het is ingesproken en door spraakherkenning uitgeschreven: let niet op hoofdletters en leestekens.':''}\n\n${taak}\n\n${tekst}\n\nGeef:\n1. Mijn tekst verbeterd.\n2. Per fout een korte uitleg in het Nederlands.\n3. Wat natuurlijker klinkt voor een moedertaalspreker.\nHoud het kort en op mijn niveau. Sluit af met één vraag in het ${TL.naam}, zodat ik verder kan oefenen.`;
+async function nkDeel(t,ai){if(TOUCH&&navigator.share){try{await navigator.share({text:t});return}catch(e){if(e&&e.name==='AbortError')return}}
+ try{await navigator.clipboard.writeText(t);toast(ai?'Gekopieerd. Plak het in ChatGPT, Claude of een andere AI-chat.':'Gekopieerd. Plak het in WhatsApp of een mail.',5000)}catch(e){toast('Kopiëren lukte niet.',3000)}}
+document.addEventListener('input',e=>{const w=e.target.closest('.opw');if(w&&e.target.tagName==='TEXTAREA'){try{localStorage.setItem(nkKey(NKO[w.dataset.nko]),e.target.value)}catch(x){}}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-nk]'),w=b&&b.closest('.opw');if(!w)return;e.preventDefault();
+ const o=NKO[w.dataset.nko],ta=w.querySelector('textarea'),msg=w.querySelector('.nkm'),v=ta.value.trim(),k=b.dataset.nk;
+ if(k==='mic'){stopSay();const rec=new SRK();rec.lang=TL.code;rec.interimResults=false;b.disabled=true;b.textContent='Luistert…';msg.textContent='';
+  rec.onresult=ev=>{const t=ev.results[0][0].transcript;ta.value=(ta.value.trim()?ta.value.trim()+' ':'')+t;w.dataset.mic=1;ta.dispatchEvent(new Event('input',{bubbles:true}));msg.textContent='Klopt dit? Verbeter het zo nodig en laat het nakijken.'};
+  rec.onerror=ev=>{msg.textContent=/not-allowed/.test(ev.error)?'Geef de app toegang tot de microfoon en probeer opnieuw.':ev.error==='no-speech'?'Ik hoorde niets. Probeer het nog eens.':'Dat lukte niet. Typ je antwoord.'};
+  rec.onend=()=>{b.disabled=false;b.innerHTML='&#127908; Spreek in'};try{rec.start()}catch(x){rec.onend()}return}
+ if(!v){msg.textContent=o.sp?'Spreek eerst iets in of typ het.':'Schrijf eerst je tekst.';ta.focus();return}
+ if(k==='ai')nkDeel(nkAI(o.sp?'mijn gesproken antwoord':'mijn tekst','Opdracht: '+o.taak+(o.hulp.length?'\nHandige woorden: '+o.hulp.join(', '):''),(o.sp?'Wat ik zei:\n':'Mijn tekst:\n')+v,!!w.dataset.mic),1);
+ else nkDeel(TL.nakijk?TL.nakijk.tekst+'\n\n'+v:v,0);
+ msg.textContent=k==='ai'?'Daarna: vergelijk ook met het voorbeeldantwoord hieronder.':''},true);
 function oefHtml(c,x,g,oi){
  let h=`<div class="oef" data-oef="${oi}"><h4>Oefening${x[2]?' '+esc(x[2]):''} · ${md(x[3])}</h4>`;
  for(const y of g.ctx){if(!Array.isArray(y))h+=`<div class="scroll"><table><thead><tr>${y.head.map(t=>`<th>${md(t)}</th>`).join('')}</tr></thead><tbody>${y.rows.map(r=>`<tr>${r.map(t=>`<td>${md(t)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
@@ -1281,10 +1305,10 @@ function gsMic(b){const m=$('#gsm'),msg=$('#gsmsg');stopSay();try{if(navigator.a
  rec.onerror=ev=>{msg.textContent=/not-allowed/.test(ev.error)?'Geef de app toegang tot de microfoon en probeer opnieuw.':ev.error==='no-speech'?'Ik hoorde niets. Probeer het nog eens.':'Dat lukte niet. Probeer het nog eens of typ je antwoord.'};rec.onend=uit;
  try{rec.start()}catch(e){uit();msg.textContent='Microfoon starten lukte niet.'}}
 /* laat nakijken: je eigen zinnen uit het gesprek naar iemand die de taal spreekt */
-const gsNkTekst=()=>{const g=GP.g,N=TL.nakijk;return N.vraag+'\n\n'+GP.log.map(l=>l.ik?`${N.yo}: ${l.mijn||'…'}`:`${l.w}: ${l.es}`).join('\n')};
-const gsNkKnop=()=>TL.nakijk&&GP.log.some(l=>l.ik&&l.mijn)?`<div class="nk"><b>Laat het nakijken</b><p>De app ziet of je begrepen wordt. Wil je ook weten wat natuurlijker klinkt? Plak je zinnen in een AI-chat zoals ChatGPT of Claude, of stuur ze naar iemand die ${TL.naam} spreekt. Ken je niemand? In taalruil-apps als Tandem en HelloTalk verbeteren moedertaalsprekers je zinnen gratis.</p><button data-g3="nk">Deel of kopieer mijn zinnen</button></div>`:'';
-async function gsNakijk(){const t=gsNkTekst();if(navigator.share){try{await navigator.share({text:t});return}catch(e){if(e&&e.name==='AbortError')return}}
- try{await navigator.clipboard.writeText(t);toast('Gekopieerd. Plak het in WhatsApp of een mail.',4000)}catch(e){toast('Kopiëren lukte niet.',3000)}}
+const gsNkLog=N=>GP.log.map(l=>l.ik?`${N}: ${l.mijn||'…'}`:`${l.w}: ${l.es}`).join('\n');
+const gsNkKnop=()=>TL.nakijk&&GP.log.some(l=>l.ik&&l.mijn)?`<div class="nk"><b>Laat het nakijken</b><p>De app ziet of je begrepen wordt, niet of je zin natuurlijk klinkt. Een AI-chat zoals ChatGPT of Claude kijkt je zinnen na en legt in het Nederlands uit wat beter kan. Wij maken het bericht klaar, jij plakt het daar.</p><div class="row"><button class="pri" data-g3="nk">Laat nakijken door AI</button><button data-g3="nkm">Stuur naar iemand</button></div></div>`:'';
+function gsNakijk(mens){const g=GP.g;if(mens)return nkDeel(TL.nakijk.vraag+'\n\n'+gsNkLog(TL.nakijk.yo),0);
+ nkDeel(nkAI('mijn zinnen uit een oefengesprek','Situatie: '+g.s+' Ik praat met '+g.wie+'. Mijn zinnen staan bij "Ik".',gsNkLog('Ik')),1)}
 /* wat je in gesprekken kunt: bewezen als het zonder hulp lukte */
 function gsKunHtml(){const L=gsL().filter(g=>g.kan&&g.l<=Math.max(myL(),0)).map(g=>[g,gsSt(g.id).s]).sort((a,b)=>(b[1]>2)-(a[1]>2)||a[0].l-b[0].l),ok=L.filter(x=>x[1]>2).length;
  const rij=([g,s])=>`<div class="rij las"><span class="${s>2?'kok':''}"><b>${s>2?'✓ ':''}${esc(g.kan)}</b><small>${s>2?'Zonder hulp gelukt':s?`${esc(g.t)}. Gelukt met hulp, nu nog zonder.`:esc(g.t)}</small></span>${s>2?'':`<button data-gs="${g.id}">${s?'Laat zien':'Probeer'}</button>`}</div>`;
@@ -1294,7 +1318,7 @@ function gsEind(el){const g=GP.g,n=g.b.length,ok=GP.ok,vs=vkSlot(),v=GP.n<3&&ok;
  ${GP.fout.length?`<div class="lastig"><b>Kijk hier nog even naar</b>${GP.fout.map(b=>`<div><span lang="${TL.lc}">${esc(b.a[0])}</span> ${sayBtn(b.a[0])}<small>${esc(b.n)}</small></div>`).join('')}</div>`:''}${vs}${gsNkKnop()}
  <div class="kn"><button class="pri" data-g3="${v?GP.n+1:ok?'l':GP.n}">${v?`Nu: ${GSN[GP.n][0].toLowerCase()}`:ok?'Kies een ander gesprek':'Nog een keer'}</button>${synth&&(voice||IOS)?'<button data-g3="a">&#9654; Hele gesprek afspelen</button>':''}<button data-g3="${v?'l':ok?GP.n:'l'}">${v||!ok?'Ander gesprek':'Nog een keer'}</button></div></div>`;
  meld(`Gesprek klaar. ${GP.goed} van ${n} goed`);gsFocus('#eindt');
- el.onclick=e=>{const b=e.target.closest('[data-g3]');if(!b)return;const k=b.dataset.g3;if(k==='nk')return gsNakijk();if(k==='a')return sayAll([...GP.log.map(l=>[l.es,l.ik?'ik':'z']),[g.e[0],'z']],.9);audioAan();if(k==='l'){stopSay();GP={lijst:1};route();scrollTo(0,0)}else gsStart(g,+k)}}
+ el.onclick=e=>{const b=e.target.closest('[data-g3]');if(!b)return;const k=b.dataset.g3;if(k==='nk'||k==='nkm')return gsNakijk(k==='nkm');if(k==='a')return sayAll([...GP.log.map(l=>[l.es,l.ik?'ik':'z']),[g.e[0],'z']],.9);audioAan();if(k==='l'){stopSay();GP={lijst:1};route();scrollTo(0,0)}else gsStart(g,+k)}}
 /* ---------- oefenen ---------- */
 /* R = de lopende ronde: {m soort, n aantal, i gedaan, ok, fout:[], lijst (vragen), ids (al gehad), o opties} */
 let qDeel='Mijn lessen',qc=null,qres=null,qs=null,R=null;
