@@ -465,7 +465,7 @@ function taalScherm(terug){const d=$('#intro .dlgc');$('#intro').classList.add('
  if(terug)$('#taalx').onclick=()=>{PT=null;ptRender();if(P.set.lvl!=null)$('#intro').classList.remove('on')}}
 
 /* ---------- opslag ---------- */
-const KEY=TL.key,VERSIE='spaans-2026-12-23e';/* gelijk houden met sw.js */
+const KEY=TL.key,VERSIE='spaans-2026-12-24a';/* gelijk houden met sw.js */
 let P={v:1,t:0,cards:{},daily:{},les:{},ex:{},res:{},stap:{},mp:{},fs:{},gs:{},set:{dir:'auto',mode:'auto',auto:false,newper:15,th:[],lvl:null}};
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===1)P=Object.assign(P,s,{set:Object.assign(P.set,{sv:0},s.set)})}catch(e){}
 let db=null,dref=null,saveT=null;
@@ -1023,7 +1023,7 @@ const nkLees=o=>{try{return localStorage.getItem(nkKey(o))||''}catch(e){return''
 function opdHtml(c,x,n){const o={les:c.key,n,sp:x[1]==='Spreken',taak:clean(x[2]),hulp:(x[3]||[]).map(clean)},i=NKO.push(o)-1;
  return`<div class="opw" data-nko="${i}"><label for="opt${i}">${o.sp?'Zeg het hardop. Laten nakijken? Spreek het in of typ het hier.':'Schrijf je tekst hier'}</label><textarea id="opt${i}" lang="${TL.lc}" rows="${o.sp?3:5}" autocapitalize="sentences">${esc(nkLees(o))}</textarea><div class="row">${o.sp&&SRK?'<button data-nk="mic">&#127908; Spreek in</button>':''}<button class="pri" data-nk="ai">Laat nakijken</button><button data-nk="mens">Stuur naar iemand</button></div><p class="mut nkm" role="status"></p></div>`}
 /* het bericht voor een AI-chat: Nederlandse uitleg, op jouw niveau */
-const nkAI=(wat,taak,tekst,mic)=>`Ik ben Nederlandstalig en leer ${TL.naam}, niveau ${LV[myL()]}. Kijk ${wat} na.${mic?' Het is ingesproken en door spraakherkenning uitgeschreven: let niet op hoofdletters en leestekens.':''}\n\n${taak}\n\n${tekst}\n\nGeef:\n1. Mijn tekst verbeterd.\n2. Per fout een korte uitleg in het Nederlands.\n3. Wat natuurlijker klinkt voor een moedertaalspreker.\nHoud het kort en op mijn niveau. Sluit af met één vraag in het ${TL.naam}, zodat ik verder kan oefenen.`;
+const nkAI=(wat,taak,tekst,mic)=>`Ik ben Nederlandstalig en leer ${TL.naam}, niveau ${LV[myL()]}. Kijk ${wat} na.${mic?' Het is ingesproken en door spraakherkenning uitgeschreven: let niet op hoofdletters en leestekens.':''}\n\n${taak}\n\n${tekst}\n\nGeef:\n1. Mijn tekst verbeterd.\n2. Per fout een korte uitleg in het Nederlands. Noem iets alleen een fout als het echt onjuist is; een andere keuze die ook goed is, hoort bij punt 3.\n3. Hooguit drie dingen die natuurlijker klinken voor een moedertaalspreker.\nHoud het kort en op mijn niveau. Sluit af met precies één korte vraag in het ${TL.naam}, zodat ik verder kan oefenen.`;
 async function nkDeel(t,ai){if(TOUCH&&navigator.share){try{await navigator.share({text:t});return}catch(e){if(e&&e.name==='AbortError')return}}
  try{await navigator.clipboard.writeText(t);toast(ai?'Gekopieerd. Plak het in ChatGPT, Claude of een andere AI-chat.':'Gekopieerd. Plak het in WhatsApp of een mail.',5000)}catch(e){toast('Kopiëren lukte niet.',3000)}}
 document.addEventListener('input',e=>{const w=e.target.closest('.opw');if(w&&e.target.tagName==='TEXTAREA'){try{localStorage.setItem(nkKey(NKO[w.dataset.nko]),e.target.value)}catch(x){}}});
